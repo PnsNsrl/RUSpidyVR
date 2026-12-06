@@ -1,0 +1,719 @@
+# The game's texts in VR wording (vr_texts.hpp). One per line: the game's tag, a tab, the English words a VR
+# player sees instead, a tab, the Russian ones this fork shows. *word* is the game's emphasis
+# (<span class='emphasis'>word</span>). Buttons are written out in plain text
+# (A, B, X, Y, the grips, the triggers, the sticks), never as the game's icons, and a gesture says the motion. After
+# editing: python tools/game_texts.py table (needs the game installed: it reads each tag's English and Russian text
+# from the game's own table and writes src/vr_texts_table.inc). Without a Russian wording the English one stands.
+#
+# Help lines the game shows in play name the VR control that sends that button while the line is up (NamedPress):
+# LT or LB the left trigger, RT or RB the right one, L3 a click of the left stick, the D-pad the right stick pushed
+# that way. Where Spidy has its own gesture for the same button, the line describes the gesture: a hand beside the
+# head with its trigger (R3, scan), both hands at the chest with both triggers (L3 + R3, suit power), the right
+# stick pushed up and held (LT + RT, zip to a point and the game's aim) or down (D-pad down, heal), X (LB + RB),
+# the gadget wheel on X. Webs, swinging and walls are Spidy's own. Loading tips, the Moves List and the skills
+# describe moves, not a button on screen: they say how VR plays them (a fast fist, a fist swung up, both fists down).
+#
+# Left as the game wrote them: the controls, accessibility and key binding screens and the menus' bare button
+# names (BUTTON_*), which describe the gamepad and the keyboard themselves; the keyboard's own lines (*_MKB, but
+# TUT_PARKOUR_MKB); and four lines no VR control is known for (a movie's skip, MJ's device rotation, the air
+# tricks). MJ's and Miles's scenes, the stakeout cameras and the hostage QTE follow PLAYERS.md's table for a button
+# the game asks for; whether those scenes run as VR play or on the game screen was not measured.
+
+# Aiming, zipping to a surface (the game's LT, then RT; in VR the right stick held up is its aim)
+TUT_A1_GALLERY_OBJECT_DISTRACTION_AIM	Hold your left trigger to *aim* at an *object*.	Удерживайте левый курок, чтобы *прицелиться* в *объект*.
+TUT_A1_GALLERY_OBJECT_DISTRACTION_TARGET	Turn your head to the *object* to *aim* at it.	Поверните голову к *объекту*, чтобы *прицелиться* в него.
+TUT_A1_GALLERY_WEBSHOOTER_DISTRACTION_AIM	Hold your left trigger to *aim* at the *floor*.	Удерживайте левый курок, чтобы *прицелиться* в *пол*.
+TUT_A1_GALLERY_WEBSHOOTER_DISTRACTION_TARGET	Turn your head to the *point* on the floor to *aim* at it.	Поверните голову к *точке* на полу, чтобы *прицелиться* в неё.
+TUT_A1_GALLERY_DISTRACTION_SHOOT	Pull your right trigger to fire the *Web Shooter*.	Нажмите правый курок, чтобы выстрелить из *эжектора паутины*.
+TUT_A1_GALLERY_WEBZIP_AIM	Push the right stick straight up and hold it to *aim*.	Правый стик вверх до упора и удерживайте, чтобы *прицелиться*.
+TUT_A1_GALLERY_WEBZIP_TO_CEILING	Look at the *ceiling* and let go of the right stick to *zip* to it.	Посмотрите на *потолок* и отпустите правый стик, чтобы *подтянуться* к нему.
+TUT_A1_SHIPYARD_ZIPTOWALL	Look at the *wall* and let go of the right stick to *zip* to it.	Посмотрите на *стену* и отпустите правый стик, чтобы *подтянуться* к ней.
+TUT_AIM	Hold your left trigger to Aim.	Удерживайте левый курок, чтобы прицелиться.
+TUT_AIMANDZIP	Push the right stick straight up and hold it, look at a surface, then let go of the stick to zip to it.	Правый стик вверх до упора и удерживайте, посмотрите на поверхность, отпустите его — и вы подтянетесь.
+TUT_BACKPACK_ZIP_REMINDER	Push the right stick straight up and hold it, look at a surface, then let go to zip to it.	Правый стик вверх до упора и удерживайте, посмотрите на поверхность, отпустите — и вы подтянетесь.
+TUT_ZIPTOSURFACE	Let go of the right stick while aiming to zip to the surface.	Отпустите правый стик во время прицеливания, чтобы подтянуться к поверхности.
+HELP_ZIPTOSURFACE_REMINDER	Push the right stick up and hold it, look at a surface, then let go to zip to it.	Правый стик вверх и удерживайте, посмотрите на поверхность, отпустите — и вы подтянетесь.
+HELP_CRIME_PERCHTOSIGNAL	Push the right stick up and hold it to *aim*, then let go to get in range and fix the signal.	Правый стик вверх и удерживайте, чтобы *прицелиться*, затем отпустите, чтобы войти в радиус и починить сигнал.
+HELP_DEMONS_STORY_TAIL_CEILINGATTACH	Push the right stick up and hold it, look at the ceiling, then let go to zip to it.	Правый стик вверх и удерживайте, посмотрите на потолок, отпустите — и вы подтянетесь.
+HELP_GEN_AIMEDPERCH	Push the right stick up and hold it to *aim*, then let go to *perch*.	Правый стик вверх и удерживайте, чтобы *прицелиться*, затем отпустите, чтобы *усесться*.
+HELP_SCORPION_WEBZIP_TO_WALL	Push the right stick up and hold it, look at the wall, then let go to zip to it.	Правый стик вверх и удерживайте, посмотрите на стену, отпустите — и вы подтянетесь.
+HELP_TASKMASTER_PERCHNEARCAMS	Push the right stick up and hold it to aim, then let go to perch near spy cams.	Правый стик вверх и удерживайте для прицела, отпустите, чтобы усесться у камер слежения.
+HELP_SHIPYARD_AIM	Hold your left trigger to aim at the junction box.	Удерживайте левый курок, чтобы прицелиться в распределительную коробку.
+HELP_SHIPYARD_AIMATJUNCTIONBOX	Turn your head to the junction box to aim at it.	Поверните голову к распределительной коробке, чтобы прицелиться в неё.
+CTRL_ACTION_ZIPTOWALL	Right stick up, hold: Zip to Wall	Правый стик вверх, удерж.: к стене
+
+# Zip to a point, perch, vents, Web Tunnel (the game's LT + RT: the right stick pushed up and held)
+TUT_LEDGEZIP	Push the right stick straight up and hold it to perform a *Zip To Point* move.	Правый стик вверх до упора и удерживайте — *подтягивание к точке*.
+TUT_ZIPTOPERCH	Look at a point, then push the right stick straight up and hold it to *zip* there.	Посмотрите на точку, затем правый стик вверх до упора и удерживайте, чтобы *подтянуться* туда.
+TUT_VENTZIP	Look at a *vent*, then push the right stick straight up and hold it to *zip* to it.	Посмотрите на *вентиляцию*, затем правый стик вверх до упора и удерживайте, чтобы *подтянуться* к ней.
+TUT_WEBZIP_POINTLAUNCH	Push the right stick up and hold it to Zip to Point, then press A to Point Launch.	Правый стик вверх и удерживайте — подтягивание к точке, затем A — прыжок из точки.
+TUT_CTNS_SB_EMP_TRIGGERPHOTOBOMB	Push the right stick straight up and hold it to activate this *Photobomb Target*.	Правый стик вверх до упора и удерживайте, чтобы активировать эту *фотобомбу*.
+HELP_SCORPION_WEBTUNNEL	Push the right stick straight up and hold it to *Web Tunnel*.	Правый стик вверх до упора и удерживайте — *паутинный тоннель*.
+HELP_WEB_TUNNEL	Push the right stick straight up and hold it to perform the *Web Tunnel* move.	Правый стик вверх до упора и удерживайте, чтобы применить *паутинный тоннель*.
+CTRL_ACTION_PERCH	Right stick up, hold: Perch	Правый стик вверх, удерж.: усесться
+CTRL_ACTION_WEBTUNNEL	Right stick up, hold: Web Tunnel	Правый стик вверх: паутинный тоннель
+CTRL_ACTION_ZIPTOTARGET	Right stick up, hold: Zip to Target	Правый стик вверх, удерж.: к цели
+CTRL_ACTION_ZIPTOVENT	Right stick up, hold: Zip to Vent	Правый стик вверх, удерж.: к вентиляции
+CTRL_BUTTONS_PERCH	Right stick up, hold	Правый стик вверх, удерж.
+CTRL_BUTTONS_LAUNCH	Right stick up, hold, then A	Правый стик вверх, удерж., затем A
+
+# Scanning (the game's R3: a hand raised beside your head, its trigger pulled)
+TUT_SPIDEYSENSE	Raise a hand beside your head and pull its trigger to activate Spider Sense.	Поднесите руку к виску и нажмите её курок, чтобы включить Паучье чутьё.
+TUT_SCANFORDISTRACTION	Raise a hand beside your head and pull its trigger to scan for distraction objects.	Поднесите руку к виску и нажмите её курок, чтобы найти объекты для отвлечения.
+TUT_SCANFORENEMIES	Raise a hand beside your head and pull its trigger to scan for enemies.	Поднесите руку к виску и нажмите её курок, чтобы найти врагов.
+TUT_SCANFORINTERACTS	Raise a hand beside your head and pull its trigger to scan the environment.	Поднесите руку к виску и нажмите её курок, чтобы просканировать местность.
+TUT_LONGPING	Raise a hand beside your head and hold its trigger to locate *citywide activities*.	Поднесите руку к виску и удерживайте её курок, чтобы найти *действия в городе*.
+TUT_FACTIONBASE_BONUSOBJECTIVES	Raise a hand beside your head and pull its trigger for bonus objective progress.	Поднесите руку к виску и нажмите её курок, чтобы увидеть прогресс дополнительной цели.
+TUT_PING_BACKPACKS	Raise a hand beside your head and pull its trigger to locate Backpacks.	Поднесите руку к виску и нажмите её курок, чтобы найти рюкзаки.
+TUT_PING_CHALLENGES	Raise a hand beside your head and pull its trigger to locate Challenges.	Поднесите руку к виску и нажмите её курок, чтобы найти испытания.
+TUT_PING_CRIMES	Raise a hand beside your head and pull its trigger to locate crimes in progress.	Поднесите руку к виску и нажмите её курок, чтобы найти преступления.
+TUT_PING_ENEMYBASE	Raise a hand beside your head and pull its trigger to locate Enemy Bases.	Поднесите руку к виску и нажмите её курок, чтобы найти вражеские базы.
+TUT_PING_INTELTOWERS	Raise a hand beside your head and pull its trigger to locate Surveillance Towers.	Поднесите руку к виску и нажмите её курок, чтобы найти охранные вышки.
+TUT_PING_LANDMARKS	Raise a hand beside your head and pull its trigger to locate Landmarks.	Поднесите руку к виску и нажмите её курок, чтобы найти достопримечательности.
+TUT_PING_RESEARCHSTATIONS	Raise a hand beside your head and pull its trigger to locate Research Stations.	Поднесите руку к виску и нажмите её курок, чтобы найти научные станции.
+TUT_BC02_INVESTIGATE_SCANFORCLUES	Raise a hand beside your head and pull its trigger to scan for clues.	Поднесите руку к виску и нажмите её курок, чтобы искать улики.
+TUT_CTNS_HH_FINDLOCATION_DETECTSIGNAL	Raise a hand beside your head and pull its trigger to detect mobile signals.	Поднесите руку к виску и нажмите её курок, чтобы найти сигналы мобильных телефонов.
+TUT_CTNS_HH_FINDLOCATION_EXPOSECONVERSATIONS	Raise a hand beside your head and pull its trigger to find conversations.	Поднесите руку к виску и нажмите её курок, чтобы найти разговоры.
+TUT_CTNS_HH_SCAN_ROOM	Raise a hand beside your head and pull its trigger to *scan* the *room*.	Поднесите руку к виску и нажмите её курок, чтобы *просканировать* *комнату*.
+TUT_CTNS_SB_BOMB_LOCATE	Raise a hand beside your head and pull its trigger to locate the bomb.	Поднесите руку к виску и нажмите её курок, чтобы найти бомбу.
+TUT_CTNS_SB_EMP_DAMAGEHELP	Raise a hand beside your head and pull its trigger to find the next EMP target.	Поднесите руку к виску и нажмите её курок, чтобы найти следующую цель ЭМИ.
+TUT_CTNS_SS_LOCATESABLE	Raise a hand beside your head and pull its trigger to locate Sable.	Поднесите руку к виску и нажмите её курок, чтобы найти Соболь.
+TUT_OM_ACID_FINDORIGIN	Raise a hand beside your head and pull its trigger to find the cause of the abnormal pressure.	Поднесите руку к виску и нажмите её курок, чтобы найти причину аномального давления.
+TUT_OM_ASBESTOS_FOLLOWTRAIL	Raise a hand beside your head and pull its trigger to *follow* the trail.	Поднесите руку к виску и нажмите её курок, чтобы *идти по следу*.
+TUT_OM_ASBESTOS_SCANFORCOMPONENTS	Raise a hand beside your head and pull its trigger to *scan* for the *components*.	Поднесите руку к виску и нажмите её курок, чтобы *просканировать* *компоненты*.
+TUT_OM_CHIN_DIVE_SCAN	Get to the fountain, raise a hand beside your head and pull its trigger to scan for deadly bacteria.	Подойдите к фонтану, поднесите руку к виску и нажмите её курок, чтобы найти опасные бактерии.
+TUT_OM_CHI_ACID_O32_SCAN_HELP	Raise a hand beside your head and pull its trigger to *scan* the pressure.	Поднесите руку к виску и нажмите её курок, чтобы *измерить* давление.
+TUT_OM_FISH_SCANFISH	Raise a hand beside your head and pull its trigger to *scan* the *fish*.	Поднесите руку к виску и нажмите её курок, чтобы *просканировать* *рыб*.
+TUT_OM_PIGEON_SCANPIGEONS	Raise a hand beside your head and pull its trigger to *scan* the *pigeons*.	Поднесите руку к виску и нажмите её курок, чтобы *просканировать* *голубей*.
+TUT_OM_WS_DIVE_SCAN	Raise a hand beside your head and pull its trigger to *scan* for *toxic algae*.	Поднесите руку к виску и нажмите её курок, чтобы найти *ядовитые водоросли*.
+HELP_A2_GCT_FINDSOURCES	Raise a hand beside your head and pull its trigger to *find sources*.	Поднесите руку к виску и нажмите её курок, чтобы *найти источники*.
+HELP_GEN_SCAN	Raise a hand beside your head and pull its trigger to *scan*.	Поднесите руку к виску и нажмите её курок, чтобы *просканировать*.
+HELP_GEN_SPIDERBOTSYNC	Raise a hand beside your head and pull its trigger to sync with Spider-bot.	Поднесите руку к виску и нажмите её курок, чтобы синхронизироваться с Паукоботом.
+HELP_SAFE_PING	Raise a hand beside your head and pull its trigger to show enemies that are safe for Takedowns.	Поднесите руку к виску и нажмите её курок, чтобы увидеть врагов, которых можно нокаутировать.
+UI_HELP_PING_ACTIVE_CRIMES	Raise a hand beside your head and pull its trigger to show active crimes.	Поднесите руку к виску и нажмите её курок, чтобы увидеть текущие преступления.
+TIPS_LOADING_013	Raise a hand beside your head and pull its trigger to scan the environment for points of interest.	Поднесите руку к виску и нажмите её курок, чтобы просканировать местность и найти интересное.
+
+# The web shooter and gadgets (the game's RB: the right trigger while the line is up; LT + RB: hold the left one)
+TUT_WEBENEMIESTOWALLS	Pull your right trigger *repeatedly* to web up enemies and stick them to walls.	Нажимайте правый курок *снова и снова*, чтобы заплести врагов и приклеить их к стенам.
+TUT_WEB_TURRETS	Pull your right trigger *repeatedly* to web up the turret.	Нажимайте правый курок *снова и снова*, чтобы заплести турель паутиной.
+TUT_DISABLEELECTRO	Use your Web Shooters (your right trigger) to stun Electro.	Стреляйте из эжекторов паутины (правый курок), чтобы оглушить Электро.
+TUT_CTNS_BC_SLOWCAT	Pull your right trigger to slow down Black Cat	Нажимайте правый курок, чтобы замедлить Чёрную Кошку.
+TUT_CTNS_BC_WEBCAT	Pull your right trigger to web Black Cat.	Нажмите правый курок, чтобы опутать Чёрную Кошку паутиной.
+TUT_CTNS_SB_EMP_WEBEMP	Pull your right trigger repeatedly to web up the EMP.	Нажимайте правый курок, чтобы заплести ЭМИ паутиной.
+TUT_CTNS_SS_CHASE_DESTROYDRONES	Pull your right trigger to destroy drones with your web shooters.	Нажимайте правый курок, чтобы уничтожать дроны паутиной.
+TUT_WS_INVISIBLE_DESTROYDRONE	Pull your right trigger to *destroy* the *drone*.	Нажмите правый курок, чтобы *уничтожить* *дрон*.
+TUT_WS_INVISIBLE_DRONE	Get *close* to the *drone* while *invisible* and pull your right trigger.	Подойдите к *дрону* в режиме *невидимости* и нажмите правый курок.
+TUT_WS_SPIDERBOT2_WEBCRIMINAL	Pull your right trigger repeatedly until the enemy is webbed down.	Нажимайте правый курок, пока враг не будет оплетён паутиной.
+TEXT_SPIDERBOT_THUG_WEB_TUT	Pull your right trigger repeatedly until the enemy is webbed down.	Нажимайте правый курок, пока враг не будет оплетён паутиной.
+HELP_A1_FISK_WEBFISK	Pull your right trigger *repeatedly* to web up Fisk.	Нажимайте правый курок *много раз подряд*, чтобы заплести Фиска.
+HELP_WEBSHOOTER	Pull your right trigger repeatedly to web up enemies.	Нажимайте правый курок много раз подряд, чтобы заплетать врагов.
+HELP_WEB_HEAVY	Pull your right trigger repeatedly to web up Brutes.	Нажимайте правый курок много раз подряд, чтобы заплетать громил.
+HELP_TASKMASTER_WEBTHROWBOMBS	Pull your right trigger repeatedly to muffle thrown bombs for a bonus.	Нажимайте правый курок много раз подряд, чтобы заглушить брошенные бомбы и получить бонус.
+CTNS_TIP_BLACKCATSTAMINA	Deplete her stamina with your Web Shooters (your right trigger).	Истощайте её силы эжекторами паутины (правый курок).
+TUT_OBJ_OM_HAR_WS_STEAM_E08_2	Shoot the *smoking vents*: hold your left trigger and pull your right one.	Стреляйте по *дымящимся клапанам*: удерживайте левый курок и нажимайте правый.
+TUT_OM_ACID_LEAKS	Hold your left trigger and pull your right one to fire webs and *seal the leaks*.	Удерживайте левый курок и нажимайте правый, чтобы стрелять паутиной и *заделать течи*.
+TUT_OM_ASBESTOS_SEALGRATE	Hold your left trigger and pull your right one to *web* the grate and *seal it*.	Удерживайте левый курок и нажмите правый, чтобы *заплести* решётку и *заделать* её.
+TUT_OM_MIGRATION_HITSCREENS	Hold your left trigger, then pull your right one to hit the screens with *Electric Webs*.	Удерживайте левый курок, затем нажмите правый, чтобы попасть *электропаутиной* по экранам.
+HELP_GEN_DESTROYPOWERNODES	Hold your left trigger to aim and pull your right one to destroy transformers with *Web Shooters*.	Удерживайте левый курок для прицела и нажимайте правый, чтобы уничтожать трансформаторы *эжекторами паутины*.
+UI_HELP_DISTRACT_WITH_WEB_SHOOTER	Hold your left trigger to aim and pull your right one to shoot webs near an enemy and distract them.	Удерживайте левый курок для прицела и нажмите правый, чтобы выстрелить рядом с врагом и отвлечь его.
+TUT_AIM_TRIPMINE	Hold your left trigger to aim the Trip Mine at the boxes.	Удерживайте левый курок, чтобы прицелиться миной-ловушкой в ящики.
+TUT_FIRE_ELECTRICWEB	Pull your right trigger to fire Electric Web at an enemy.	Нажмите правый курок, чтобы выстрелить электропаутиной во врага.
+TUT_FIRE_IMPACTWEB	Pull your right trigger to fire Impact Web at an enemy.	Нажмите правый курок, чтобы выстрелить ударной паутиной во врага.
+TUT_FIRE_TRIPMINE	Pull your right trigger to launch the Trip Mine.	Нажмите правый курок, чтобы поставить мину-ловушку.
+TUT_SHOOT_ELECTRICWEB	Pull your right trigger to shoot the Electric Web.	Нажмите правый курок, чтобы выстрелить электропаутиной.
+HELP_FIRE_IMPACTWEB	Pull your right trigger to fire an *Impact Web* at an enemy.	Нажмите правый курок, чтобы выстрелить *ударной паутиной* во врага.
+HELP_FIRE_WEBBOMB	Pull your right trigger to fire a *Web Bomb* at an enemy.	Нажмите правый курок, чтобы выстрелить *паутинной бомбой* во врага.
+HELP_SHIPYARD_FIREELECTRICWEB	Pull your right trigger to shoot the Electric Web.	Нажмите правый курок, чтобы выстрелить электропаутиной.
+CTRL_ACTION_USEGADGET	Right trigger: Use Gadget	Правый курок: использовать гаджет
+CTNS_PROMPT_BC_IMPACTWEB	Right trigger: Impact Web	Правый курок: ударная паутина
+CTRL_BUTTONS_ELECTRICWEBS	Point a free hand, pull its trigger	Наведите свободную руку и нажмите её курок
+TIPS_LOADING_014	To build up webbing on enemies, point a free hand at them and pull its trigger *rapidly*. Enemies near walls will get stuck when enough webs have built up on them.	Чтобы оплести врага, наведите на него свободную руку и нажимайте её курок *быстро*. Враги у стен прилипнут, когда паутины наберётся достаточно.
+MOVES_WEBSHOOTER_BTNS	Free hand's trigger, rapidly	Курок свободной руки, быстро
+
+# The gadget wheel (hold X, move that hand toward a gadget, let go of X)
+TUT_WEAPONWHEEL	Hold X to bring up the *Gadget Select* in front of that hand.	Удерживайте X, чтобы вызвать *селектор гаджетов* перед этой рукой.
+TUT_WEAPONWHEEL_ALT	Hold X to bring up the *Gadget Select* in front of that hand.	Удерживайте X, чтобы вызвать *селектор гаджетов* перед этой рукой.
+TUT_WEAPONWHEEL_TOGGLE	Hold X to bring up the *Gadget Select* in front of that hand.	Удерживайте X, чтобы вызвать *селектор гаджетов* перед этой рукой.
+TUT_WEAPONWHEEL_TOGGLE_SELECT	Move your hand toward the gadget and let go of X to select it.	Подведите руку к гаджету и отпустите X, чтобы выбрать его.
+TUT_GADGETSELECT	Move your hand toward a gadget and let go of X to select it.	Подведите руку к гаджету и отпустите X, чтобы выбрать его.
+TUT_EQUIP_ELECTRICWEB	Move your hand toward Electric Web and let go of X.	Подведите руку к электропаутине и отпустите X.
+TUT_EQUIP_IMPACTWEB	Move your hand toward Impact Web and let go of X.	Подведите руку к ударной паутине и отпустите X.
+TUT_EQUIP_TRIPWIRE	Move your hand toward Trip Mine and let go of X.	Подведите руку к мине-ловушке и отпустите X.
+TUT_EQUIP_WEBBOMB	Move your hand toward Web Bomb and let go of X.	Подведите руку к паутинной бомбе и отпустите X.
+TUT_IMPACTWEBSELECT	Hold X for the Gadget Select, move your hand toward the Impact Web and let go of X.	Удерживайте X для селектора гаджетов, подведите руку к ударной паутине и отпустите X.
+TUT_IMPACTWEBSELECT_ALT	Hold X for the Gadget Select, move your hand toward the Impact Web and let go of X.	Удерживайте X для селектора гаджетов, подведите руку к ударной паутине и отпустите X.
+TUT_IMPACTWEBSELECT_TOGGLE	Hold X for the Gadget Select, move your hand toward the Impact Web and let go of X.	Удерживайте X для селектора гаджетов, подведите руку к ударной паутине и отпустите X.
+TUT_WEBSHOOTERSELECT	Hold X for the Gadget Select, move your hand toward the Web Shooter and let go of X.	Удерживайте X для селектора гаджетов, подведите руку к эжектору паутины и отпустите X.
+TUT_WEBSHOOTERSELECT_ALT	Hold X for the Gadget Select, move your hand toward the Web Shooter and let go of X.	Удерживайте X для селектора гаджетов, подведите руку к эжектору паутины и отпустите X.
+TUT_WEBSHOOTERSELECT_TOGGLE	Hold X for the Gadget Select, move your hand toward the Web Shooter and let go of X.	Удерживайте X для селектора гаджетов, подведите руку к эжектору паутины и отпустите X.
+HELP_SHIPYARD_ELECTRICWEBSELECT	Hold X for the Gadget Select, move your hand toward the Electric Web and let go of X.	Удерживайте X для селектора гаджетов, подведите руку к электропаутине и отпустите X.
+HELP_SHIPYARD_ELECTRICWEBSELECT_ALT	Hold X for the Gadget Select, move your hand toward the Electric Web and let go of X.	Удерживайте X для селектора гаджетов, подведите руку к электропаутине и отпустите X.
+HELP_SHIPYARD_ELECTRICWEBSELECT_TOGGLE	Hold X for the Gadget Select, move your hand toward the Electric Web and let go of X.	Удерживайте X для селектора гаджетов, подведите руку к электропаутине и отпустите X.
+HELP_SHIPYARD_SWITCHGADGETS	Hold X, move your hand toward another gadget and let go of X to switch.	Удерживайте X, подведите руку к другому гаджету и отпустите X, чтобы сменить его.
+HELP_SHIPYARD_ELECTRICWEB	Right stick up: Electric Web	Правый стик вверх: электропаутина
+TUT_CTNS_SB_GADGET_QUICKSWITCH	Hold X, move your hand toward another gadget and let go of X to switch.	Удерживайте X, подведите руку к другому гаджету и отпустите X, чтобы сменить его.
+TIPS_LOADING_054	Hold X, move your hand toward a gadget and let go of X to *swap* to it.	Удерживайте X, подведите руку к гаджету и отпустите X, чтобы *переключиться* на него.
+
+# Throwing and yanking (the game's LB + RB is X; its yank at an enemy is Y)
+TUT_THROWOBJECTS	Hold X to throw objects.	Удерживайте X, чтобы бросить предмет.
+TUT_YANK_AND_THROW_TURRET	Hold X to yank and throw turrets	Удерживайте X, чтобы сдёрнуть и бросить турель.
+TUT_OM_ASBESTOS_THOWBARRELS	Throw the barrels into the ocean with X.	Бросьте бочки в океан с помощью X.
+TEXT_OM_GREN_FISH_YANKBARRELS	Yank the barrels out of the water with X	Выдерните бочки из воды с помощью X.
+HELP_GEN_THROW	Hold X to throw.	Удерживайте X, чтобы бросить.
+HELP_TASKMASTER_DISPOSEBOMBS	Hold X to dispose of bombs when in range.	Удерживайте X рядом с бомбой, чтобы обезвредить её.
+HELP_WS_ASBESTOS_NEUTRALIZE	Hold X to neutralize the chemical.	Удерживайте X, чтобы нейтрализовать химикат.
+HELP_WS_ASBESTOS_THROWFROMAIR	Hold X while in the air to throw concrete bags.	Удерживайте X в воздухе, чтобы бросать мешки с бетоном.
+CHALLENGE_BOMB_TUT_DISPOSEBOMB	Hold X to dispose of the bomb when in range.	Удерживайте X рядом с бомбой, чтобы обезвредить её.
+SKILL_UPGRADE_ROCKETRETURN_DESC	Press X to throw rockets back at enemies.	Нажимайте X, чтобы бросать ракеты обратно во врагов.
+MOVES_YANK_OBJECT_BTNS	Hold X	Удерживайте X
+TUT_YANK	Hold Y to *yank* enemies, or shoot a web at one and pull your hand back sharply.	Удерживайте Y, чтобы *сдёрнуть* врага, или выстрелите в него паутиной и резко отдёрните руку.
+TUT_LAUNCH_AND_YANK	Swing a fist up into an enemy (or hold X), then hold Y to *Air Launch* and *yank* them down.	Сделайте апперкот (или удерживайте X), затем удерживайте Y, чтобы *подбросить в воздух* и *сдёрнуть* врага.
+TIPS_LOADING_007	Disarm enemies by holding Y to yank away their weapon.	Обезоружьте врага: удерживайте Y, чтобы выдернуть его оружие.
+TIPS_LOADING_008	While in the air, *hold* Y to yank enemies up to you. Chain this with other air combat moves to stay above enemies.	В воздухе *удерживайте* Y, чтобы подтянуть врага к себе. Чередуйте с воздушными приёмами, чтобы держаться выше врагов.
+TIPS_LOADING_032	After launching an enemy into the air, hold Y to yank them down and *slam* them into other enemies.	Подбросив врага в воздух, удерживайте Y, чтобы *сдёрнуть* его на других врагов.
+SKILL_UPGRADE_AIRYANK_DESC	Hold Y while in the air to yank enemies upwards and enable air combat moves.	В воздухе удерживайте Y, чтобы поднимать врагов вверх и открывать воздушные приёмы.
+SKILL_UPGRADE_YANKANDTHROW_DESC	Hold Y to hurl yanked weapons back at enemies with concussive force.	Удерживайте Y, чтобы бросить выдернутое оружие во врага с оглушающей силой.
+SKILL_UPGRADE_YANKDOWN_DESC	Hold Y after knocking enemies into the air to yank them back down with concussive force.	Подкинув врага в воздух, удерживайте Y, чтобы оглушающе сдёрнуть его обратно.
+SKILL_UPGRADE_YANKHEAVYWEAPONS_DESC	Hold Y to yank heavy arms like rifles, launchers, and shields away from enemies.	Удерживайте Y, чтобы выдернуть из рук врага винтовки, гранатомёты и щиты.
+SKILL_UPGRADE_YANKSMALLARMS_DESC	Hold Y to yank small arms like pistols and batons right out of enemies' hands.	Удерживайте Y, чтобы выдернуть из рук врага пистолеты и дубинки.
+
+# Fighting with your fists (a fast fist is the game's X; a fist swung up its Air Launch while it asks for X)
+HELP_BASIC_ATTACK	Throw a fast fist at an enemy to *attack*.	Быстрый кулак во врага — *атака*.
+HELP_BUILD_FOCUS_01	Punch enemies to build *Focus*: a fast fist into them lands a blow.	Бейте врагов, чтобы копить *концентрацию*: быстрый кулак наносит удар.
+HELP_AIR_COMBO	In the air, keep punching the enemy beside you to perform an *Air Combo*.	В воздухе бейте врага рядом с собой, чтобы провести *воздушную серию*.
+HELP_AIR_LAUNCH	Swing a fist up into an enemy, or hold X, to perform an *Air Launch*.	Взбросьте кулак в подбородок врага или удерживайте X, чтобы выполнить *подбрасывание в воздух*.
+HELP_GEN_BREAKBLOCK	Swing a fist up into the enemy, or hold X, to break block.	Взбросьте кулак в врага или удерживайте X, чтобы пробить блок.
+TUT_BREAKGUARD	Swing a fist up into a shield enemy, or hold X, to break their guard with an Air Launcher.	Взбросьте кулак в врага со щитом или удерживайте X, чтобы подбрасыванием пробить его защиту.
+HELP_GEN_COMBATCONTROLS	A fast fist: Melee Attack<br>B: Dodge<br>A punch toward a far enemy: Web Strike<br>Free hand's trigger: Web Shooter	Быстрый кулак: атака в рукопашной<br>B: уклонение<br>Кулак в дальнего врага: паутинный удар<br>Курок свободной руки: эжектор паутины
+TIPS_LOADING_003	Swing or fall fast into an enemy to *Swing Kick* them and send them flying. Swing kicks are good for chaining into air combat attacks.	Втараньте врага с раскачки или падения, чтобы *ударить с раскачки* и отбросить его. Такой удар хорош для перехода в воздушный бой.
+TIPS_LOADING_043	Swing a fist up into enemies with melee weapons to *launch* them into the air.	Взбросьте кулак в врага с оружием ближнего боя, чтобы *подбросить* его в воздух.
+MOVES_BASICATTACK_BTNS	A fast fist	Быстрый кулак
+MOVES_COMBO_BTNS	Four punches in a row	Четыре удара подряд
+MOVES_AIRCOMBO_BTNS	Four punches in the air	Четыре удара в воздухе
+MOVES_AIRLAUNCH_BTNS	Fist swung up into the enemy	Взброшенный вверх кулак
+MOVES_AIRLAUNCH_DESC	Swing a fist up into an enemy to launch them into the air. A great way to begin air combat.	Взбросьте кулак в врага, чтобы подбросить его в воздух. Отличный способ начать воздушный бой.
+MOVES_LAUNCHFOLLOWUP_BTNS	Fist swung up, then a punch	Кулак вверх, затем удар
+MOVES_AIRSLAM_BTNS	Punch down at the enemy	Удар вниз по врагу
+MOVES_AIRSLAM_DESC	While in the air, punch down at an enemy to slam them back to the ground.	В воздухе ударьте вниз по врагу, чтобы обрушить его на землю.
+MOVES_YANKDOWN_BTNS	Fist swung up, then punch down	Кулак вверх, затем удар вниз
+MOVES_SWINGKICK_BTNS	Swing fast into the enemy	Втараньте врага с разгона
+MOVES_SWINGKICK_DESC	Swing, zip or fall fast into the ringed enemy to kick them feet first and send them flying.	С раскачки, подтягивания или падения врежьтесь в помеченного врага ногами вперёд, чтобы отбросить его.
+SKILL_UPGRADE_SWINGKICK_DESC	Swing or fall fast into an enemy to Swing Kick them and send them flying.	Втараньте врага с раскачки или падения, чтобы ударить с раскачки и отбросить его.
+MOVES_WEBSTRIKE_BTNS	Punch toward a far enemy, or Y	Кулак в дальнего врага или Y
+MOVES_GROUNDSTRIKE_BTNS	Both fists down hard, in the air	Оба кулака резко вниз, в воздухе
+MOVES_GROUNDSTRIKE_DESC	In a fight, in the air, throw both fists down together, hard, to smash the ground. Can be performed from the air at higher elevations. Blast range and damage increases when used from higher elevation.	В бою, в воздухе бросьте оба кулака вниз одновременно, чтобы ударить по земле. Чем выше, тем больше радиус и урон.
+SKILL_UPGRADE_GROUNDSTRIKE_DESC	After leaping off an enemy or from air combat, throw both fists down together, hard, to smash the ground with explosive force.	Оттолкнувшись от врага или из воздушного боя, бросьте оба кулака вниз, чтобы взрывно ударить по земле.
+CTRL_BUTTONS_GROUNDSTRIKE	Both fists down hard, in the air	Оба кулака резко вниз, в воздухе
+
+# The Moves List's other rows, their buttons in plain text
+MOVES_AIRTHROW_BTNS	Hold Y	Удерживайте Y
+MOVES_AIRYANK_BTNS	Hold Y	Удерживайте Y
+MOVES_BASICATTACK_YANKENEMY_BTNS	Hold Y	Удерживайте Y
+MOVES_DISARMENEMY_BTNS	Hold Y	Удерживайте Y
+MOVES_WEBGRAB_BTNS	Hold Y	Удерживайте Y
+MOVES_SPINCYCLE_BTNS	Hold Y, then tap Y, Y, Y	Удерживайте Y, затем Y, Y, Y
+MOVES_THROW_BTNS	X, then hold Y	X, затем удерживайте Y
+MOVES_DODGE_BTNS	B	B
+MOVES_PERFECTDODGE_BTNS	B, at the last moment	B в последний момент
+MOVES_LONGDODGE_BTNS	B, then A	B, затем A
+MOVES_DODGEUNDER_BTNS	X, then B	X, затем B
+MOVES_WALLDODGE_BTNS	B into a wall, then X	B к стене, затем X
+MOVES_LEAPOFF_BTNS	X, then A	X, затем A
+MOVES_JUMP_BTNS	A	A
+MOVES_QUICKRECOVERY_BTNS	A as you roll	A во время кувырка
+MOVES_WALLJUMP_BTNS	A, running up a wall	A при беге по стене
+MOVES_WALLCORNERING_BTNS	Hold B	Удерживайте B
+
+# Finishers and the suit power (the game's B + Y; L3 + R3: both hands together at your chest, both triggers)
+CTRL_ACTION_FINISHER	B + Y: Finisher	B + Y: добивание
+UI_HELP_ACTIVE_FINISHER	Press B and Y together near an enemy to finish them.	Нажмите B и Y рядом с врагом, чтобы добить его.
+TIPS_LOADING_019	Build up your *Focus* and press B and Y together to instantly finish an enemy. The more *Focus* you have the more *damage* you do.	Копите *концентрацию* и нажмите B и Y, чтобы мгновенно добить врага. Чем больше *концентрации*, тем больше *урона*.
+MOVES_FINISHER_BTNS	B and Y together	B и Y вместе
+HELP_SUIT_POWER	Hold both hands together at your chest and pull both triggers to activate your *Suit Power*.	Сожмите обе руки у груди и нажмите оба курка, чтобы включить *функцию костюма*.
+TEXT_SUITPOWER_ACTIVATE	Hold both hands together at your chest and pull both triggers to activate.	Сожмите обе руки у груди и нажмите оба курка, чтобы включить её.
+UI_HELP_FOCUS_MODE	Hold both hands together at your chest and pull both triggers to activate Focus Mode.	Сожмите обе руки у груди и нажмите оба курка, чтобы включить режим концентрации.
+TUT_A3_OTTOFIGHT_GADGETAMMO	Activate your Suit Power (both hands at your chest, both triggers) to regenerate gadget refills.	Включите функцию костюма (обе руки у груди, оба курка), чтобы восстановить заряды гаджетов.
+
+# Healing (the game's D-pad down: the right stick pushed down and held)
+HELP_ACTIVATE_HEAL	Push the right stick straight down and hold it to *heal*.	Правый стик вниз до упора и удерживайте, чтобы *подлечиться*.
+TIPS_LOADING_031	Push the right stick straight down and hold it to use *Focus* and heal.	Правый стик вниз до упора и удерживайте, чтобы потратить *концентрацию* и подлечиться.
+MOVES_REGEN_BTNS	Right stick down, hold	Правый стик вниз, удерж.
+
+# Swinging, diving, running and walls
+HUD_MSG_SWING	Squeeze a grip and hold it: Swing	Сожмите грипс и удерживайте: раскачка
+HUD_MSG_WEBZIP	Pull your hand back sharply: Web Zip	Резко отдёрните руку: подтягивание
+HELP_GEN_SWING	Squeeze a grip to shoot a web and keep holding it to *swing*.	Сожмите грипс, чтобы выстрелить паутиной, и держите его для *раскачки*.
+HELP_GEN_SWING_RELEASE	Let go of the grip to detach.	Отпустите грипс, чтобы отцепиться.
+HELP_GEN_SWINGCONTROLSCOMBINED	Hold a grip to *Swing* <br>Pull that hand back sharply to *Web Zip*.	Держите грипс для *раскачки* <br>Резко отдёрните эту руку для *подтягивания*.
+HELP_GEN_SWING_JUMP	Let go of the grip at the top of a swing to *jump* off it and *gain speed*.	Отпустите грипс на вершине раскачки, чтобы *спрыгнуть* с неё и *набрать скорость*.
+HELP_GEN_PAKOURTOSWING	Press A to *jump*, then squeeze a grip to *swing*.	Нажмите A, чтобы *прыгнуть*, затем сожмите грипс для *раскачки*.
+HELP_JUMP_AND_SWING	Press A to jump, then squeeze a grip to swing.	Нажмите A, чтобы прыгнуть, затем сожмите грипс для раскачки.
+CTRL_BUTTONS_JUMPANDSWING	A, then hold a grip	A, затем удерживайте грипс
+TUT_DIVESWING	Squeeze a grip as you dive to swing out with greater speed.	Сожмите грипс в пикировании, чтобы выйти в раскачку с большей скоростью.
+TIPS_LOADING_009	To quickly change direction while swinging, shoot a web the new way and pull that hand back sharply to *Web Zip*.	Чтобы быстро сменить направление, выстрелите паутиной в новую сторону и резко отдёрните эту руку — *подтягивание*.
+TIPS_LOADING_011	To *Point Launch*, zip to a point (push the right stick up and hold it) and then press A right before landing.	Для *прыжка из точки* подтянитесь к точке (правый стик вверх и удерживайте) и нажмите A прямо перед приземлением.
+TIPS_LOADING_012	Let go and fall before your next web to *gain speed* while swinging. The farther you fall the more speed you gain.	Отпускайте паутину и падайте перед следующим выстрелом, чтобы *набрать скорость* в раскачке. Чем дольше падение, тем больше скорость.
+MOVES_SWING_BTNS	Hold a grip	Удерживайте грипс
+MOVES_WEBZIP_BTNS	Pull a web's hand back sharply	Резко отдёрните руку с паутиной
+MOVES_WEBZIP_DESC	While in the air, pull the hand that holds a web back sharply to zip to where it holds. Web Zip is great for maintaining altitude and changing direction.	В воздухе резко отдёрните руку с паутиной, чтобы подтянуться к точке крепления. Подтягивание отлично держит высоту и меняет направление.
+MOVES_PERCHZIP_BTNS	Right stick up, hold	Правый стик вверх, удерж.
+MOVES_PERCHLAUNCH_BTNS	Right stick up, hold, then A	Правый стик вверх, удерж., затем A
+TUT_OM_CHIN_DIVE_DIVE_150M	Dive (click the left stick in the air) for 150 meters, then swing.	Пикируйте (клик левого стика в воздухе) 150 метров, затем раскачка.
+TUT_OM_WS_DIVE_250M	Click the left stick in the air to *dive* for 100 Meters, then *swing out*.	Кликните левый стик в воздухе, чтобы *спикировать* 100 метров, затем *выйдите в раскачку*.
+TUT_OM_WS_DIVE_300M	Click the left stick in the air to *dive* for 250 Meters, then *swing out*.	Кликните левый стик в воздухе, чтобы *спикировать* 250 метров, затем *выйдите в раскачку*.
+HELP_GEN_DIVE	Click the left stick while in the air to *dive*.	Кликните левый стик в воздухе, чтобы *спикировать*.
+UI_HELP_DIVE	Click the left stick in the air to dive and gain speed.	Кликните левый стик в воздухе, чтобы спикировать и набрать скорость.
+CTRL_ACTION_DIVE	Left stick click: Dive	Клик левого стика: пикирование
+UI_HELP_ENTER_PERCH_FROM_GROUND	Click the left stick to perch near a ledge.	Кликните левый стик, чтобы усесться у уступа.
+TUT_CRAWL_DROP	Click and hold the left stick to drop.	Кликните и удерживайте левый стик, чтобы спрыгнуть вниз.
+TUT_HANG	Pull your left trigger to hang.	Нажмите левый курок, чтобы повиснуть.
+UI_HELP_CEILING_HANG	Pull your left trigger to hang from the ceiling.	Нажмите левый курок, чтобы повиснуть под потолком.
+TUT_PARKOUR	Push the left stick forward and hold your right trigger to *parkour*.	Отведите левый стик вперёд и удерживайте правый курок для *паркура*.
+# The game shows its keyboard's line in place of the one above while the keyboard was the last device it saw.
+TUT_PARKOUR_MKB	Push the left stick forward and hold your right trigger to *parkour*.	Отведите левый стик вперёд и удерживайте правый курок для *паркура*.
+TUT_QUICKCROUCH	Hold your right trigger to move quickly.	Удерживайте правый курок для быстрого перемещения.
+HINT_A1_GALLERY_QUICK_MOVE_WHILE_CROUCHING	Hold your right trigger to move quickly	Удерживайте правый курок для быстрого перемещения
+HELP_GEN_PARKOUR	Hold your right trigger to *parkour*.	Удерживайте правый курок для *паркура*.
+HELP_GEN_SPRINT	Hold your right trigger to *sprint*.	Удерживайте правый курок для *бега*.
+TUT_BC02_CHASE_EMP_TIP	The EMP temporarily disabled your webs! Hold your right trigger to keep up with Black Cat.	ЭМИ временно отключил паутину! Удерживайте правый курок, чтобы не отстать от Чёрной Кошки.
+TIPS_LOADING_017	Run with the left stick. Turn on NATIVE RUN (Settings, VR MOVEMENT) to *sprint* and *parkour* over objects.	Бег — левым стиком. РОДНОЙ БЕГ (в параметрах: ДВИЖЕНИЕ VR) даст *спринт* и *паркур* через препятствия.
+TUT_WALLRUN	Swing or jump into a *wall* at speed to *Wall Run* along it.	Втараньтесь или спрыгните в *стену* на скорости, чтобы *пробежать* по ней.
+HELP_FISK_WALLRUN	Swing or jump into a wall at speed to *Wall Run*.	Втараньтесь или спрыгните в стену на скорости для *бега по стене*.
+HELP_PENTHOUSE_WALLRUN	Swing or jump into a wall at speed to *Wall Run*.	Втараньтесь или спрыгните в стену на скорости для *бега по стене*.
+HELP_GEN_RUNUPWALLS	Walk into a *wall* with the left stick to step onto it, and keep pushing to go *up*.	Войдите левым стиком в *стену*, чтобы встать на неё, и продолжайте для *подъёма*.
+MOVES_WALLRUN_BTNS	Swing fast into a wall	Втараньтесь в стену на скорости
+MOVES_WALLRUN_DESC	Swing or jump into a wall at speed to run along it.	Втараньтесь или спрыгните в стену на скорости, чтобы бежать по ней.
+MOVES_CHARGEJUMP_BTNS	Hold A on the ground, let go	На земле удерживайте A, отпустите
+MOVES_CHARGEJUMP_DESC	On the ground, hold A to build up charge, then let go for a huge leap. Tilt the left stick to leap forward too.	На земле удерживайте A для заряда, отпустите для огромного прыжка. Левый стик — прыжок вперёд.
+SKILL_UPGRADE_CHARGEJUMP_DESC	On the ground, hold A to build up charge, then let go for a huge leap.	На земле удерживайте A для заряда, отпустите для огромного прыжка.
+HUD_MSG_LONG_DODGE	Left trigger + B: Long Dodge	Левый курок + B: дальнее уклонение
+
+# The D-pad's other ways (the right stick pushed that way while the line is up), the camera, the menus
+TUT_BC_04_FINALE_BLACKCAT_TAKEDOWN	Push the right stick right on [BLACKCAT_ICON] *marked* enemies to request a *Black Cat Takedown*.	Правый стик вправо на [BLACKCAT_ICON] *отмеченных* врагах, чтобы попросить *атаку Чёрной Кошки*.
+CTRL_ACTION_BC_TAKEDOWN	Right stick right: Black Cat Takedown	Правый стик вправо: атака Чёрной Кошки
+CTRL_ACTION_DISABLECAM	Right stick up: Disable Camera	Правый стик вверх: отключить камеру
+TUT_OM_PIGEON_DISPERSEVACCINE	Pull your left trigger to *disperse vaccine*.	Нажмите левый курок, чтобы *распылить вакцину*.
+TUT_OM_SMOG_EQUIPCAM	Reach behind your hip for your phone and open CAMERA to equip the *camera*.	Достаньте телефон за бедром и откройте «КАМЕРА», чтобы взять *камеру*.
+HELP_EQUIP_CAMERA	Reach behind your hip for your phone and open CAMERA to equip your *Camera*.	Достаньте телефон за бедром и откройте «КАМЕРА», чтобы взять *камеру*.
+HELP_AIM_CAMERA	Hold your left trigger to aim the *Camera*.	Удерживайте левый курок, чтобы навести *камеру*.
+HELP_AIM_CAMERA_TOGGLE	Pull your left trigger to aim the *Camera*.	Нажмите левый курок, чтобы навести *камеру*.
+HELP_SNAP_PHOTO	Pull your right trigger when the viewfinder turns green to take a photo.	Нажмите правый курок, когда видоискатель станет зелёным, чтобы сделать снимок.
+TUT_CTNS_HH_TAKE_PHOTO	Pull your right trigger to take a photo.	Нажмите правый курок, чтобы сделать снимок.
+CTNS_HELP_PHOTOCONTROLS	Pull your left trigger to zoom, then your right trigger to take a picture	Нажмите левый курок для фокусировки, затем правый для снимка
+CTRL_BUTTONS_PHOTOS	Hold left trigger, pull right trigger	Удерживайте левый курок, нажмите правый
+HELP_A2_AUNTMAY_FUSEBOXES	Hold your left trigger and Y: Web Fuse Boxes	Удерживайте левый курок и Y: заплести предохранители паутиной
+HELP_A2_GCT_LOOK	Turn your head to *look around*.	Поверните голову, чтобы *осмотреться*.
+TUT_ACCESSSKILLTREE	Reach behind your hip for your phone and open MENU to access the *Skill Tree*.	Достаньте телефон за бедром и откройте «МЕНЮ», чтобы попасть в *древо навыков*.
+TUT_OPEN_GADGETPAGE	Reach behind your hip for your phone and open MENU for the Gadget Page	Достаньте телефон за бедром и откройте «МЕНЮ» для страницы гаджетов
+TUT_MISSIONSELECT	Open MENU on your phone to switch between available *Missions* on the missions page.	Откройте «МЕНЮ» на телефоне, чтобы переключаться между доступными *заданиями* на их странице.
+TUT_FASTTRAVEL_02	Open MENU on your phone, highlight F.E.A.S.T. in the map, and hold Y to Fast Travel.	Откройте «МЕНЮ» на телефоне, выберите П.И.Р. на карте и удерживайте Y для быстрого перемещения.
+HELP_GEN_VIEWMAP	Reach behind your hip for your phone and open MENU to view the map.	Достаньте телефон за бедром и откройте «МЕНЮ», чтобы посмотреть карту.
+HUD_ALERT_MULTIPLEMISSIONSAVAILABLE	Open MENU on your phone to switch to other missions on the Missions Page.	Откройте «МЕНЮ» на телефоне, чтобы выбрать другое задание на их странице.
+HUD_ABANDONMISSION_ALERT	You can leave any activity by pressing the Menu button, then 'Abandon Mission'	Любое действие можно прервать: нажмите кнопку меню, затем «Прервать задание».
+
+# The rest of the game's lines that name a button: written out in plain text, the motion said where VR does
+# it its own way (a punch is the game's X while it asks for one, a quick step aside its dodge while
+# Spider-Sense warns). Hint cards' "Press A to continue", the HUD's "Y: Interact".
+BTN_A1_SUITCRAFTING_OPENATTACHMENT	PRESS A TO OPEN ATTACHMENT	НАЖМИТЕ A, ЧТОБЫ ОТКРЫТЬ ВЛОЖЕНИЕ
+BTN_ADJUSTTIME	Y: Adjust Time	Y: изменить время
+BTN_MICHAELS_03_OSCORP_EXIT	Press B to exit.	Нажмите B для выхода.
+BTN_MICHAELS_03_OSCORP_NEXTSLIDE	A: NEXT SLIDE	A: СЛЕДУЮЩИЙ СЛАЙД
+BTN_MOVES_CONTROLLERLAYOUT	PRESS Y TO VIEW CONTROLLER LAYOUT	НАЖМИТЕ Y, ЧТОБЫ ПОСМОТРЕТЬ СХЕМУ УПРАВЛЕНИЯ
+CIRCUIT_GEN_BEGINDEBUG	PRESS A TO BEGIN DEBUGGING COMPONENT	НАЖМИТЕ A, ЧТОБЫ НАЧАТЬ ОТЛАДКУ КОМПОНЕНТА
+CIRCUIT_GEN_BEGINDIAG	PRESS A TO BEGIN DIAGNOSTICS	НАЖМИТЕ A, ЧТОБЫ НАЧАТЬ ДИАГНОСТИКУ
+CIRCUIT_GEN_NEXTCOMPONENT	PRESS A FOR NEXT COMPONENT	НАЖМИТЕ A — СЛЕДУЮЩИЙ КОМПОНЕНТ
+CIRCUIT_OTTOLEAVES_CRITFAILURE_CONTINUE	PRESS A TO CONTINUE	НАЖМИТЕ A, ЧТОБЫ ПРОДОЛЖИТЬ
+CTNS_CTRL_MJRUN	Hold your right trigger to run	Удерживайте правый курок для бега
+CTNS_DLC_UNLOCKED_CAMPAIGN_BODY	Use the DLC tab of the game menu (MENU on your phone) to access &quot;The City That Never Sleeps&quot; campaigns.	Кампании «Город, который никогда не спит» — на вкладке DLC игрового меню («МЕНЮ» на телефоне).
+CTNS_HELP_TRUCKENEMIES	Press A to surprise enemies	Нажмите A для внезапной атаки
+CTRL_ACTION_AIRLAUNCH	Fist swung up, or hold X: Air Launch	Кулак вверх или X: подброс в воздух
+CTRL_ACTION_ATTACH	X: Attach	X: закрепиться
+CTRL_ACTION_DODGEUNDER	X, then B: Dodge Under Legs	X, затем B: подкат под ноги
+CTRL_ACTION_MILES_AIMTOHACK	Left trigger: Aim to Hack	Левый курок: прицел для взлома
+CTRL_ACTION_MJ_REQ_DISTRACTION	X: Request Distraction	X: попросить отвлечь
+CTRL_ACTION_MJ_REQ_TAKEDOWN	X: Request Takedown	X: указать нокаут
+CTRL_ACTION_PERCHTAKEDOWN	Punch or X: Perch Takedown	Удар или X: нокаут сверху
+CTRL_ACTION_POINTLAUNCH	A: Point Launch	A: прыжок из точки
+CTRL_ACTION_PULL	Hold X: Pull	Удерживайте X: тянуть
+CTRL_ACTION_QUICKRECOVERY	A: Quick Recovery	A: быстрый отскок
+CTRL_ACTION_TAKEDOWN	Punch or X: Takedown	Удар или X: нокаут
+CTRL_ACTION_TARGETSELECT	Left stick: Target Select	Левый стик: выбор цели
+CTRL_ACTION_THROW	Hold X: Throw	Удерживайте X: бросить
+CTRL_ACTION_WEBSTRIKE	Y or a punch from afar: Web Strike	Y или кулак издалека: паутинный удар
+CTRL_ACTION_WEBSTRIKE_TAKEDOWN	Y: Web Strike Takedown	Y: нокаут паутинным ударом
+CTRL_ACTION_ZIP	Pull your hand back sharply: Zip	Резко отдёрните руку: подтягивание
+CTRL_MJ_AIMCAMERA	Hold your left trigger to Aim Camera.	Удерживайте левый курок, чтобы навести камеру.
+CTRL_MJ_TAKEPHOTO	Pull your right trigger to Take Photo.	Нажмите правый курок, чтобы сделать снимок.
+CTRL_STEALTHTAKEDOWN	Punch or press X behind an enemy for a Stealth Takedown.	Удар или X за спиной врага — бесшумный нокаут.
+ERROR_CLOSE	B: Close	B: закрыть
+GAME_WAYPOINTS_SHOWONPING_DESC	Mission waypoint icons are shown when you scan (a hand raised beside your head, its trigger pulled).	Значки маршрутов заданий появляются при сканировании (рука у виска, нажат её курок).
+HELP_ATTACK_FROM_BEHIND	Punch or press X to attack from behind.	Удар или X — атака со спины.
+HELP_BC04_FINALE_HELICOPTERATTACH	Press Y to attach to the helicopter	Нажмите Y, чтобы зацепиться за вертолёт
+HELP_DODGE	Press B, or step or lean quickly to a side, to *dodge*.	Нажмите B или быстро шагните в сторону, чтобы *уклониться*.
+HELP_DODGE_DIRECTIONAL	Press B with the left stick pushed to a side, or step that way, to *dodge to the side*.	Нажмите B с левым стиком в сторону или шагните туда, чтобы *уклониться вбок*.
+HELP_DODGE_UNDER_1	Press B to perform a *Dodge Under* move after an attack.	Нажмите B после атаки для *подката под ноги*.
+HELP_DODGE_UNDER_2	Press X then B to perform the *Dodge Under* move.	Нажмите X, затем B — *подкат под ноги*.
+HELP_DROP_CEILING	Press B to *drop* from the *ceiling*.	Нажмите B, чтобы *упасть* с *потолка*.
+HELP_GEN_DODGEUNDER	Press X then B to perform the *Dodge Under* move while in ground combat.	В бою на земле нажмите X, затем B — *подкат под ноги*.
+HELP_GEN_DRONECONTROLS	Left stick: Fly<br>X: Shock Enemy	Левый стик: полёт<br>X: удар током
+HELP_GEN_ENLARGEPHOTO	Click the right stick to *enlarge photo*.	Кликните правый стик, чтобы *увеличить снимок*.
+HELP_GEN_HACK	Hold Y to *hack*.	Удерживайте Y для *взлома*.
+HELP_GEN_HIGHLIGHTENEMIES	Click the left stick to *highlight enemies*.	Кликните левый стик, чтобы *подсветить врагов*.
+HELP_GEN_MILESVAULT	Push the left stick forward and press A to *vault*.	Отведите левый стик вперёд и нажмите A, чтобы *перепрыгнуть*.
+HELP_GEN_SEARCH	Click the left stick to *search*.	Кликните левый стик, чтобы *искать*.
+HELP_LEAP_OFF	Press X then A near an enemy to perform a *Leap Off* move.	Нажмите X, затем A рядом с врагом для *отталкивания от врага*.
+HELP_PENTHOUSE_WALLCRAWL	Walk into a wall with the left stick to Wall Crawl on it.	Войдите левым стиком в стену, чтобы ползти по ней.
+HELP_PERCH_TD	Punch or press X for *Perch Takedown*.	Удар или X — *нокаут сверху*.
+HELP_VENT_TD	Punch or press X for *Vent Takedown*.	Удар или X — *нападение из вентиляции*.
+HELP_WALL_ATTACK	Dodge onto a *wall* with B and press X to perform an *Off The Wall Attack*.	Уклонитесь с B на *стену* и нажмите X для *удара со стены*.
+HELP_WEBSTRIKE	Tap Y, or punch toward an enemy up to 10 m away, to *Web Strike*.	Нажмите Y или ударьте кулаком в сторону врага в 10 м — *паутинный удар*.
+HUD_BTN_ABANDONMISSION	B: ABANDON MISSION	B: ПРЕРВАТЬ ЗАДАНИЕ
+HUD_BTN_A_CONTINUE	A: CONTINUE	A: ПРОДОЛЖИТЬ
+HUD_BTN_RETRY	A: RETRY	A: ПОВТОР
+HUD_BTN_Y_RETRY	Y: RETRY	Y: ПОВТОР
+HUD_LEVEL_UP_UPGRADEBTN	Open MENU on your phone to Upgrade	Откройте «МЕНЮ» на телефоне для улучшения
+HUD_MSG_CONTINUE	PRESS A TO CONTINUE	НАЖМИТЕ A, ЧТОБЫ ПРОДОЛЖИТЬ
+HUD_MSG_COUNTER	Punch or X: Counter	Удар или X: контратака
+HUD_MSG_DODGE	B or a quick step aside: Dodge	B или быстрый шаг в сторону: уклонение
+HUD_MSG_EPIC_STRUGGLE	Mash X	Нажимайте X подряд
+HUD_MSG_HEAVY_MELEE	X + A: Heavy Melee	X + A: сильный удар
+HUD_MSG_JUMP	A: Jump	A: прыжок
+HUD_MSG_MELEE	Punch or X: Melee	Удар или X: рукопашная
+HUD_MSG_STRIKE	Y: Strike	Y: удар
+HUD_MSG_VIEWITEM	PRESS Y TO VIEW	НАЖМИТЕ Y ДЛЯ ПРОСМОТРА
+MAP_FASTTRAVELHERE	Hold A to Fast Travel Here	Удерживайте A для быстрого перехода сюда
+MDEMO_PROMPT_OPENDOOR	Y: Open Door	Y: открыть дверь
+MOVES_CEILINGHANG_BTNS	Left trigger	Левый курок
+MOVES_CEILINGHANG_DESC	While wall crawling on a ceiling, pull your left trigger to ceiling hang. While hanging, use the left stick to ascend or descend.	Ползя по потолку, нажмите левый курок, чтобы свеситься с него. Вися, левым стиком поднимайтесь или спускайтесь.
+MOVES_QUICKRECOVERY_DESC	After landing, press A during a roll to launch back into the air.	Приземлившись, нажмите A во время кувырка, чтобы снова взмыть в воздух.
+MOVES_SPINCYCLE_DESC	When throwing an enemy, rapidly tap Y during the throw to continue spinning enemies.	Бросая врага, быстро нажимайте Y во время броска, чтобы продолжить его раскрутку.
+MOVES_WALLCORNERING_DESC	Hold B near a building corner to automatically corner it.	Удерживайте B у угла здания, чтобы автоматически обогнуть его.
+MOVES_WALLJUMP_DESC	While running up a wall, tap A to move up faster.	При беге по стене нажмите A, чтобы подниматься быстрее.
+PROMPT_ EXTRACT_BACTERIA	Y: Extract Bacteria	Y: выделить бактерии
+PROMPT_A2_AUNTMAY_SWEEP	Y: Sweep	Y: убрать
+PROMPT_ACCESSCOMPUTER	Y: Access Computer	Y: использовать компьютер
+PROMPT_ACCESS_SERVER	Y: Access Server	Y: использовать сервер
+PROMPT_ACTIVATE	Y: Activate	Y: включить
+PROMPT_ACTIVATE_SPIDERBOT	Y: Activate Spider-bot	Y: запустить Паукобота
+PROMPT_ANSWERPHONE	Y: Take Phone	Y: взять телефон
+PROMPT_APPRECIATEART	Y: Appreciate Art	Y: оценить шедевр
+PROMPT_CHECKDOOR	Y: Check Door	Y: проверить дверь
+PROMPT_CHECKEMAIL	Y: Check E-mail	Y: проверить почту
+PROMPT_CHECKFOOTAGE	Y: Check Footage	Y: проверить видео
+PROMPT_CHECKHOLE	Y: Check Hole	Y: проверить дыру
+PROMPT_CHECKLADDER	Y: Check Ladder	Y: проверить лестницу
+PROMPT_CHECKOFFICEDOOR	Y: Check Office Door	Y: проверить дверь офиса
+PROMPT_CHECKSUV	Y: Check SUV	Y: проверить внедорожник
+PROMPT_CIRCUITPROJECT	Y: Circuit Projects	Y: проекты схем
+PROMPT_COLLECT_ALGAE	Y: Collect Algae Sample	Y: взять образец водорослей
+PROMPT_CRAWLUNDER	Y: Crawl Under	Y: проползти
+PROMPT_DISABLELIGHTS	Y: Disable Lights	Y: выключить свет
+PROMPT_DISARMBOMB	Y: Disarm Bomb	Y: обезвредить бомбу
+PROMPT_DRONE	X: Drone	X: дрон
+PROMPT_DROPDOWN	Y: Drop Down	Y: спрыгнуть
+PROMPT_ENTER	Y: Enter	Y: войти
+PROMPT_ENTERAUCTIONHOUSE	Y: Enter Auction House	Y: войти в аукционный дом
+PROMPT_ENTERCODE	Y: Enter Code	Y: ввести код
+PROMPT_ENTERFEAST	Y: Enter F.E.A.S.T.	Y: войти в П.И.Р.
+PROMPT_ENTERGARAGE	Y: Enter Garage	Y: войти в гараж
+PROMPT_ENTEROFFICE	Y: Enter Office	Y: войти в офис
+PROMPT_ENTERVENT	Y: Enter Vent	Y: залезть в вентиляцию
+PROMPT_ENTER_DEMONWAREHOUSE	Y: Enter Demon Warehouse	Y: войти на склад Демонов
+PROMPT_ENTER_HAMMERHEADBASE	Y: Enter Hammerhead Front	Y: войти на точку Кувалды
+PROMPT_ENTER_OLYMPUSBASE	Y: Enter Olympus Hideout	Y: войти в тайник «Олимпа»
+PROMPT_EXAMINE	Y: Examine	Y: изучить
+PROMPT_EXIT	Y: Exit	Y: выйти
+PROMPT_EXITTOCITY	Y: Exit to City	Y: выйти в город
+PROMPT_FIX_PANEL	Y: Fix Panel	Y: починить панель
+PROMPT_GATHERSAMPLE	Y: Gather Sample	Y: взять пробу
+PROMPT_INCAPACITATE	Y: Incapacitate	Y: обезвредить
+PROMPT_INSPECT	Y: Inspect	Y: осмотреть
+PROMPT_INSPECTSUPPLIES	Y: Inspect Supplies	Y: осмотреть припасы
+PROMPT_INSPECTTRACKS	Y: Inspect Tracks	Y: осмотреть следы
+PROMPT_INTERACT	Y: Interact	Y: взаимодействовать
+PROMPT_INTERACT_LIFT	X	X
+PROMPT_INTERACT_OFFERHACK	Y: Hack	Y: взломать
+PROMPT_INTERACT_OFFERINTERROGATE	Y: Interrogate	Y: допросить
+PROMPT_INTERACT_OFFERLIFT	Y: Lift	Y: поднять
+PROMPT_INTERACT_SWIPEBADGE	Y: Swipe Badge	Y: достать пропуск
+PROMPT_INTERROGATE	Y: Interrogate	Y: допросить
+PROMPT_INVESTIGATE	Y: Investigate	Y: осмотреть
+PROMPT_INVESTIGATECABINATE	Y: Investigate Cabinet	Y: осмотреть шкафчик
+PROMPT_INVESTIGATECAGE	Y: Investigate Cage	Y: осмотреть клетку
+PROMPT_INVESTIGATECAR	Y: Investigate Car	Y: осмотреть машину
+PROMPT_INVESTIGATEDESK	Y: Investigate Desk	Y: осмотреть стол
+PROMPT_INVESTIGATEDRUGS	Y: Investigate Drugs	Y: осмотреть препараты
+PROMPT_INVESTIGATEFACILITY	Y: Investigate Facility	Y: осмотреть объект
+PROMPT_INVESTIGATEFLASHLIGHT	Y: Investigate Flashlight	Y: осмотреть фонарик
+PROMPT_INVESTIGATEMESS	Y: Investigate Mess	Y: осмотреть столовую
+PROMPT_INVESTIGATEPRODUCTION	Y: Investigate Production	Y: осмотреть производство
+PROMPT_INVESTIGATERESIDUE	Y: Investigate Residue	Y: осмотреть следы
+PROMPT_INVESTIGATESPILL	Y: Investigate Spill	Y: осмотреть брызги
+PROMPT_INVESTIGATETRAIL	Y: Investigate Trail	Y: осмотреть след
+PROMPT_INVESTIGATEWALKIE	Y: Investigate Walkie	Y: осмотреть уоки-токи
+PROMPT_INVESTIGATE_BARRELS	Y: Investigate Barrels	Y: осмотреть бочки
+PROMPT_INVESTIGATE_COUNTERDRUG	Y: Investigate Counter-Drug	Y: осмотреть антидот
+PROMPT_INVESTIGATE_INHALER	Y: Investigate Inhaler	Y: осмотреть ингалятор
+PROMPT_ITERROGATEITERROGATE	Y: Interrogate	Y: допросить
+PROMPT_LIFT	Y: Lift	Y: поднять
+PROMPT_LISTEN	Y: Listen	Y: слушать
+PROMPT_LOOK	Y: Look	Y: смотреть
+PROMPT_LOOKATBODIES	Y: Look at Bodies	Y: посмотреть на тела
+PROMPT_LOOKATCOFFEE	Y: Investigate Coffee	Y: осмотреть кофе
+PROMPT_LOOKATFLASHLIGHT	Y: Investigate Flashlight	Y: осмотреть фонарик
+PROMPT_LOOKATJACKET	Y: Investigate Jacket	Y: осмотреть куртку
+PROMPT_LOOKATPENCIL	Y: Investigate Pencil	Y: осмотреть карандаш
+PROMPT_LOOKATRADIO	Y: Investigate Radio	Y: осмотреть радиостанцию
+PROMPT_LOOKTHROUGHCAM	Y: Look Through Camera	Y: посмотреть через камеру
+PROMPT_LOOKTHROUGHWINDOW	Y: Look Through Window	Y: посмотреть в окно
+PROMPT_MJ_CREATEDISTRACTION	Y: Create Distraction	Y: отвлечь внимание
+PROMPT_MOVE	Y: Move	Y: переместить
+PROMPT_NEWSPAPER	Y: Take Newspaper	Y: взять газету
+PROMPT_NORMANSAPT_OPENWITHKEY	Y: Open with Key	Y: открыть ключом
+PROMPT_OPEN	Y: Open	Y: открыть
+PROMPT_OPENDOOR	Y: Open Door	Y: открыть дверь
+PROMPT_OPENGATE	Y: Open Gate	Y: открыть ворота
+PROMPT_OPENLABDOOR	Y: Open Lab Door	Y: открыть дверь лаборатории
+PROMPT_OPENSTORAGEROOM	Y: Open Storage Room	Y: открыть хранилище
+PROMPT_OPEN_RESEARCHSTATION	Y: Open Research Station	Y: открыть научную станцию
+PROMPT_OSCORPTECH	Y: Pick Up Sensor Module	Y: взять сенсорный модуль
+PROMPT_PICK UP	Y: Pick Up	Y: взять
+PROMPT_PICKUPTRANSMITTER	Y: Pick Up Transmitter	Y: взять передатчик
+PROMPT_PICKUP_ATROPINE	Y: Pick Up Atropine	Y: взять атропин
+PROMPT_PICKUP_CHEMICALS	Y: Search for Chemicals	Y: искать химикаты
+PROMPT_PICKUP_PLANT	Y: Pick Up Eclipta Alba	Y: взять белую эклипту
+PROMPT_PICKUP_SPIDERBOT	Y: Pick Up Spider-bot	Y: взять Паукобота
+PROMPT_PLAYVIDEO	Y: Play Video	Y: смотреть видео
+PROMPT_PUSH	Y: Push	Y: задействовать
+PROMPT_REASSEMBLEHANDPRINT	Y: Reassemble Handprint	Y: собрать отпечаток
+PROMPT_REMOVE_SEMICONDUCTORS	Y: Remove Broken Semiconductors	Y: убрать повреждённые полупроводники
+PROMPT_REPAIR	Y: Repair	Y: починить
+PROMPT_RESET_TOWER	Y: Reset Tower	Y: перезагрузить вышку
+PROMPT_REWIRE_SCANNER	Y: Rewire Scanner	Y: перенастроить сканер
+PROMPT_SCAN_STEAM	Y: Scan the Steam	Y: сканировать давление пара
+PROMPT_SEMICONDUCTORS	Y: Collect Semiconductors	Y: взять полупроводники
+PROMPT_SIDEMISSION	Y: Access Console	Y: использовать пульт
+PROMPT_SLEEP	Y: Sleep	Y: спать
+PROMPT_SPECTROGRAPH	Y: Use Spectrograph	Y: использовать спектрограф
+PROMPT_STARTCHALLENGE	Y: Start Challenge	Y: начать испытание
+PROMPT_STEALTABLET	Y: Steal Tablet	Y: украсть планшет
+PROMPT_STUNGUN	Y: Pick Up Stun Gun	Y: взять электрошокер
+PROMPT_TAKEDOWNBLACKCAT	Y: Takedown Black Cat	Y: нейтрализовать Чёрную Кошку
+PROMPT_TAKE_BONDING_AGENT	Y: Take Bonding Agent	Y: взять связующий агент
+PROMPT_TALK	Y: Talk	Y: говорить
+PROMPT_TALKTOEMT	Y: Talk to EMT	Y: поговорить с фельдшером
+PROMPT_TALKTOGUARD	Y: Talk to Guard	Y: поговорить с охранником
+PROMPT_TALKTOYURI	Y: Talk to Yuri	Y: говорить с Юри
+PROMPT_TALKTO_OFFICER	Y: Talk to Officer	Y: поговорить с полицейским
+PROMPT_TALKWITHBLACKCAT	Y: Talk with Black Cat	Y: поговорить с Чёрной Кошкой
+PROMPT_TEST_SAMPLE	Y: Test Sample	Y: проанализировать образец
+PROMPT_TURNOFF	Y: Turn Off	Y: выключить
+PROMPT_TURNON	Y: Turn On	Y: включить
+PROMPT_TURNVALVE	Y: Turn Valve	Y: повернуть вентиль
+PROMPT_USE	Y: Use	Y: использовать
+PROMPT_USEAUDIOGUIDE	Y: Use Audio Guide	Y: использовать аудиогид
+PROMPT_USEDISARMKEY	Y: Use Disarm Key	Y: использовать ключ
+PROMPT_USEEQUIPMENT	Y: Use Equipment	Y: использовать снаряжение
+PROMPT_USELAPTOP	Y: Use Laptop	Y: использовать ноутбук
+PROMPT_VENT	X: Vent	X: вентиляция
+PROMPT_VN_TOMBSTONE_BUILDTRACKER	Y: Build Tracker	Y: изготовить трекер
+PROMPT_WEBBACKPACK	Y: Web Backpack	Y: рюкзак из паутины
+PROMPT_WIRE	Y: Pick Up Wire	Y: взять провод
+PROMPT_WORKONSUIT	Y: Repair Suit	Y: залатать костюм
+PROMPT_WS_DIVE_DISPERSE	Y: Disperse Cure	Y: распылить лекарство
+PROMPT_YANKPANEL	Hold X: Yank Panel	Удерживайте X: выбить панель
+PROMPT_ZIPTOTRAIN	Y: Zip to Train	Y: подтянуться к поезду
+PROMP_RESCUEPED	Y: Rescue	Y: спасти
+PROMP_TESTARM	Y: Test Arm	Y: испытать руку
+SKILL_UPGRADE_COUNTERTHROW_DESC	Press X, then hold Y to grab and throw an enemy in any direction.	Нажмите X, затем удерживайте Y, чтобы взять врага в захват и бросить в любую сторону.
+SKILL_UPGRADE_FINISHERS_DESC	Press B + Y to instantly knock out enemies. Requires 1 Focus bar.	Нажмите B + Y, чтобы мгновенно нокаутировать врагов. Требуется 1 сегмент концентрации.
+SKILL_UPGRADE_LEAPOFF_DESC	Press Jump (A) mid-combo to leap off enemies.	Нажмите прыжок (A) в серии ударов, чтобы оттолкнуться от врага.
+SKILL_UPGRADE_PERCHLAUNCH_DESC	Press A when zipping towards a perch to launch off it, maintaing momentum.	Нажмите A при подтягивании к месту, чтобы оттолкнуться от него, сохранив инерцию.
+SKILL_UPGRADE_PERFECTDODGEKO_DESC	Press Y after Perfect Dodging rifle and pistol enemies for an instant takedown.	Нажмите Y после идеального уклонения от врага с винтовкой или пистолетом для мгновенного нокаута.
+SKILL_UPGRADE_PERFECTDODGE_DESC	Press B just as your Spider Sense turns blue to counter enemies with a Web Shot to the face. Generates bonus Focus.	Нажмите B, когда Паучье чутьё станет синим, чтобы контратаковать выстрелом паутины в лицо. Даёт бонус концентрации.
+SKILL_UPGRADE_PERFECTHIT_DESC	Press X just as an attack lands to generate bonus Focus.	Нажмите X в момент попадания атаки для бонусной концентрации.
+SKILL_UPGRADE_POINTLAUNCHBOOST_DESC	Press A on contact with point to massively boost Point Launch distance.	Нажмите A в момент контакта с точкой, чтобы сильно увеличить дальность прыжка из точки.
+SKILL_UPGRADE_QUICKRECOVERY_DESC	Press A during a roll after landing to launch back into the air.	Приземлившись, нажмите A во время кувырка, чтобы снова взмыть в воздух.
+SKILL_UPGRADE_REBOUNDATTACK_DESC	Near a wall, press B, then X to launch off the wall for a powerful multi-target attack.	У стены нажмите B, затем X, чтобы оттолкнуться от неё мощной атакой по нескольким целям.
+SKILL_UPGRADE_SLIPPERYESCAPE_DESC	Press X after dodging over enemies to perform a damaging Triple Kick.	После уклонения над врагами нажмите X для разрушительного тройного удара ногами.
+SKILL_UPGRADE_SPIDERFOCUS_DESC	Attacks in combat generate Focus. Press X with at least one bar of Focus to enter Focus Mode.	Атаки в бою копят концентрацию. Нажмите X, имея хотя бы один сегмент, чтобы войти в режим концентрации.
+SKILL_UPGRADE_SPINCYCLE_DESC	When throwing an enemy, rapidly press Y during the throw to continue spinning enemies.	Бросая врага, быстро нажимайте Y во время броска, чтобы продолжить его раскрутку.
+SKILL_UPGRADE_STEALTHSTRIKE_DESC	Use Y to instantly take down unaware enemies at range. Use this ability from the air for a powerful first attack.	Y мгновенно нокаутирует зазевавшихся врагов на расстоянии. С воздуха это мощная первая атака.
+SKILL_UPGRADE_WEBGRAB_DESC	Hold Y to grab and throw webbed and electrified enemies. They can be tossed into other enemies or walls.	Удерживайте Y, чтобы захватывать и бросать оплетённых и наэлектризованных врагов — в других врагов или в стены.
+SPECTOGRAPH_TUTORIAL_01	Your goal is to identify the unknown substance by its *absorption spectrum*.<br>Press A to continue.	Опознайте неизвестное вещество по его *спектру поглощения*.<br>Нажмите A, чтобы продолжить.
+SPECTOGRAPH_TUTORIAL_02	Use *fragments* of the unknown substance and try to match up the *absorption lines* in the spectrum.<br>Press A to continue.	Используйте *фрагменты* неизвестного вещества и подгоните *линии поглощения* в спектре.<br>Нажмите A, чтобы продолжить.
+SPECTOGRAPH_TUTORIAL_03	Use the left stick to move your cursor. Press A to pick up a *fragment*.	Левым стиком двигайте курсор. Нажмите A, чтобы взять *фрагмент*.
+SPECTOGRAPH_TUTORIAL_04	Place the *fragment* into an available slot and try to match up the *absorption lines*.<br>Press A to continue.	Поместите *фрагмент* в свободную ячейку и подгоните *линии поглощения*.<br>Нажмите A, чтобы продолжить.
+SPECTOGRAPH_TUTORIAL_05	Some unknown substances require multiple *fragments* to be stacked in a column.<br>Press A to continue.	Для некоторых веществ нужно наложить несколько *фрагментов* в один столбец.<br>Нажмите A, чтобы продолжить.
+SPECTOGRAPH_TUTORIAL_06	If two *absorption lines* overlap, they combine into a thicker *absorption line*.<br>Press A to continue.	Две перекрывающиеся *линии поглощения* сливаются в более толстую *линию*.<br>Нажмите A, чтобы продолжить.
+SPECTOGRAPH_TUTORIAL_07	Some *fragments* contain *subtractive lines*.<br>Press A to continue.	В некоторых *фрагментах* есть *линии излучения*.<br>Нажмите A, чтобы продолжить.
+SPECTOGRAPH_TUTORIAL_08	When a *subtractive line* overlaps an *absorption line*, they cancel out.<br>Press A to continue.	*Линия излучения*, перекрывая *линию поглощения*, гасит её.<br>Нажмите A, чтобы продолжить.
+SPECTOGRAPH_TUTORIAL_09	This station allows you to work on *Spectrograph projects*.<br>Press A to continue.	На этой станции можно работать над *проектами спектрографа*.<br>Нажмите A, чтобы продолжить.
+SPECTOGRAPH_TUTORIAL_10	Earn *XP* and other *rewards* for completing projects.<br>Press A to continue.	За завершение проектов вы получаете *опыт* и другие *награды*.<br>Нажмите A, чтобы продолжить.
+SPECTOGRAPH_TUTORIAL_11	More Spectrograph projects will *unlock* as you progress through the game. <br>Press A to continue.	Новые проекты спектрографа *открываются* по мере прохождения игры.<br>Нажмите A, чтобы продолжить.
+SPEC_COMPLETE_BTN_CONTINUE	X: CONTINUE	X: ПРОДОЛЖИТЬ
+STAKEOUT_TUT_LOOK	Use the right stick to look around.	Правым стиком осмотритесь.
+STAKEOUT_TUT_TAKE_PIC	When the viewfinder turns green, pull your right trigger to take a picture.	Когда видоискатель станет зелёным, нажмите правый курок, чтобы сделать снимок.
+STAKEOUT_TUT_ZOOM_CONTROLS	Use your left and right triggers to zoom the camera in and out.	Левым и правым курком приближайте и отдаляйте камеру.
+TECHWEB_ELECTRICWEB_TUTORIAL_01	Hold A to unlock the Electric Web.	Удерживайте A, чтобы открыть электропаутину.
+TECHWEB_ELECTRICWEB_TUTORIAL_02	You just unlocked the *Electric Web* gadget. There are other gadgets you can unlock here, but Officer Davis needs your help so you'll have to come back later.<br><br>Press A to continue.	Вы только что открыли *электропаутину*. Здесь есть и другие гаджеты, но офицеру Дэвису нужна помощь — вернитесь позже.<br><br>Нажмите A, чтобы продолжить.
+TECHWEB_GEAR_TUTORIAL_01	You just unlocked a new piece of *Gear*. To use this you must *equip* it in the Suit page. <br><br>Press A to continue.	Вы получили новое *снаряжение*. Чтобы им пользоваться, *наденьте* его на странице костюма.<br><br>Нажмите A, чтобы продолжить.
+TECHWEB_SUITCRAFT_TUTORIAL_01	On this screen you can purchase *upgrades* and unlock *new equipment* using Tokens.Earn Tokens by doing side missions and citywide activities. <br><br>But first, let's craft your new suit.<br><br>Press A to continue.	Здесь можно покупать *улучшения* и открывать *новое снаряжение* за жетоны — они даются за побочные задания и действия в городе.<br><br>Но сначала изготовьте новый костюм.<br><br>Нажмите A, чтобы продолжить.
+TECHWEB_SUITCRAFT_TUTORIAL_02	Hold A to *craft* your new suit.	Удерживайте A, чтобы *изготовить* новый костюм.
+TECHWEB_SUITCRAFT_TUTORIAL_03	Crafting Complete! <br><br>Press A to continue.	Изготовление завершено! <br><br>Нажмите A, чтобы продолжить.
+TEXT_A1_CRIME_AIMWEBS	Turn your head to aim webs.	Поверните голову, чтобы прицелиться паутиной.
+TEXT_A1_CRIME_DISARM	Pull your right trigger to disarm.	Нажмите правый курок, чтобы обезвредить.
+TEXT_A1_GALLERY_PROMPT_INTERVIEW	Y: Begin Interview	Y: начать интервью
+TEXT_A1_SUITCRAFTING_HOLDTOCRAFT_TUT	Hold A to *craft* your new suit.	Удерживайте A, чтобы *изготовить* новый костюм.
+TEXT_A3_NORMANSAPT_PROMPT_ALARM	Y: Set Off Alarm	Y: поднять тревогу
+TEXT_COOP_PROMPT_PUSH	Y: Push	Y: толкнуть
+TEXT_COOP_PROMPT_SETCHARGE	Y: Set Charge	Y: установить заряд
+TEXT_SPIDERBOT_ACTIVATE	Press Y to activate Spider-bot.	Нажмите Y, чтобы запустить Паукобота.
+TEXT_SPIDERBOT_COLLECT	Press Y to collect Spider-bots.	Нажмите Y, чтобы забрать Паукоботов.
+TEXT_SPIDERBOT_DISPERSECROWD	Press Y to disperse the crowd.	Нажмите Y, чтобы разогнать толпу.
+TEXT_SPIDERBOT_LAUNCH	Press Y to launch Spider-bot.	Нажмите Y, чтобы запустить Паукобота.
+TEXT_SPLASHSCREEN_CONTINUE	PRESS A TO START	НАЖМИТЕ A, ЧТОБЫ НАЧАТЬ
+TIPS_ENEMY_BATON_02	Hold X to break their block with the Air Launch move.	Удерживайте X, чтобы пробить их блок подбрасыванием в воздух.
+TIPS_LOADING_001	Press Y, or punch toward a distant enemy, to *Web Strike* them. This can be chained into *Leap Off* or *Dodge Under* moves.	Нажмите Y или ударьте в дальнего врага для *паутинного удара*. Он сочетается с *отталкиванием* и *подкатом под ноги*.
+TIPS_LOADING_002	Press X or Y to attack an enemy, then press B to perform the *Dodge Under* move.	Атакуйте врага X или Y, затем нажмите B для *подката под ноги*.
+TIPS_LOADING_004	Press X or Y to attack an enemy, then press A to perform a *Leap Off* move. Use this as another way to start air combat.	Атакуйте врага X или Y, затем нажмите A для *отталкивания*. Ещё один способ начать воздушный бой.
+TIPS_LOADING_023	While running up a wall, press A near the top to *slingshot* over the building.	При беге по стене нажмите A у вершины, чтобы *перелететь* здание.
+TIPS_LOADING_024	While wall running, you can steer and quick turn with the left stick.	В беге по стене левым стиком рулите и быстро поворачиваете.
+TIPS_LOADING_025	When wall running horizontally, *hold* B to whip around a corner.	При беге по стене по горизонтали *удерживайте* B, чтобы обогнуть угол.
+TIPS_LOADING_027	Press B with the left stick pulled back to air brake. This is great for stopping your momentum quickly.	Нажмите B, отклонив левый стик назад, чтобы затормозить в воздухе. Отлично гасит инерцию.
+TIPS_LOADING_029	Dodge into a wall with B and press X to perform an *Off The Wall* attack that hits multiple enemies.	Уклонитесь с B к стене и нажмите X для *удара со стены* по нескольким врагам.
+TIPS_LOADING_030	While you swing, the web *Air Dodges* the blows Spider-Sense warns of for you.	В раскачке паутина сама *уклоняется в воздухе* от ударов, о которых предупреждает Паучье чутьё.
+TIPS_LOADING_034	*Hold* Y and choose a direction with the left stick to *throw enemies*.	*Удерживайте* Y и выберите направление левым стиком, чтобы *бросить врага*.
+TIPS_LOADING_041	Press Y, or punch toward an enemy up to 10 m away, to perform a *Web Strike* and quickly zip to enemies firing from a distance.	Нажмите Y или ударьте в врага до 10 м для *паутинного удара* и быстрого сближения со стрелками.
+TIPS_LOADING_042	Press X then B to perform the *Dodge Under* move on enemies with shields.  Shield enemies are vulnerable from the back. 	Нажмите X, затем B для *подката под ноги* врагам со щитами. Они уязвимы со спины.
+TIPS_LOADING_044	Enemy rockets will give an *audible warning* when locked on. Press B to *dodge* before they hit.	Вражеские ракеты при захвате цели издают *звуковой сигнал*. Нажмите B, чтобы *уклониться* до попадания.
+TIPS_LOADING_047	Press B to *Dodge Demon Swordsmen* attacks, and then counter attack. You can also use *throwables* to stun them and open them up to further attacks.	Нажмите B, чтобы *уклониться от мечников Демонов*, и контратакуйте. *Брошенные предметы* оглушают их и открывают для новых атак.
+TIPS_LOADING_048	Press Y, or punch toward the enemy, to perform a *Web Strike* and close the gap with *Sable Jetpack* enemies. You can also web them up to disable their jetpacks.	Нажмите Y или ударьте в врага для *паутинного удара* и сближения с *реактивными Соболями*. Можно и заплести их, отключив ранцы.
+TUT_A1_GALLERY_TAKEDOWN_SAFE	Punch or press X to take down *safe* enemies.	Удар или X, чтобы нокаутировать *спокойных* врагов.
+TUT_A1_SHIPYARD_MOVETOCEILING	Use the left stick to move onto the ceiling.	Левым стиком перейдите на потолок.
+TUT_A2_GCT_LI_ATTACK_DODGE	B, or a quick step aside, to *dodge* to the *side*.	B или быстрый шаг в сторону — *уклонение* в *сторону*.
+TUT_A2_GCT_LI_ATTACK_JUMP	A to *jump* to the *ceiling*.	A — *прыжок* на *потолок*.
+TUT_A2_GCT_SPIDERMAN_TAKEDOWN	Punch or press X for Spider-Man Takedown	Удар или X: атака Человека-Паука
+TUT_A2_MILES_AIMHACK	Aim at the drone and hold your right trigger to hack.	Прицельтесь в дрон и удерживайте правый курок для взлома.
+TUT_A2_MILES_HACK	Hold your right trigger to Hack	Удерживайте правый курок для взлома
+TUT_A2_MILES_HACKINGMODE	Hold your left trigger to enter *hacking mode*.	Удерживайте левый курок, чтобы войти в *режим взлома*.
+TUT_A2_MILES_TARGETHACK	Aim at targets and hold your right trigger to hack.	Прицельтесь в объект и удерживайте правый курок для взлома.
+TUT_A3_NORMANSAPT_CROWDBLEND	Press X while near a crowd to *blend in*.	Нажмите X рядом с толпой, чтобы *смешаться с ней*.
+TUT_A3_NORMANSAPT_STEALTHTAKEDOWN	Press X behind an enemy for a *Stealth Takedown*.	Нажмите X за спиной врага для *бесшумного нокаута*.
+TUT_AIMLURE	Hold your left trigger to *aim* the *lure*.	Удерживайте левый курок, чтобы *прицелить* *приманку*.
+TUT_AIM_AT_QTE	Save the *hostage* before time runs out. Turn your head to *aim* at the target and pull your right trigger to *disarm* them.	Спасите *заложника* до конца отсчёта. Поверните голову, чтобы *прицелиться*, и нажмите правый курок, чтобы *разоружить* его.
+TUT_AWARENESS_STRAT_2	When *[AWARE_ICON]* appears on an enemy, you have been *spotted*.<br>Press A to continue..	Если над врагом появился *[AWARE_ICON]*, вас *заметили*.<br>Нажмите A, чтобы продолжить.
+TUT_BACKPACKS	Find backpacks to earn *Backpack Tokens*, which you can spend to craft better gear.<br>Press A to continue.	Ищите рюкзаки за *жетонами рюкзаков* — они идут на лучшее снаряжение.<br>Нажмите A, чтобы продолжить.
+TUT_BC_QUEST_FINDLOOT	Find *Walter Hardy's stolen paintings* hidden throughout the city.<br>Press A to continue.	Найдите *украденные картины Уолтера Харди*, спрятанные по городу.<br>Нажмите A, чтобы продолжить.
+TUT_BC_SCREWBALL_CHALLENGES	Find *Screwball Challenges* around the city. Complete Challenges to earn *Challenge Tokens*.<br>Press A to continue.	Ищите *испытания Чудилы* по городу. За них дают *жетоны испытаний*.<br>Нажмите A, чтобы продолжить.
+TUT_BLACKCAT_STAKEOUTS	Complete *Black Cat Stakeouts* around the city to uncover Black Cat's mystery.<br>Press A to continue.	Пройдите *слежки за Чёрной Кошкой* по городу, чтобы раскрыть её тайну.<br>Нажмите A, чтобы продолжить.
+TUT_CHALLENGE_RECON_POINTS	Find *Challenge Recon Points* around the city. Complete Challenges to earn *Challenge Tokens*.<br>Press A to continue.	Ищите *пункты разведки испытаний* по городу. За испытания дают *жетоны испытаний*.<br>Нажмите A, чтобы продолжить.
+TUT_CIRCUIT_06	This station allows you to work on Circuit projects.<br>Press A to continue.	На этой станции можно работать над проектами схем.<br>Нажмите A, чтобы продолжить.
+TUT_CIRCUIT_07	Earn XP and other rewards for completing projects.<br>Press A to continue.	За завершение проектов вы получаете опыт и награды.<br>Нажмите A, чтобы продолжить.
+TUT_CIRCUIT_08	More Circuit projects will unlock as you progress through the game. <br>Press A to continue.	Новые проекты схем откроются по мере прохождения игры.<br>Нажмите A, чтобы продолжить.
+TUT_CIRCUIT_PUZZLE_CHARGEREQ	In order to complete the *neuro chip* you must also meet its *charge* requirement.<br>Press A to continue.	Чтобы завершить *нейрочип*, нужно выполнить и требование по *заряду*.<br>Нажмите A, чтобы продолжить.
+TUT_CIRCUIT_PUZZLE_CHARGES	Some *circuit pieces* provide a *positive* or *negative charge*.<br>Press A to continue.	Некоторые *элементы схемы* дают *положительный* или *отрицательный заряд*.<br>Нажмите A, чтобы продолжить.
+TUT_CIRCUIT_PUZZLE_DIRECTIONAL	Some *circuit pieces* only allow connections from specific *directions*.<br>Press A to continue.	К некоторым *элементам схемы* можно подключаться лишь с определённых *сторон*.<br>Нажмите A, чтобы продолжить.
+TUT_CIRCUIT_PUZZLE_GOAL	Create a connection between the green *start piece* and the orange *end piece*.<br>Press A to continue.	Соедините зелёный *начальный элемент* с оранжевым *конечным*.<br>Нажмите A, чтобы продолжить.
+TUT_CIRCUIT_PUZZLE_INTRO	The *Power Control* for the arm is damaged.<br>Press A to continue.	*Управление питанием* руки повреждено.<br>Нажмите A, чтобы продолжить.
+TUT_CIRCUIT_PUZZLE_POWERVOLTAGECONTROL	In order to set the *Power Voltage Control* you must also meet its *charge* requirement.<br>Press A to continue.	Чтобы настроить *регулятор напряжения*, нужно выполнить и требование по *заряду*.<br>Нажмите A, чтобы продолжить.
+TUT_CRAWL	Use the left stick to crawl along surface.	Левым стиком ползите по поверхности.
+TUT_CRAWLUP	Keep using the left stick to crawl up.	Продолжайте левым стиком ползти вверх.
+TUT_CTNS_BC_DISARM_BOMB	Press Y to disarm bomb.	Нажмите Y, чтобы обезвредить бомбу.
+TUT_CTNS_HH_ANALYZE_SIGNAL	Hold Y to analyze signal.	Удерживайте Y, чтобы проанализировать сигнал.
+TUT_CTNS_HH_DODGESHIELDRUSH	Press B to dodge.	Нажмите B для уклонения.
+TUT_CTNS_HH_EAVESDROP	Hold Y to eavesdrop.	Удерживайте Y, чтобы подслушивать.
+TUT_CTNS_HH_EMP_PULSE	Press Y to activate EMP Pulse.	Нажмите Y, чтобы включить ЭМИ.
+TUT_CTNS_HH_ISOLATE_CONVO	Press Y to isolate conversation.	Нажмите Y, чтобы выделить разговор.
+TUT_CTNS_MJ_STUNGUNTAKEDOWN	Press X *behind an enemy* to use *stun gun*.	Нажмите X *за спиной врага*, чтобы применить *электрошокер*.
+TUT_CTNS_SB_BOMB_GROUNDPOUND	In the air, throw a fist down (or press X + A) to use a *Ground Strike* to break open multiple boxes.	В воздухе бросьте кулак вниз (или X + A) — *удар по земле* вскроет сразу несколько ящиков.
+TUT_CTNS_SB_GEN_MAXLIKES	Pull your right trigger at the right time to maximize your *OMGs*.	Нажимайте правый курок в нужный момент, чтобы получить максимум *OMG*.
+TUT_CTNS_SB_PHOTOBOMB_LIKESMETER	Maximize your *bonus points* by pulling your right trigger when *Screwball's OMG Meter* is full.	Нажмите правый курок, когда *датчик OMG Чудилы* полон, чтобы умножить *призовые очки*.
+TUT_CTNS_SS_CHASE_MOUNTJET	Press Y to mount the hover-jet.	Нажмите Y, чтобы забраться на ховерджет.
+TUT_CTNS_SS_DISASTER_BLENDIN	Press Y to blend in.	Нажмите Y, чтобы раствориться в толпе.
+TUT_DEMON_BASES	Complete *Demon Warehouses* around the city to earn *Base Tokens*.<br>Press A to continue.	Зачищайте *склады Демонов* по городу за *жетоны баз*.<br>Нажмите A, чтобы продолжить.
+TUT_DODGEUNDER	Press X, then B near enemies to perform the *Dodge Under* move.	Нажмите X, затем B рядом с врагами для *подката под ноги*.
+TUT_DODGEVULTUREDASH	Press B to dodge Vulture.	Нажмите B, чтобы уклониться от Стервятника.
+TUT_DODGE_ROCKET	Press B to dodge rockets.	Нажмите B, чтобы уклониться от ракет.
+TUT_DODGE_TURRET_FIRE	Press B to dodge turret fire.	Нажмите B, чтобы уклониться от огня турели.
+TUT_ELECTRICWEB_CRAFT	Hold A to craft the *Electric Web*.	Удерживайте A, чтобы изготовить *электропаутину*.
+TUT_ELECTRICWEB_STUNGUN	With the stun gun you can now craft the *Electric Web*.<br>Press A to continue.	С электрошокером вы можете изготовить *электропаутину*.<br>Нажмите A, чтобы продолжить.
+TUT_ELECTRICWEB_UNLOCKED	*Electric Web* unlocked!<br>Press A to continue.	*Электропаутина* открыта!<br>Нажмите A, чтобы продолжить.
+TUT_FASTTRAVEL_MARKED	*Fast Travel* locations are now marked on the map.<br>Press A to continue.	Точки *быстрого перехода* отмечены на карте.<br>Нажмите A, чтобы продолжить.
+TUT_FASTTRAVEL_PETESAPT	Hold A over Peter's apartment to *Fast Travel*.	Удерживайте A над квартирой Питера для *быстрого перехода*.
+TUT_FILTERMAP	You may filter any of the *map icons* on the *Legend Page*, which can be accessed by pressing Y.<br>Press A to continue.	*Значки карты* можно фильтровать на *странице легенды* — откройте её кнопкой Y.<br>Нажмите A, чтобы продолжить.
+TUT_FISK_BASES	Complete more *Fisk Hideouts* around the city to earn more *Base Tokens*.<br>Press A to continue.	Зачистите больше *тайников Фиска* по городу за *жетоны баз*.<br>Нажмите A, чтобы продолжить.
+TUT_HANGINGCONTROLS	Use the left stick to ascend and descend.	Левым стиком поднимайтесь и спускайтесь.
+TUT_HH_HAMMERHEAD_BASES	Complete *Hammerhead Fronts* around the city to earn *Base Tokens*.<br>Press A to continue.	Зачищайте *точки Кувалды* по городу за *жетоны баз*.<br>Нажмите A, чтобы продолжить.
+TUT_IMPACTWEB_01	With the plans from Otto you can now craft the *Impact Web*.<br>Press A to continue.	По чертежам Отто вы можете изготовить *ударную паутину*.<br>Нажмите A, чтобы продолжить.
+TUT_IMPACTWEB_02	Hold A to craft the *Impact Web*.	Удерживайте A, чтобы изготовить *ударную паутину*.
+TUT_IMPACTWEB_03	*Impact Web* Unlocked!<br>Press A to continue.	*Ударная паутина* открыта!<br>Нажмите A, чтобы продолжить.
+TUT_IMPACTWEB_04	You can use *Tokens* to upgrade each gadget.<br>Press A to continue.	*Жетоны* улучшают каждый гаджет.<br>Нажмите A, чтобы продолжить.
+TUT_IMPACTWEB_05	Unlock new gadgets with *Tokens* or with parts found in *missions*.<br>Press A to continue.	Новые гаджеты открываются за *жетоны* или детали из *заданий*.<br>Нажмите A, чтобы продолжить.
+TUT_IMPACTWEB_06	Earn *Tokens* by completing *side missions* and *citywide activities*.<br>Press A to continue.	*Жетоны* дают *побочные задания* и *действия в городе*.<br>Нажмите A, чтобы продолжить.
+TUT_JUMP	Press A to *jump*.	Нажмите A, чтобы *прыгнуть*.
+TUT_LANDMARKS_MAP	Take *photos* of *Landmarks* throughout the city to earn *Landmark Tokens*.<br>Press A to continue.	*Фотографируйте* *достопримечательности* города за *жетоны достопримечательностей*.<br>Нажмите A, чтобы продолжить.
+TUT_LEDGEATTACK	Punch or press X to *attack* from a ledge.	Удар или X — *атака* с уступа.
+TUT_LEVELUP_01	You have *leveled up* and earned a *Skill Point*!<br>Press A to continue.	Вы *получили новый уровень* и *очко навыка*!<br>Нажмите A, чтобы продолжить.
+TUT_LEVELUP_02	*Skill Points* are awarded when you gain enough *Experience Points (XP)*.<br>Press A to continue.	*Очки навыков* даются за достаточное количество *единиц опыта (XP)*.<br>Нажмите A, чтобы продолжить.
+TUT_LEVELUP_03	Complete missions and defeat enemies to gain *XP* and earn more *Skill Points*.<br>Press A to continue.	Проходите задания и побеждайте врагов ради *XP* и новых *очков навыков*.<br>Нажмите A, чтобы продолжить.
+TUT_MICHAELS_03_OSCORP_NEXTSLIDE	Press A to view next slide.	Нажмите A для следующего слайда.
+TUT_OBJ_OM_HAR_WS_SEISMIC_2_J08	Swing into the air and throw a fist down (or hold X + A) to *Ground Strike*.	Взлетите и бросьте кулак вниз (или X + A) — *удар по земле*.
+TUT_OBJ_OM_HAR_WS_SEISMIC_2_J08_STRIKE_HERE	*Ground Strike* here: jump with A, then throw a fist down (or press X + A).	*Удар по земле* здесь: прыжок с A, затем кулак вниз (или X + A).
+TUT_OM_ACID_ADJUSTVALVE	Press Y to adjust the *valve*.	Нажмите Y, чтобы повернуть *вентиль*.
+TUT_OM_ASBESTOS_SCANCONTAMINATED	Press Y to *scan* the *contaminated steam*.	Нажмите Y, чтобы *просканировать* *загрязнённый пар*.
+TUT_OM_ASBESTOS_SCANSTEAM	Press Y to *scan* the *steam*.	Нажмите Y, чтобы *просканировать* *пар*.
+TUT_OM_CHIN_DIVE_COLLECT_SAMPLE	Press Y to *collect bacteria sample*.	Нажмите Y, чтобы *взять образец бактерий*.
+TUT_OM_CHIN_DIVE_KILLBACTERIA	Press Y to *kill* the *bacteria*.	Нажмите Y, чтобы *убить бактерии*.
+TUT_OM_STEAM_ADJUSTPRESSURE	Press Y to *adjust pressure*.	Нажмите Y, чтобы *отрегулировать давление*.
+TUT_OM_WEBLESS_ENTERLAB	Press Y to *Enter the Lab*.	Нажмите Y, чтобы *войти в лабораторию*.
+TUT_OM_WEBLESS_EXITLABPROMPT	Press Y to *Exit the Lab*.	Нажмите Y, чтобы *выйти из лаборатории*.
+TUT_OM_WEBLESS_TESTSAMPLE	Press Y to *test* the *sample*.	Нажмите Y, чтобы *испытать образец*.
+TUT_OM_WS_DIVE_ADDSOLUTION	Press Y to *add* the *solution* to the lake.	Нажмите Y, чтобы *вылить* *раствор* в озеро.
+TUT_OM_WS_DIVE_COLLECTSAMPLE	Press Y to *collect algae sample*.	Нажмите Y, чтобы *взять образец водорослей*.
+TUT_PERCHLAUNCH	Press A to *Point Launch*.	Нажмите A для *прыжка из точки*.
+TUT_PERFECTDODGE	Press B, or step aside, at the last moment to perform a Perfect Dodge and stun enemies.	Нажмите B или шагните в сторону в последний момент — идеальное уклонение оглушит врагов.
+TUT_PERFECTDODGEDETAILED	Press B, or step aside, when enemies flash red to perform a Perfect Dodge.	Нажмите B или шагните в сторону, когда враги мигают красным, — идеальное уклонение.
+TUT_QUEST_PIGEONS	Catch *pigeons* for Howard across the city.<br>Press A to continue.	Ловите *голубей* для Говарда по всему городу.<br>Нажмите A, чтобы продолжить.
+TUT_QUICKRECOVERY	Press A to do a *Quick Recovery*.	Нажмите A для *быстрого отскока*.
+TUT_RESEARCH_MAP	Open more *Research Stations* around the city to earn more *Research Tokens*.<br>Press A to continue.	Открывайте *научные станции* по городу за *жетоны исследований*.<br>Нажмите A, чтобы продолжить.
+TUT_SABLE_PRISONER_BASES	Complete *Sable Outposts* and *Prisoner Camps* to earn *Base Tokens*.<br>Press A to continue.	Зачистите *блокпосты Соболя* и *лагеря заключённых* за *жетоны баз*.<br>Нажмите A, чтобы продолжить.
+TUT_SS_COLLECTIBLES	Find *Recordings* at *Crime Scenes* around the city to solve this mystery.<br>Press A to continue.	Ищите *записи* на *местах преступлений*, чтобы разгадать эту тайну.<br>Нажмите A, чтобы продолжить.
+TUT_SS_OLYMPUS_BASES	Complete *Olympus Hideouts* around the city to earn *Base Tokens*.<br>Press A to continue.	Зачищайте *тайники «Олимпа»* по городу за *жетоны баз*.<br>Нажмите A, чтобы продолжить.
+TUT_SUITCRAFTING_01	You can now use your *Tokens* to create the *Advanced Suit*.<br>Press A to continue.	Теперь *жетоны* можно потратить на *улучшенный костюм*.<br>Нажмите A, чтобы продолжить.
+TUT_SUITCRAFTING_02	Complete *side missions* and *citywide activities* to earn *Tokens*.<br>Press A to continue.	*Жетоны* дают *побочные задания* и *действия в городе*.<br>Нажмите A, чтобы продолжить.
+TUT_SUITCRAFTING_03	Hold A to craft the *Advanced Suit*.	Удерживайте A, чтобы изготовить *улучшенный костюм*.
+TUT_SUITCRAFTING_04	New *Suit* and *Suit Power* unlocked!<br>Press A to continue.	Открыты новый *костюм* и его *функция*!<br>Нажмите A, чтобы продолжить.
+TUT_SUITCRAFTING_05	Crafting a new *Suit* auto-equips the new *Suit Power*.<br>Press A to continue.	Новый *костюм* надевается вместе со своей *функцией*.<br>Нажмите A, чтобы продолжить.
+TUT_SUITCRAFTING_07	Use the *Suit Power* menu to swap back to any previous *Suit Powers* you have unlocked.<br>Press A to continue.	В меню *функций костюма* можно вернуть любую открытую ранее.<br>Нажмите A, чтобы продолжить.
+TUT_SUITCRAFTING_08	Suits can also be upgraded with *Suit Mods*. Unlock and equip *Suit Mods* here.<br>Press A to continue.	Костюмы улучшают *модификациями*. Открывайте и надевайте их здесь.<br>Нажмите A, чтобы продолжить.
+TUT_SUITCRAFTING_09	Complete side missions and activities to unlock *Suits*, *Suit Powers*, and *Suit Mods*.<br>Press A to continue.	Побочные задания и активности открывают *костюмы*, их *функции* и *модификации*.<br>Нажмите A, чтобы продолжить.
+TUT_SUITCRAFTING_10	Use *Tokens* to create *Suit Mods*.<br>Press A to continue.	*Модификации костюма* создаются за *жетоны*.<br>Нажмите A, чтобы продолжить.
+TUT_SUITCRAFTING_11	*Suit Mods* increase your utility and boost your offense and defense.<br>Press A to continue.	*Модификации* усиливают ваши умения, атаку и защиту.<br>Нажмите A, чтобы продолжить.
+TUT_SUITCRAFTING_12	You can equip three *Suit Mods* at a time to stack bonus effects.<br>Press A to continue.	Можно надеть до трёх *модификаций* сразу для суммирования эффектов.<br>Нажмите A, чтобы продолжить.
+TUT_TARGETLURE	Turn your head to aim to the *guard's right*.	Поверните голову, чтобы прицелиться *справа от охранника*.
+TUT_THROWLURE	Hold your left trigger and pull your right one to *throw* the *lure*.	Удерживайте левый курок и нажмите правый, чтобы *бросить* *приманку*.
+TUT_TRIPMINE_CRAFT	Hold A to craft the *Trip Mine*.	Удерживайте A, чтобы изготовить *мину-ловушку*.
+TUT_TRIPMINE_STARTCRAFT	You can now craft the *Trip Mine*.<br>Press A to continue.	Теперь можно изготовить *мину-ловушку*.<br>Нажмите A, чтобы продолжить.
+TUT_TRIPMINE_UNLOCKED	*Trip Mine* unlocked!<br>Press A to continue.	*Мина-ловушка* открыта!<br>Нажмите A, чтобы продолжить.
+TUT_WALLCRAWL	Walk into a wall with the left stick to *Wall Crawl* on it.	Войдите левым стиком в стену, чтобы *ползти* по ней.
+TUT_WEBBOMB_CRAFT	Hold A to craft the *Web Bomb*.	Удерживайте A, чтобы изготовить *паутинную бомбу*.
+TUT_WEBBOMB_START	You can now craft the *Web Bomb*.<br>Press A to continue.	Теперь можно изготовить *паутинную бомбу*.<br>Нажмите A, чтобы продолжить.
+TUT_WEBBOMB_UNLOCKED	*Web Bomb* unlocked!<br>Press A to continue.	*Паутинная бомба* открыта!<br>Нажмите A, чтобы продолжить.
+TUT_WS_GEN_GROUNDSTRIKE_UNLOCK	Ground Strike the metal plates (jump with A, then throw a fist down or press X + A) to unlock the Research Station.	Ударьте по земле по металлическим плитам (прыжок с A, затем кулак вниз или X + A), чтобы открыть научную станцию.
+TUT_WS_INVISIBLE_ACTIVATEINVISIBILITY	Press Y to activate *invisibility*.	Нажмите Y, чтобы включить *невидимость*.
+TUT_WS_SEISMIC_EXITVIEW	Press B to exit satellite view.	Нажмите B, чтобы выйти из спутникового вида.
+TUT_WS_UPLINK_CONFIRMTRANSFER	Press Y to confirm data transfer.	Нажмите Y, чтобы подтвердить передачу данных.
+TUT_WS_UPLINK_CONTROLDISH	Press Y to control the dish.	Нажмите Y, чтобы управлять антенной.
+TUT_ZIPTOTRAIN	Press Y to *zip* to the *train*.	Нажмите Y, чтобы *подтянуться* к *поезду*.
+UI_HELP_LEAP_OFF	Press X then A near enemies to perform the *Leap Off* move.	Нажмите X, затем A рядом с врагами для *отталкивания*.
+UI_HELP_MOVE_ON_VEHICLE	Use the left stick to *move*.	Левым стиком *передвигайтесь*.
+UI_HELP_POINT_LAUNCH	Press A to *Point Launch*.	Нажмите A для *прыжка из точки*.
+UI_HELP_WEB_ZIP	Pull the hand that holds a web back sharply to perform a *Web Zip*.	Резко отдёрните руку с паутиной для *подтягивания на паутине*.
+UI_STORE_PROMPT	X TO OPEN PS STORE	X, ЧТОБЫ ОТКРЫТЬ PS STORE
+
+# The game's keyboard lines, which it shows in place of the ones above while the keyboard was the last device it saw
+TUT_CRAWLUP_MKB	Keep using the left stick to crawl up.	Продолжайте левым стиком ползти вверх.
+TUT_HANGINGCONTROLS_MKB	Use the left stick to ascend and descend.	Левым стиком поднимайтесь и спускайтесь.
+SPECTOGRAPH_TUTORIAL_03_MKB	Use the left stick to move your cursor. Press A to pick up a *fragment*.	Левым стиком двигайте курсор. Нажмите A, чтобы взять *фрагмент*.
+SPECTOGRAPH_TUTORIAL_04_MKB	Place the *fragment* into an available slot and try to match up the *absorption lines*.	Поместите *фрагмент* в свободную ячейку и подгоните *линии поглощения*.
