@@ -20,7 +20,7 @@ constexpr const char* screenChoices[] = {"МАЛЫЙ", "СРЕДНИЙ", "БОЛ
 // as soon as play resumes.
 constexpr const char* calibrateChoices[] = {"НЕТ", "ПРИ ВОЗОБНОВЛЕНИИ"};
 // WEB BUTTON, a switch named by the button that webs: TRIGGER swaps it with the grip.
-constexpr const char* webButtonChoices[] = {"ГРИПС", "КУРОК"};
+constexpr const char* webButtonChoices[] = {"ХВАТ", "КУРОК"};
 // WEB STYLE, a switch named by how webs behave: ARCADE passes thin things by.
 constexpr const char* webStyleChoices[] = {"РЕАЛИСТИЧНО", "АРКАДА"};
 // VIEW, a switch named by what the headset shows: GAME SCREEN is the game as
@@ -600,7 +600,7 @@ const std::array<Row, 99>& rows() {
          flipSpeedChoices},
         {Item::handClimb,
          "ЛАЗАНИЕ РУКАМИ ПО СТЕНЕ",
-         "Сожмите и тяните. Рука к стене — поворот. Левый стик: бег. A: прыжок.",
+         "Зажмите и тяните. Рука к стене — поворот. Левый стик: бег. A: прыжок.",
          {}},
         {Item::joystickRunCamera,
          "КАМЕРА БЕГА ПО СТЕНЕ ОТ СТИКА",

@@ -13510,9 +13510,9 @@ int main() {
         check(rewrite("Hold [BTN_L1] + [BTN_R1] to throw",out,sizeof out,false)&&
                   !std::strcmp(out,
                                "Hold \xD0\x93\xD0\x95\xD0\x99\xD0\x9C\xD0\x9F\xD0\x90\xD0\x94 + \xD0\x9B\xD0\x95\xD0\x92"
-                               "\xD0\xAB\xD0\x99 \xD0\x93\xD0\xA0\xD0\x98\xD0\x9F\xD0\xA1 + \xD0\x93\xD0\x95\xD0\x99"
+                               "\xD0\xAB\xD0\x99 \xD0\xA5\xD0\x92\xD0\x90\xD0\xA2 + \xD0\x93\xD0\x95\xD0\x99"
                                "\xD0\x9C\xD0\x9F\xD0\x90\xD0\x94 + \xD0\x9F\xD0\xA0\xD0\x90\xD0\x92\xD0\xAB\xD0\x99 "
-                               "\xD0\x93\xD0\xA0\xD0\x98\xD0\x9F\xD0\xA1 to throw"),
+                               "\xD0\xA5\xD0\x92\xD0\x90\xD0\xA2 to throw"),
               "a pair of tokens was not rewritten");
         check(!rewrite("[BTN_CANCEL] to go back",out,sizeof out,true),"[BTN_CANCEL] was rewritten");
     });
@@ -24651,7 +24651,7 @@ int main() {
                   std::strcmp(all[1].choices[1], "АРКАДА") == 0,
               "the web style first under WEBS: REALISTIC, or ARCADE");
         check(all[2].item == Item::webButton && all[2].choices.size() == 2 &&
-                  std::strcmp(all[2].choices[0], "ГРИПС") == 0 && std::strcmp(all[2].choices[1], "КУРОК") == 0,
+                  std::strcmp(all[2].choices[0], "ХВАТ") == 0 && std::strcmp(all[2].choices[1], "КУРОК") == 0,
               "the web button under the web style: GRIP, or TRIGGER");
         check(all[3].item == Item::aimMarkers && all[4].item == Item::airWebs, "the aim markers, then the air webs");
         check(all[9].item == Item::swingSpeed && all[10].item == Item::weight, "SWINGING: the swing speed, the weight");

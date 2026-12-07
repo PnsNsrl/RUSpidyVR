@@ -33,9 +33,9 @@ TUT_AIMANDZIP	Push the right stick straight up and hold it, look at a surface, t
 TUT_BACKPACK_ZIP_REMINDER	Push the right stick straight up and hold it, look at a surface, then let go to zip to it.	Правый стик вверх до упора и удерживайте, посмотрите на поверхность, отпустите — и вы подтянетесь.
 TUT_ZIPTOSURFACE	Let go of the right stick while aiming to zip to the surface.	Отпустите правый стик во время прицеливания, чтобы подтянуться к поверхности.
 HELP_ZIPTOSURFACE_REMINDER	Push the right stick up and hold it, look at a surface, then let go to zip to it.	Правый стик вверх и удерживайте, посмотрите на поверхность, отпустите — и вы подтянетесь.
-HELP_CRIME_PERCHTOSIGNAL	Push the right stick up and hold it to *aim*, then let go to get in range and fix the signal.	Правый стик вверх и удерживайте, чтобы *прицелиться*, затем отпустите, чтобы войти в радиус и починить сигнал.
+HELP_CRIME_PERCHTOSIGNAL	Push the right stick up and hold it to *aim*, then let go to get in range and fix the signal.	Правый стик вверх, *прицельтесь*, отпустите — подойдите в радиус и почините сигнал.
 HELP_DEMONS_STORY_TAIL_CEILINGATTACH	Push the right stick up and hold it, look at the ceiling, then let go to zip to it.	Правый стик вверх и удерживайте, посмотрите на потолок, отпустите — и вы подтянетесь.
-HELP_GEN_AIMEDPERCH	Push the right stick up and hold it to *aim*, then let go to *perch*.	Правый стик вверх и удерживайте, чтобы *прицелиться*, затем отпустите, чтобы *усесться*.
+HELP_GEN_AIMEDPERCH	Push the right stick up and hold it to *aim*, then let go to *perch*.	Правый стик вверх, *прицельтесь* и отпустите, чтобы *усесться* на уступ.
 HELP_SCORPION_WEBZIP_TO_WALL	Push the right stick up and hold it, look at the wall, then let go to zip to it.	Правый стик вверх и удерживайте, посмотрите на стену, отпустите — и вы подтянетесь.
 HELP_TASKMASTER_PERCHNEARCAMS	Push the right stick up and hold it to aim, then let go to perch near spy cams.	Правый стик вверх и удерживайте для прицела, отпустите, чтобы усесться у камер слежения.
 HELP_SHIPYARD_AIM	Hold your left trigger to aim at the junction box.	Удерживайте левый курок, чтобы прицелиться в распределительную коробку.
@@ -240,20 +240,20 @@ TIPS_LOADING_031	Push the right stick straight down and hold it to use *Focus* a
 MOVES_REGEN_BTNS	Right stick down, hold	Правый стик вниз, удерж.
 
 # Swinging, diving, running and walls
-HUD_MSG_SWING	Squeeze a grip and hold it: Swing	Сожмите грипс и удерживайте: раскачка
+HUD_MSG_SWING	Squeeze a grip and hold it: Swing	Зажмите хват и удерживайте: раскачка
 HUD_MSG_WEBZIP	Pull your hand back sharply: Web Zip	Резко отдёрните руку: подтягивание
-HELP_GEN_SWING	Squeeze a grip to shoot a web and keep holding it to *swing*.	Сожмите грипс, чтобы выстрелить паутиной, и держите его для *раскачки*.
-HELP_GEN_SWING_RELEASE	Let go of the grip to detach.	Отпустите грипс, чтобы отцепиться.
-HELP_GEN_SWINGCONTROLSCOMBINED	Hold a grip to *Swing* <br>Pull that hand back sharply to *Web Zip*.	Держите грипс для *раскачки* <br>Резко отдёрните эту руку для *подтягивания*.
-HELP_GEN_SWING_JUMP	Let go of the grip at the top of a swing to *jump* off it and *gain speed*.	Отпустите грипс на вершине раскачки, чтобы *спрыгнуть* с неё и *набрать скорость*.
-HELP_GEN_PAKOURTOSWING	Press A to *jump*, then squeeze a grip to *swing*.	Нажмите A, чтобы *прыгнуть*, затем сожмите грипс для *раскачки*.
-HELP_JUMP_AND_SWING	Press A to jump, then squeeze a grip to swing.	Нажмите A, чтобы прыгнуть, затем сожмите грипс для раскачки.
-CTRL_BUTTONS_JUMPANDSWING	A, then hold a grip	A, затем удерживайте грипс
-TUT_DIVESWING	Squeeze a grip as you dive to swing out with greater speed.	Сожмите грипс в пикировании, чтобы выйти в раскачку с большей скоростью.
+HELP_GEN_SWING	Squeeze a grip to shoot a web and keep holding it to *swing*.	Зажмите хват, чтобы выстрелить паутиной, и держите его для *раскачки*.
+HELP_GEN_SWING_RELEASE	Let go of the grip to detach.	Отпустите хват, чтобы отцепиться.
+HELP_GEN_SWINGCONTROLSCOMBINED	Hold a grip to *Swing* <br>Pull that hand back sharply to *Web Zip*.	Держите хват для *раскачки* <br>Резко отдёрните эту руку для *подтягивания*.
+HELP_GEN_SWING_JUMP	Let go of the grip at the top of a swing to *jump* off it and *gain speed*.	Отпустите хват на вершине раскачки, чтобы *спрыгнуть* с неё и *набрать скорость*.
+HELP_GEN_PAKOURTOSWING	Press A to *jump*, then squeeze a grip to *swing*.	Нажмите A для прыжка, затем зажмите хват для *раскачки*.
+HELP_JUMP_AND_SWING	Press A to jump, then squeeze a grip to swing.	Нажмите A для прыжка, затем зажмите хват для раскачки.
+CTRL_BUTTONS_JUMPANDSWING	A, then hold a grip	A, затем удерживайте хват
+TUT_DIVESWING	Squeeze a grip as you dive to swing out with greater speed.	Зажмите хват в пикировании, чтобы выйти в раскачку с большей скоростью.
 TIPS_LOADING_009	To quickly change direction while swinging, shoot a web the new way and pull that hand back sharply to *Web Zip*.	Чтобы быстро сменить направление, выстрелите паутиной в новую сторону и резко отдёрните эту руку — *подтягивание*.
 TIPS_LOADING_011	To *Point Launch*, zip to a point (push the right stick up and hold it) and then press A right before landing.	Для *прыжка из точки* подтянитесь к точке (правый стик вверх и удерживайте) и нажмите A прямо перед приземлением.
 TIPS_LOADING_012	Let go and fall before your next web to *gain speed* while swinging. The farther you fall the more speed you gain.	Отпускайте паутину и падайте перед следующим выстрелом, чтобы *набрать скорость* в раскачке. Чем дольше падение, тем больше скорость.
-MOVES_SWING_BTNS	Hold a grip	Удерживайте грипс
+MOVES_SWING_BTNS	Hold a grip	Удерживайте хват
 MOVES_WEBZIP_BTNS	Pull a web's hand back sharply	Резко отдёрните руку с паутиной
 MOVES_WEBZIP_DESC	While in the air, pull the hand that holds a web back sharply to zip to where it holds. Web Zip is great for maintaining altitude and changing direction.	В воздухе резко отдёрните руку с паутиной, чтобы подтянуться к точке крепления. Подтягивание отлично держит высоту и меняет направление.
 MOVES_PERCHZIP_BTNS	Right stick up, hold	Правый стик вверх, удерж.
@@ -277,15 +277,15 @@ HELP_GEN_PARKOUR	Hold your right trigger to *parkour*.	Удерживайте п
 HELP_GEN_SPRINT	Hold your right trigger to *sprint*.	Удерживайте правый курок для *бега*.
 TUT_BC02_CHASE_EMP_TIP	The EMP temporarily disabled your webs! Hold your right trigger to keep up with Black Cat.	ЭМИ временно отключил паутину! Удерживайте правый курок, чтобы не отстать от Чёрной Кошки.
 TIPS_LOADING_017	Run with the left stick. Turn on NATIVE RUN (Settings, VR MOVEMENT) to *sprint* and *parkour* over objects.	Бег — левым стиком. РОДНОЙ БЕГ (в параметрах: ДВИЖЕНИЕ VR) даст *спринт* и *паркур* через препятствия.
-TUT_WALLRUN	Swing or jump into a *wall* at speed to *Wall Run* along it.	Влетите или спрыгните в *стену* на скорости, чтобы *пробежать* по ней.
-HELP_FISK_WALLRUN	Swing or jump into a wall at speed to *Wall Run*.	Влетите или спрыгните в стену на скорости для *бега по стене*.
-HELP_PENTHOUSE_WALLRUN	Swing or jump into a wall at speed to *Wall Run*.	Влетите или спрыгните в стену на скорости для *бега по стене*.
+TUT_WALLRUN	Swing or jump into a *wall* at speed to *Wall Run* along it.	Врежьтесь в стену или прыгните, чтобы *пробежать* по ней.
+HELP_FISK_WALLRUN	Swing or jump into a wall at speed to *Wall Run*.	Врежьтесь в стену или прыгните, чтобы *пробежать по ней*.
+HELP_PENTHOUSE_WALLRUN	Swing or jump into a wall at speed to *Wall Run*.	Врежьтесь в стену или прыгните, чтобы *пробежать по ней*.
 HELP_GEN_RUNUPWALLS	Walk into a *wall* with the left stick to step onto it, and keep pushing to go *up*.	Войдите левым стиком в *стену*, чтобы встать на неё, и продолжайте для *подъёма*.
-MOVES_WALLRUN_BTNS	Swing fast into a wall	Влетите в стену на скорости
-MOVES_WALLRUN_DESC	Swing or jump into a wall at speed to run along it.	Влетите или спрыгните в стену на скорости, чтобы бежать по ней.
+MOVES_WALLRUN_BTNS	Swing fast into a wall	Врежьтесь в стену и бегите по ней
+MOVES_WALLRUN_DESC	Swing or jump into a wall at speed to run along it.	Врежьтесь в стену или прыгните, чтобы пробежать по ней.
 MOVES_CHARGEJUMP_BTNS	Hold A on the ground, let go	На земле удерживайте A, отпустите
-MOVES_CHARGEJUMP_DESC	On the ground, hold A to build up charge, then let go for a huge leap. Tilt the left stick to leap forward too.	На земле удерживайте A для заряда, отпустите для огромного прыжка. Левый стик — прыжок вперёд.
-SKILL_UPGRADE_CHARGEJUMP_DESC	On the ground, hold A to build up charge, then let go for a huge leap.	На земле удерживайте A для заряда, отпустите для огромного прыжка.
+MOVES_CHARGEJUMP_DESC	On the ground, hold A to build up charge, then let go for a huge leap. Tilt the left stick to leap forward too.	На земле удерживайте A, чтобы зарядить, отпустите — огромный прыжок. Левый стик — прыжок вперёд.
+SKILL_UPGRADE_CHARGEJUMP_DESC	On the ground, hold A to build up charge, then let go for a huge leap.	На земле удерживайте A, чтобы зарядить, отпустите — огромный прыжок.
 HUD_MSG_LONG_DODGE	Left trigger + B: Long Dodge	Левый курок + B: дальнее уклонение
 
 # The D-pad's other ways (the right stick pushed that way while the line is up), the camera, the menus
@@ -381,11 +381,11 @@ HUD_MSG_JUMP	A: Jump	A: прыжок
 HUD_MSG_MELEE	Punch or X: Melee	Удар или X: рукопашная
 HUD_MSG_STRIKE	Y: Strike	Y: удар
 HUD_MSG_VIEWITEM	PRESS Y TO VIEW	НАЖМИТЕ Y ДЛЯ ПРОСМОТРА
-MAP_FASTTRAVELHERE	Hold A to Fast Travel Here	Удерживайте A для быстрого перехода сюда
+MAP_FASTTRAVELHERE	Hold A to Fast Travel Here	Удерживайте A для быстрого перемещения
 MDEMO_PROMPT_OPENDOOR	Y: Open Door	Y: открыть дверь
 MOVES_CEILINGHANG_BTNS	Left trigger	Левый курок
 MOVES_CEILINGHANG_DESC	While wall crawling on a ceiling, pull your left trigger to ceiling hang. While hanging, use the left stick to ascend or descend.	Ползя по потолку, нажмите левый курок, чтобы свеситься с него. Вися, левым стиком поднимайтесь или спускайтесь.
-MOVES_QUICKRECOVERY_DESC	After landing, press A during a roll to launch back into the air.	Приземлившись, нажмите A во время кувырка, чтобы снова взмыть в воздух.
+MOVES_QUICKRECOVERY_DESC	After landing, press A during a roll to launch back into the air.	Приземлившись, быстро нажмите A, чтобы оттолкнуться.
 MOVES_SPINCYCLE_DESC	When throwing an enemy, rapidly tap Y during the throw to continue spinning enemies.	Бросая врага, быстро нажимайте Y во время броска, чтобы продолжить его раскрутку.
 MOVES_WALLCORNERING_DESC	Hold B near a building corner to automatically corner it.	Удерживайте B у угла здания, чтобы автоматически обогнуть его.
 MOVES_WALLJUMP_DESC	While running up a wall, tap A to move up faster.	При беге по стене нажмите A, чтобы подниматься быстрее.
@@ -527,15 +527,15 @@ PROMP_RESCUEPED	Y: Rescue	Y: спасти
 PROMP_TESTARM	Y: Test Arm	Y: испытать руку
 SKILL_UPGRADE_COUNTERTHROW_DESC	Press X, then hold Y to grab and throw an enemy in any direction.	Нажмите X, затем удерживайте Y, чтобы взять врага в захват и бросить в любую сторону.
 SKILL_UPGRADE_FINISHERS_DESC	Press B + Y to instantly knock out enemies. Requires 1 Focus bar.	Нажмите B + Y, чтобы мгновенно нокаутировать врагов. Требуется 1 сегмент концентрации.
-SKILL_UPGRADE_LEAPOFF_DESC	Press Jump (A) mid-combo to leap off enemies.	Нажмите прыжок (A) в серии ударов, чтобы оттолкнуться от врага.
+SKILL_UPGRADE_LEAPOFF_DESC	Press Jump (A) mid-combo to leap off enemies.	Нажмите A в серии ударов, чтобы оттолкнуться от врага.
 SKILL_UPGRADE_PERCHLAUNCH_DESC	Press A when zipping towards a perch to launch off it, maintaing momentum.	Нажмите A при подтягивании к месту, чтобы оттолкнуться от него, сохранив инерцию.
-SKILL_UPGRADE_PERFECTDODGEKO_DESC	Press Y after Perfect Dodging rifle and pistol enemies for an instant takedown.	Нажмите Y после идеального уклонения от врага с винтовкой или пистолетом для мгновенного нокаута.
+SKILL_UPGRADE_PERFECTDODGEKO_DESC	Press Y after Perfect Dodging rifle and pistol enemies for an instant takedown.	Нажмите Y после идеального уклонения от врага с оружием для нокаута.
 SKILL_UPGRADE_PERFECTDODGE_DESC	Press B just as your Spider Sense turns blue to counter enemies with a Web Shot to the face. Generates bonus Focus.	Нажмите B, когда Паучье чутьё станет синим, чтобы контратаковать выстрелом паутины в лицо. Даёт бонус концентрации.
-SKILL_UPGRADE_PERFECTHIT_DESC	Press X just as an attack lands to generate bonus Focus.	Нажмите X в момент попадания атаки для бонусной концентрации.
+SKILL_UPGRADE_PERFECTHIT_DESC	Press X just as an attack lands to generate bonus Focus.	Нажмите X в момент попадания удара для бонусной концентрации.
 SKILL_UPGRADE_POINTLAUNCHBOOST_DESC	Press A on contact with point to massively boost Point Launch distance.	Нажмите A в момент контакта с точкой, чтобы сильно увеличить дальность прыжка из точки.
-SKILL_UPGRADE_QUICKRECOVERY_DESC	Press A during a roll after landing to launch back into the air.	Приземлившись, нажмите A во время кувырка, чтобы снова взмыть в воздух.
+SKILL_UPGRADE_QUICKRECOVERY_DESC	Press A during a roll after landing to launch back into the air.	Приземлившись, быстро нажмите A, чтобы оттолкнуться.
 SKILL_UPGRADE_REBOUNDATTACK_DESC	Near a wall, press B, then X to launch off the wall for a powerful multi-target attack.	У стены нажмите B, затем X, чтобы оттолкнуться от неё мощной атакой по нескольким целям.
-SKILL_UPGRADE_SLIPPERYESCAPE_DESC	Press X after dodging over enemies to perform a damaging Triple Kick.	После уклонения над врагами нажмите X для разрушительного тройного удара ногами.
+SKILL_UPGRADE_SLIPPERYESCAPE_DESC	Press X after dodging over enemies to perform a damaging Triple Kick.	После уклонения над врагами нажмите X для тройного удара ногами.
 SKILL_UPGRADE_SPIDERFOCUS_DESC	Attacks in combat generate Focus. Press X with at least one bar of Focus to enter Focus Mode.	Атаки в бою копят концентрацию. Нажмите X, имея хотя бы один сегмент, чтобы войти в режим концентрации.
 SKILL_UPGRADE_SPINCYCLE_DESC	When throwing an enemy, rapidly press Y during the throw to continue spinning enemies.	Бросая врага, быстро нажимайте Y во время броска, чтобы продолжить его раскрутку.
 SKILL_UPGRADE_STEALTHSTRIKE_DESC	Use Y to instantly take down unaware enemies at range. Use this ability from the air for a powerful first attack.	Y мгновенно нокаутирует зазевавшихся врагов на расстоянии. С воздуха это мощная первая атака.
@@ -557,7 +557,7 @@ STAKEOUT_TUT_TAKE_PIC	When the viewfinder turns green, pull your right trigger t
 STAKEOUT_TUT_ZOOM_CONTROLS	Use your left and right triggers to zoom the camera in and out.	Левым и правым курком приближайте и отдаляйте камеру.
 TECHWEB_ELECTRICWEB_TUTORIAL_01	Hold A to unlock the Electric Web.	Удерживайте A, чтобы открыть электропаутину.
 TECHWEB_ELECTRICWEB_TUTORIAL_02	You just unlocked the *Electric Web* gadget. There are other gadgets you can unlock here, but Officer Davis needs your help so you'll have to come back later.<br><br>Press A to continue.	Вы только что открыли *электропаутину*. Здесь есть и другие гаджеты, но офицеру Дэвису нужна помощь — вернитесь позже.<br><br>Нажмите A, чтобы продолжить.
-TECHWEB_GEAR_TUTORIAL_01	You just unlocked a new piece of *Gear*. To use this you must *equip* it in the Suit page. <br><br>Press A to continue.	Вы получили новое *снаряжение*. Чтобы им пользоваться, *наденьте* его на странице костюма.<br><br>Нажмите A, чтобы продолжить.
+TECHWEB_GEAR_TUTORIAL_01	You just unlocked a new piece of *Gear*. To use this you must *equip* it in the Suit page. <br><br>Press A to continue.	Вы получили новое *снаряжение*. *Наденьте* его, чтобы им пользоваться.<br><br>Нажмите A, чтобы продолжить.
 TECHWEB_SUITCRAFT_TUTORIAL_01	On this screen you can purchase *upgrades* and unlock *new equipment* using Tokens.Earn Tokens by doing side missions and citywide activities. <br><br>But first, let's craft your new suit.<br><br>Press A to continue.	Здесь можно покупать *улучшения* и открывать *новое снаряжение* за жетоны — они даются за побочные задания и действия в городе.<br><br>Но сначала изготовьте новый костюм.<br><br>Нажмите A, чтобы продолжить.
 TECHWEB_SUITCRAFT_TUTORIAL_02	Hold A to *craft* your new suit.	Удерживайте A, чтобы *изготовить* новый костюм.
 TECHWEB_SUITCRAFT_TUTORIAL_03	Crafting Complete! <br><br>Press A to continue.	Изготовление завершено! <br><br>Нажмите A, чтобы продолжить.
@@ -601,7 +601,7 @@ TUT_A2_MILES_TARGETHACK	Aim at targets and hold your right trigger to hack.	Пр
 TUT_A3_NORMANSAPT_CROWDBLEND	Press X while near a crowd to *blend in*.	Нажмите X рядом с толпой, чтобы *смешаться с ней*.
 TUT_A3_NORMANSAPT_STEALTHTAKEDOWN	Press X behind an enemy for a *Stealth Takedown*.	Нажмите X за спиной врага для *бесшумного нокаута*.
 TUT_AIMLURE	Hold your left trigger to *aim* the *lure*.	Удерживайте левый курок, чтобы *прицелить* *приманку*.
-TUT_AIM_AT_QTE	Save the *hostage* before time runs out. Turn your head to *aim* at the target and pull your right trigger to *disarm* them.	Спасите *заложника* до конца отсчёта. Поверните голову, чтобы *прицелиться*, и нажмите правый курок, чтобы *разоружить* его.
+TUT_AIM_AT_QTE	Save the *hostage* before time runs out. Turn your head to *aim* at the target and pull your right trigger to *disarm* them.	Спасите *заложника* до конца отсчёта. Поверните голову, *прицельтесь* и нажмите правый курок, чтобы *разоружить* его.
 TUT_AWARENESS_STRAT_2	When *[AWARE_ICON]* appears on an enemy, you have been *spotted*.<br>Press A to continue..	Если над врагом появился *[AWARE_ICON]*, вас *заметили*.<br>Нажмите A, чтобы продолжить.
 TUT_BACKPACKS	Find backpacks to earn *Backpack Tokens*, which you can spend to craft better gear.<br>Press A to continue.	Ищите рюкзаки за *жетонами рюкзаков* — они идут на лучшее снаряжение.<br>Нажмите A, чтобы продолжить.
 TUT_BC_QUEST_FINDLOOT	Find *Walter Hardy's stolen paintings* hidden throughout the city.<br>Press A to continue.	Найдите *украденные картины Уолтера Харди*, спрятанные по городу.<br>Нажмите A, чтобы продолжить.
@@ -688,7 +688,7 @@ TUT_SUITCRAFTING_05	Crafting a new *Suit* auto-equips the new *Suit Power*.<br>P
 TUT_SUITCRAFTING_07	Use the *Suit Power* menu to swap back to any previous *Suit Powers* you have unlocked.<br>Press A to continue.	В меню *функций костюма* можно вернуть любую открытую ранее.<br>Нажмите A, чтобы продолжить.
 TUT_SUITCRAFTING_08	Suits can also be upgraded with *Suit Mods*. Unlock and equip *Suit Mods* here.<br>Press A to continue.	Костюмы улучшают *модификациями*. Открывайте и надевайте их здесь.<br>Нажмите A, чтобы продолжить.
 TUT_SUITCRAFTING_09	Complete side missions and activities to unlock *Suits*, *Suit Powers*, and *Suit Mods*.<br>Press A to continue.	Побочные задания и активности открывают *костюмы*, их *функции* и *модификации*.<br>Нажмите A, чтобы продолжить.
-TUT_SUITCRAFTING_10	Use *Tokens* to create *Suit Mods*.<br>Press A to continue.	*Модификации костюма* создаются за *жетоны*.<br>Нажмите A, чтобы продолжить.
+TUT_SUITCRAFTING_10	Use *Tokens* to create *Suit Mods*.<br>Press A to continue.	Используйте *жетоны* для создания *модификаций костюма*.<br>Нажмите A, чтобы продолжить.
 TUT_SUITCRAFTING_11	*Suit Mods* increase your utility and boost your offense and defense.<br>Press A to continue.	*Модификации* усиливают ваши умения, атаку и защиту.<br>Нажмите A, чтобы продолжить.
 TUT_SUITCRAFTING_12	You can equip three *Suit Mods* at a time to stack bonus effects.<br>Press A to continue.	Можно надеть до трёх *модификаций* сразу для суммирования эффектов.<br>Нажмите A, чтобы продолжить.
 TUT_TARGETLURE	Turn your head to aim to the *guard's right*.	Поверните голову, чтобы прицелиться *справа от охранника*.
@@ -709,7 +709,7 @@ TUT_ZIPTOTRAIN	Press Y to *zip* to the *train*.	Нажмите Y, чтобы *п
 UI_HELP_LEAP_OFF	Press X then A near enemies to perform the *Leap Off* move.	Нажмите X, затем A рядом с врагами для *отталкивания*.
 UI_HELP_MOVE_ON_VEHICLE	Use the left stick to *move*.	Левым стиком *передвигайтесь*.
 UI_HELP_POINT_LAUNCH	Press A to *Point Launch*.	Нажмите A для *прыжка из точки*.
-UI_HELP_WEB_ZIP	Pull the hand that holds a web back sharply to perform a *Web Zip*.	Резко отдёрните руку с паутиной для *подтягивания на паутине*.
+UI_HELP_WEB_ZIP	Pull the hand that holds a web back sharply to perform a *Web Zip*.	Резко отдёрните руку для *подтягивания на паутине*.
 UI_STORE_PROMPT	X TO OPEN PS STORE	X, ЧТОБЫ ОТКРЫТЬ PS STORE
 
 # The game's keyboard lines, which it shows in place of the ones above while the keyboard was the last device it saw
