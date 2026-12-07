@@ -196,9 +196,9 @@ MOVES_LAUNCHFOLLOWUP_BTNS	Fist swung up, then a punch	Кулак вверх, з�
 MOVES_AIRSLAM_BTNS	Punch down at the enemy	Удар вниз по врагу
 MOVES_AIRSLAM_DESC	While in the air, punch down at an enemy to slam them back to the ground.	В воздухе ударьте вниз по врагу, чтобы обрушить его на землю.
 MOVES_YANKDOWN_BTNS	Fist swung up, then punch down	Кулак вверх, затем удар вниз
-MOVES_SWINGKICK_BTNS	Swing fast into the enemy	Втараньте врага с разгона
+MOVES_SWINGKICK_BTNS	Swing fast into the enemy	Влетите во врага с разгона
 MOVES_SWINGKICK_DESC	Swing, zip or fall fast into the ringed enemy to kick them feet first and send them flying.	С раскачки, подтягивания или падения врежьтесь в помеченного врага ногами вперёд, чтобы отбросить его.
-SKILL_UPGRADE_SWINGKICK_DESC	Swing or fall fast into an enemy to Swing Kick them and send them flying.	Втараньте врага с раскачки или падения, чтобы ударить с раскачки и отбросить его.
+SKILL_UPGRADE_SWINGKICK_DESC	Swing or fall fast into an enemy to Swing Kick them and send them flying.	Влетите во врага с раскачки или падения, чтобы ударить с раскачки и отбросить его.
 MOVES_WEBSTRIKE_BTNS	Punch toward a far enemy, or Y	Кулак в дальнего врага или Y
 MOVES_GROUNDSTRIKE_BTNS	Both fists down hard, in the air	Оба кулака резко вниз, в воздухе
 MOVES_GROUNDSTRIKE_DESC	In a fight, in the air, throw both fists down together, hard, to smash the ground. Can be performed from the air at higher elevations. Blast range and damage increases when used from higher elevation.	В бою, в воздухе бросьте оба кулака вниз одновременно, чтобы ударить по земле. Чем выше, тем больше радиус и урон.
@@ -277,12 +277,12 @@ HELP_GEN_PARKOUR	Hold your right trigger to *parkour*.	Удерживайте п
 HELP_GEN_SPRINT	Hold your right trigger to *sprint*.	Удерживайте правый курок для *бега*.
 TUT_BC02_CHASE_EMP_TIP	The EMP temporarily disabled your webs! Hold your right trigger to keep up with Black Cat.	ЭМИ временно отключил паутину! Удерживайте правый курок, чтобы не отстать от Чёрной Кошки.
 TIPS_LOADING_017	Run with the left stick. Turn on NATIVE RUN (Settings, VR MOVEMENT) to *sprint* and *parkour* over objects.	Бег — левым стиком. РОДНОЙ БЕГ (в параметрах: ДВИЖЕНИЕ VR) даст *спринт* и *паркур* через препятствия.
-TUT_WALLRUN	Swing or jump into a *wall* at speed to *Wall Run* along it.	Втараньтесь или спрыгните в *стену* на скорости, чтобы *пробежать* по ней.
-HELP_FISK_WALLRUN	Swing or jump into a wall at speed to *Wall Run*.	Втараньтесь или спрыгните в стену на скорости для *бега по стене*.
-HELP_PENTHOUSE_WALLRUN	Swing or jump into a wall at speed to *Wall Run*.	Втараньтесь или спрыгните в стену на скорости для *бега по стене*.
+TUT_WALLRUN	Swing or jump into a *wall* at speed to *Wall Run* along it.	Влетите или спрыгните в *стену* на скорости, чтобы *пробежать* по ней.
+HELP_FISK_WALLRUN	Swing or jump into a wall at speed to *Wall Run*.	Влетите или спрыгните в стену на скорости для *бега по стене*.
+HELP_PENTHOUSE_WALLRUN	Swing or jump into a wall at speed to *Wall Run*.	Влетите или спрыгните в стену на скорости для *бега по стене*.
 HELP_GEN_RUNUPWALLS	Walk into a *wall* with the left stick to step onto it, and keep pushing to go *up*.	Войдите левым стиком в *стену*, чтобы встать на неё, и продолжайте для *подъёма*.
-MOVES_WALLRUN_BTNS	Swing fast into a wall	Втараньтесь в стену на скорости
-MOVES_WALLRUN_DESC	Swing or jump into a wall at speed to run along it.	Втараньтесь или спрыгните в стену на скорости, чтобы бежать по ней.
+MOVES_WALLRUN_BTNS	Swing fast into a wall	Влетите в стену на скорости
+MOVES_WALLRUN_DESC	Swing or jump into a wall at speed to run along it.	Влетите или спрыгните в стену на скорости, чтобы бежать по ней.
 MOVES_CHARGEJUMP_BTNS	Hold A on the ground, let go	На земле удерживайте A, отпустите
 MOVES_CHARGEJUMP_DESC	On the ground, hold A to build up charge, then let go for a huge leap. Tilt the left stick to leap forward too.	На земле удерживайте A для заряда, отпустите для огромного прыжка. Левый стик — прыжок вперёд.
 SKILL_UPGRADE_CHARGEJUMP_DESC	On the ground, hold A to build up charge, then let go for a huge leap.	На земле удерживайте A для заряда, отпустите для огромного прыжка.
