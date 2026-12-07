@@ -99,7 +99,7 @@
 
 | Английский | Русский | Источник / примечание |
 |---|---|---|
-| Settings | Параметры | `TEXT_OPTIONS` |
+| Settings | Настройки | пункт меню игры; сама игра пишет «Параметры» (`TEXT_OPTIONS`), форк для единообразия пишет «Настройки» |
 | Options | Параметры / Опции | `LAUNCHER_OPTIONS` |
 | Graphics | Графика | `SETTINGSCATEGORY_GRAPHICS` |
 | Display | Экран | `SETTINGSCATEGORY_DISPLAY` |
@@ -157,7 +157,7 @@
 | Grip | Грипс | кнопка захвата VR-контроллера; в подписях — «грипс» |
 | Trigger | Курок | как в официальных подсказках игры |
 | Stick | Стик | |
-| Stick click | Клик стика | |
+| Stick click | Нажатие стика | |
 | Comfort Vignette | Виньетка комфорта | затемнение краёв обзора |
 | Snap Turn | Поворот рывками | дискретный поворот |
 | Smooth Turn | Плавный поворот | |
@@ -170,7 +170,7 @@
 | First-person cutscenes | Кат-сцены от первого лица | опция лаунчера |
 | Cutscene head tracking | Отслеживание головы в кат-сценах | опция |
 | Switch to game screen | Переключиться на экран игры | пункт меню паузы |
-| VR Setup | Настройка VR | страница `SPIDY VR SETUP` |
+| VR Setup | Настройка VR | раздел «СЕТАП SPIDY VR» |
 | Session report | Отчёт о сессии | файл в `reports/` |
 | Web shooter | Эжектор паутины | официальный термин игры |
 | Web swinging | Раскачка на паутине | |

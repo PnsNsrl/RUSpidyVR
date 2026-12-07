@@ -169,21 +169,21 @@ Pose panelPose(Pose head) {
 const char* hintText(Hint hint) {
     switch (hint) {
     case Hint::tracking:
-        return "KEEP BOTH CONTROLLERS IN VIEW";
+        return "ДЕРЖИТЕ ОБА КОНТРОЛЛЕРА НА ВИДУ";
     case Hint::standUp:
-        return "PLEASE STAND UP";
+        return "ПОЖАЛУЙСТА, ВСТАНЬТЕ";
     case Hint::armsOut:
-        return "STRETCH YOUR ARMS OUT TO THE SIDES";
+        return "ВЫТЯНИТЕ РУКИ В СТОРОНЫ";
     case Hint::straight:
-        return "STRAIGHTEN BOTH ARMS";
+        return "ВЫПРЯММИТЕ ОБЕ РУКИ";
     case Hint::lookAhead:
-        return "LOOK STRAIGHT AHEAD";
+        return "СМОТРИТЕ ПРЯМО ПЕРЕД СОБОЙ";
     case Hint::triggers:
-        return "HOLD BOTH TRIGGERS";
+        return "УДЕРЖИВАЙТЕ ОБА КУРКА";
     case Hint::floor:
-        return "CHECK YOUR HEADSET'S FLOOR";
+        return "ПРОВЕРЬТЕ УРОВЕНЬ ПОЛА ШЛЕМА";
     default:
-        return "HOLD STILL";
+        return "НЕ ДВИГАЙТЕСЬ";
     }
 }
 
@@ -255,15 +255,15 @@ void appendView(std::vector<Vertex>& out, const View& view, Vec3 viewer, UiStyle
     panel.rect(out, w - edge, -h, w, h, .002f, accent);
     if (view.phase == Phase::done) {
         char line[64];
-        panel.text(out, "CALIBRATED", 0, .17f, .055f, green);
-        std::snprintf(line, sizeof line, "HEIGHT %.2f M", height(view.result.eyeHeight));
+        panel.text(out, "ОТКАЛИБРОВАНО", 0, .17f, .055f, green);
+        std::snprintf(line, sizeof line, "РОСТ %.2f М", height(view.result.eyeHeight));
         panel.text(out, line, 0, .06f, .04f, white);
-        std::snprintf(line, sizeof line, "ARM LENGTH %.2f M", view.result.armLength);
+        std::snprintf(line, sizeof line, "ДЛИНА РУК %.2f М", view.result.armLength);
         panel.text(out, line, 0, -.02f, .04f, white);
-        panel.text(out, "SPIDER-MAN NOW HAS YOUR SIZE", 0, -.11f, .032f, soft);
-        panel.text(out, "REDO IT IN SETTINGS, SPIDY VR", 0, -.22f, .027f, grey);
+        panel.text(out, "SPIDER-MAN ТЕПЕРЬ ВАШЕГО РОСТА", 0, -.11f, .032f, soft);
+        panel.text(out, "ПОВТОРИТЕ В НАСТРОЙКАХ, SPIDY VR", 0, -.22f, .027f, grey);
     } else {
-        panel.text(out, "BODY CALIBRATION", 0, .19f, .05f, white);
+        panel.text(out, "КАЛИБРОВКА ТЕЛА", 0, .19f, .05f, white);
         // A figure in a T-pose; its arms turn green while both are in place.
         const float fx = -.44f, fy = -.01f, stroke = .005f;
         const bool both = view.ready[0] && view.ready[1];
@@ -277,18 +277,18 @@ void appendView(std::vector<Vertex>& out, const View& view, Vec3 viewer, UiStyle
         panel.line(out, fx, fy - .04f, fx - .045f, fy - .15f, stroke, white);
         panel.line(out, fx, fy - .04f, fx + .045f, fy - .15f, stroke, white);
         const float textLeft = -.31f, column = w - .04f - textLeft;
-        panel.text(out, "STAND TALL, LOOK AHEAD", textLeft, .09f, .034f, soft, 0, column);
-        panel.text(out, "ARMS STRAIGHT OUT TO THE SIDES", textLeft, .03f, .034f, soft, 0, column);
-        panel.text(out, "HOLD BOTH TRIGGERS", textLeft, -.03f, .034f, soft, 0, column);
+        panel.text(out, "ВСТАНЬТЕ РОВНО, СМОТРИТЕ ВПЕРЁД", textLeft, .09f, .034f, soft, 0, column);
+        panel.text(out, "РУКИ ПРЯМО В СТОРОНЫ", textLeft, .03f, .034f, soft, 0, column);
+        panel.text(out, "УДЕРЖИВАЙТЕ ОБА КУРКА", textLeft, -.03f, .034f, soft, 0, column);
         const bool holding = view.phase == Phase::holding;
-        panel.text(out, holding ? "HOLD STILL" : hintText(view.hint), 0, -.13f, .034f, holding ? green : amber);
+        panel.text(out, holding ? "НЕ ДВИГАЙТЕСЬ" : hintText(view.hint), 0, -.13f, .034f, holding ? green : amber);
         const float barLeft = -.4f, barRight = .4f, barLow = -.195f, barHigh = -.17f, rim = .004f;
         panel.rect(out, barLeft - rim, barLow - rim, barRight + rim, barHigh + rim, .002f, grey);
         panel.rect(out, barLeft, barLow, barRight, barHigh, .003f, background);
         if (view.progress > 0)
             panel.rect(out, barLeft, barLow, barLeft + (barRight - barLeft) * std::min(view.progress, 1.f), barHigh,
                        .004f, green);
-        panel.text(out, "PRESS B TO SKIP", 0, -.26f, .026f, grey);
+        panel.text(out, "НАЖМИТЕ B, ЧТОБЫ ПРОПУСТИТЬ", 0, -.26f, .026f, grey);
     }
     // Each controller: a ring, green while its arm is in place, filling with the hold.
     for (int i = 0; i < 2; ++i) {

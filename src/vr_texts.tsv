@@ -173,7 +173,7 @@ TIPS_LOADING_008	While in the air, *hold* Y to yank enemies up to you. Chain thi
 TIPS_LOADING_032	After launching an enemy into the air, hold Y to yank them down and *slam* them into other enemies.	Подбросив врага в воздух, удерживайте Y, чтобы *сдёрнуть* его на других врагов.
 SKILL_UPGRADE_AIRYANK_DESC	Hold Y while in the air to yank enemies upwards and enable air combat moves.	В воздухе удерживайте Y, чтобы поднимать врагов вверх и открывать воздушные приёмы.
 SKILL_UPGRADE_YANKANDTHROW_DESC	Hold Y to hurl yanked weapons back at enemies with concussive force.	Удерживайте Y, чтобы бросить выдернутое оружие во врага с оглушающей силой.
-SKILL_UPGRADE_YANKDOWN_DESC	Hold Y after knocking enemies into the air to yank them back down with concussive force.	Подкинув врага в воздух, удерживайте Y, чтобы оглушающе сдёрнуть его обратно.
+SKILL_UPGRADE_YANKDOWN_DESC	Hold Y after knocking enemies into the air to yank them back down with concussive force.	Подкинув врага в воздух, удерживайте Y, чтобы сдёрнуть его обратно и оглушить.
 SKILL_UPGRADE_YANKHEAVYWEAPONS_DESC	Hold Y to yank heavy arms like rifles, launchers, and shields away from enemies.	Удерживайте Y, чтобы выдернуть из рук врага винтовки, гранатомёты и щиты.
 SKILL_UPGRADE_YANKSMALLARMS_DESC	Hold Y to yank small arms like pistols and batons right out of enemies' hands.	Удерживайте Y, чтобы выдернуть из рук врага пистолеты и дубинки.
 
@@ -181,17 +181,17 @@ SKILL_UPGRADE_YANKSMALLARMS_DESC	Hold Y to yank small arms like pistols and bato
 HELP_BASIC_ATTACK	Throw a fast fist at an enemy to *attack*.	Быстрый кулак во врага — *атака*.
 HELP_BUILD_FOCUS_01	Punch enemies to build *Focus*: a fast fist into them lands a blow.	Бейте врагов, чтобы копить *концентрацию*: быстрый кулак наносит удар.
 HELP_AIR_COMBO	In the air, keep punching the enemy beside you to perform an *Air Combo*.	В воздухе бейте врага рядом с собой, чтобы провести *воздушную серию*.
-HELP_AIR_LAUNCH	Swing a fist up into an enemy, or hold X, to perform an *Air Launch*.	Взбросьте кулак в подбородок врага или удерживайте X, чтобы выполнить *подбрасывание в воздух*.
-HELP_GEN_BREAKBLOCK	Swing a fist up into the enemy, or hold X, to break block.	Взбросьте кулак в врага или удерживайте X, чтобы пробить блок.
-TUT_BREAKGUARD	Swing a fist up into a shield enemy, or hold X, to break their guard with an Air Launcher.	Взбросьте кулак в врага со щитом или удерживайте X, чтобы подбрасыванием пробить его защиту.
+HELP_AIR_LAUNCH	Swing a fist up into an enemy, or hold X, to perform an *Air Launch*.	Сделайте апперкот или удерживайте X для *подбрасывания в воздух*.
+HELP_GEN_BREAKBLOCK	Swing a fist up into the enemy, or hold X, to break block.	Сделайте апперкот или удерживайте X, чтобы пробить блок.
+TUT_BREAKGUARD	Swing a fist up into a shield enemy, or hold X, to break their guard with an Air Launcher.	Сделайте апперкот по врагу со щитом или удерживайте X, чтобы подбрасыванием пробить его защиту.
 HELP_GEN_COMBATCONTROLS	A fast fist: Melee Attack<br>B: Dodge<br>A punch toward a far enemy: Web Strike<br>Free hand's trigger: Web Shooter	Быстрый кулак: атака в рукопашной<br>B: уклонение<br>Кулак в дальнего врага: паутинный удар<br>Курок свободной руки: эжектор паутины
-TIPS_LOADING_003	Swing or fall fast into an enemy to *Swing Kick* them and send them flying. Swing kicks are good for chaining into air combat attacks.	Втараньте врага с раскачки или падения, чтобы *ударить с раскачки* и отбросить его. Такой удар хорош для перехода в воздушный бой.
-TIPS_LOADING_043	Swing a fist up into enemies with melee weapons to *launch* them into the air.	Взбросьте кулак в врага с оружием ближнего боя, чтобы *подбросить* его в воздух.
+TIPS_LOADING_003	Swing or fall fast into an enemy to *Swing Kick* them and send them flying. Swing kicks are good for chaining into air combat attacks.	Влетите во врага с раскачки или падения, чтобы *ударить с раскачки* и отбросить его. Такой удар хорош для перехода в воздушный бой.
+TIPS_LOADING_043	Swing a fist up into enemies with melee weapons to *launch* them into the air.	Сделайте апперкот по врагу с оружием ближнего боя, чтобы *подбросить* его в воздух.
 MOVES_BASICATTACK_BTNS	A fast fist	Быстрый кулак
 MOVES_COMBO_BTNS	Four punches in a row	Четыре удара подряд
 MOVES_AIRCOMBO_BTNS	Four punches in the air	Четыре удара в воздухе
 MOVES_AIRLAUNCH_BTNS	Fist swung up into the enemy	Взброшенный вверх кулак
-MOVES_AIRLAUNCH_DESC	Swing a fist up into an enemy to launch them into the air. A great way to begin air combat.	Взбросьте кулак в врага, чтобы подбросить его в воздух. Отличный способ начать воздушный бой.
+MOVES_AIRLAUNCH_DESC	Swing a fist up into an enemy to launch them into the air. A great way to begin air combat.	Сделайте апперкот по врагу, чтобы подбросить его в воздух. Отличное начало воздушного боя.
 MOVES_LAUNCHFOLLOWUP_BTNS	Fist swung up, then a punch	Кулак вверх, затем удар
 MOVES_AIRSLAM_BTNS	Punch down at the enemy	Удар вниз по врагу
 MOVES_AIRSLAM_DESC	While in the air, punch down at an enemy to slam them back to the ground.	В воздухе ударьте вниз по врагу, чтобы обрушить его на землю.
@@ -258,14 +258,14 @@ MOVES_WEBZIP_BTNS	Pull a web's hand back sharply	Резко отдёрните �
 MOVES_WEBZIP_DESC	While in the air, pull the hand that holds a web back sharply to zip to where it holds. Web Zip is great for maintaining altitude and changing direction.	В воздухе резко отдёрните руку с паутиной, чтобы подтянуться к точке крепления. Подтягивание отлично держит высоту и меняет направление.
 MOVES_PERCHZIP_BTNS	Right stick up, hold	Правый стик вверх, удерж.
 MOVES_PERCHLAUNCH_BTNS	Right stick up, hold, then A	Правый стик вверх, удерж., затем A
-TUT_OM_CHIN_DIVE_DIVE_150M	Dive (click the left stick in the air) for 150 meters, then swing.	Пикируйте (клик левого стика в воздухе) 150 метров, затем раскачка.
-TUT_OM_WS_DIVE_250M	Click the left stick in the air to *dive* for 100 Meters, then *swing out*.	Кликните левый стик в воздухе, чтобы *спикировать* 100 метров, затем *выйдите в раскачку*.
-TUT_OM_WS_DIVE_300M	Click the left stick in the air to *dive* for 250 Meters, then *swing out*.	Кликните левый стик в воздухе, чтобы *спикировать* 250 метров, затем *выйдите в раскачку*.
-HELP_GEN_DIVE	Click the left stick while in the air to *dive*.	Кликните левый стик в воздухе, чтобы *спикировать*.
-UI_HELP_DIVE	Click the left stick in the air to dive and gain speed.	Кликните левый стик в воздухе, чтобы спикировать и набрать скорость.
-CTRL_ACTION_DIVE	Left stick click: Dive	Клик левого стика: пикирование
-UI_HELP_ENTER_PERCH_FROM_GROUND	Click the left stick to perch near a ledge.	Кликните левый стик, чтобы усесться у уступа.
-TUT_CRAWL_DROP	Click and hold the left stick to drop.	Кликните и удерживайте левый стик, чтобы спрыгнуть вниз.
+TUT_OM_CHIN_DIVE_DIVE_150M	Dive (click the left stick in the air) for 150 meters, then swing.	Спикируйте (нажмите левый стик в воздухе) на 150 метров, затем раскачайтесь.
+TUT_OM_WS_DIVE_250M	Click the left stick in the air to *dive* for 100 Meters, then *swing out*.	Нажмите левый стик в воздухе, чтобы *спикировать* на 100 метров, затем *выйдите в раскачку*.
+TUT_OM_WS_DIVE_300M	Click the left stick in the air to *dive* for 250 Meters, then *swing out*.	Нажмите левый стик в воздухе, чтобы *спикировать* на 250 метров, затем *выйдите в раскачку*.
+HELP_GEN_DIVE	Click the left stick while in the air to *dive*.	Нажмите левый стик в воздухе, чтобы *спикировать*.
+UI_HELP_DIVE	Click the left stick in the air to dive and gain speed.	Нажмите левый стик в воздухе, чтобы спикировать и набрать скорость.
+CTRL_ACTION_DIVE	Left stick click: Dive	Нажатие левого стика: пикирование
+UI_HELP_ENTER_PERCH_FROM_GROUND	Click the left stick to perch near a ledge.	Нажмите левый стик, чтобы усесться у уступа.
+TUT_CRAWL_DROP	Click and hold the left stick to drop.	Нажмите и удерживайте левый стик, чтобы спрыгнуть вниз.
 TUT_HANG	Pull your left trigger to hang.	Нажмите левый курок, чтобы повиснуть.
 UI_HELP_CEILING_HANG	Pull your left trigger to hang from the ceiling.	Нажмите левый курок, чтобы повиснуть под потолком.
 TUT_PARKOUR	Push the left stick forward and hold your right trigger to *parkour*.	Отведите левый стик вперёд и удерживайте правый курок для *паркура*.
@@ -356,11 +356,11 @@ HELP_DODGE_UNDER_2	Press X then B to perform the *Dodge Under* move.	Нажми�
 HELP_DROP_CEILING	Press B to *drop* from the *ceiling*.	Нажмите B, чтобы *упасть* с *потолка*.
 HELP_GEN_DODGEUNDER	Press X then B to perform the *Dodge Under* move while in ground combat.	В бою на земле нажмите X, затем B — *подкат под ноги*.
 HELP_GEN_DRONECONTROLS	Left stick: Fly<br>X: Shock Enemy	Левый стик: полёт<br>X: удар током
-HELP_GEN_ENLARGEPHOTO	Click the right stick to *enlarge photo*.	Кликните правый стик, чтобы *увеличить снимок*.
+HELP_GEN_ENLARGEPHOTO	Click the right stick to *enlarge photo*.	Нажмите правый стик, чтобы *увеличить снимок*.
 HELP_GEN_HACK	Hold Y to *hack*.	Удерживайте Y для *взлома*.
-HELP_GEN_HIGHLIGHTENEMIES	Click the left stick to *highlight enemies*.	Кликните левый стик, чтобы *подсветить врагов*.
+HELP_GEN_HIGHLIGHTENEMIES	Click the left stick to *highlight enemies*.	Нажмите левый стик, чтобы *подсветить врагов*.
 HELP_GEN_MILESVAULT	Push the left stick forward and press A to *vault*.	Отведите левый стик вперёд и нажмите A, чтобы *перепрыгнуть*.
-HELP_GEN_SEARCH	Click the left stick to *search*.	Кликните левый стик, чтобы *искать*.
+HELP_GEN_SEARCH	Click the left stick to *search*.	Нажмите левый стик, чтобы *искать*.
 HELP_LEAP_OFF	Press X then A near an enemy to perform a *Leap Off* move.	Нажмите X, затем A рядом с врагом для *отталкивания от врага*.
 HELP_PENTHOUSE_WALLCRAWL	Walk into a wall with the left stick to Wall Crawl on it.	Войдите левым стиком в стену, чтобы ползти по ней.
 HELP_PERCH_TD	Punch or press X for *Perch Takedown*.	Удар или X — *нокаут сверху*.
@@ -584,11 +584,11 @@ TIPS_LOADING_027	Press B with the left stick pulled back to air brake. This is g
 TIPS_LOADING_029	Dodge into a wall with B and press X to perform an *Off The Wall* attack that hits multiple enemies.	Уклонитесь с B к стене и нажмите X для *удара со стены* по нескольким врагам.
 TIPS_LOADING_030	While you swing, the web *Air Dodges* the blows Spider-Sense warns of for you.	В раскачке паутина сама *уклоняется в воздухе* от ударов, о которых предупреждает Паучье чутьё.
 TIPS_LOADING_034	*Hold* Y and choose a direction with the left stick to *throw enemies*.	*Удерживайте* Y и выберите направление левым стиком, чтобы *бросить врага*.
-TIPS_LOADING_041	Press Y, or punch toward an enemy up to 10 m away, to perform a *Web Strike* and quickly zip to enemies firing from a distance.	Нажмите Y или ударьте в врага до 10 м для *паутинного удара* и быстрого сближения со стрелками.
+TIPS_LOADING_041	Press Y, or punch toward an enemy up to 10 m away, to perform a *Web Strike* and quickly zip to enemies firing from a distance.	Нажмите Y или ударьте во врага до 10 м для *паутинного удара* и быстрого сближения со стрелками.
 TIPS_LOADING_042	Press X then B to perform the *Dodge Under* move on enemies with shields.  Shield enemies are vulnerable from the back. 	Нажмите X, затем B для *подката под ноги* врагам со щитами. Они уязвимы со спины.
 TIPS_LOADING_044	Enemy rockets will give an *audible warning* when locked on. Press B to *dodge* before they hit.	Вражеские ракеты при захвате цели издают *звуковой сигнал*. Нажмите B, чтобы *уклониться* до попадания.
 TIPS_LOADING_047	Press B to *Dodge Demon Swordsmen* attacks, and then counter attack. You can also use *throwables* to stun them and open them up to further attacks.	Нажмите B, чтобы *уклониться от мечников Демонов*, и контратакуйте. *Брошенные предметы* оглушают их и открывают для новых атак.
-TIPS_LOADING_048	Press Y, or punch toward the enemy, to perform a *Web Strike* and close the gap with *Sable Jetpack* enemies. You can also web them up to disable their jetpacks.	Нажмите Y или ударьте в врага для *паутинного удара* и сближения с *реактивными Соболями*. Можно и заплести их, отключив ранцы.
+TIPS_LOADING_048	Press Y, or punch toward the enemy, to perform a *Web Strike* and close the gap with *Sable Jetpack* enemies. You can also web them up to disable their jetpacks.	Нажмите Y или ударьте во врага для *паутинного удара* и сближения с *реактивными Соболями*. Можно и заплести их, отключив ранцы.
 TUT_A1_GALLERY_TAKEDOWN_SAFE	Punch or press X to take down *safe* enemies.	Удар или X, чтобы нокаутировать *спокойных* врагов.
 TUT_A1_SHIPYARD_MOVETOCEILING	Use the left stick to move onto the ceiling.	Левым стиком перейдите на потолок.
 TUT_A2_GCT_LI_ATTACK_DODGE	B, or a quick step aside, to *dodge* to the *side*.	B или быстрый шаг в сторону — *уклонение* в *сторону*.

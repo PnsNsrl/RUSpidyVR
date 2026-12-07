@@ -347,7 +347,7 @@ class ProtocolTests(unittest.TestCase):
         self.assertEqual((result['turned'], result['mean_deg']), (0, 0.0))
         bad = bytearray(raw)
         struct.pack_into('<I', bad, 4, 2)
-        with self.assertRaisesRegex(RuntimeError, 'protocol mismatch'):
+        with self.assertRaisesRegex(RuntimeError, 'не совпадает'):
             reproject_snapshot(Reader(bytes(bad)), 0)
         odd = bytearray(raw)
         struct.pack_into('<Q', odd, 16, 7)
@@ -422,7 +422,7 @@ class ProtocolTests(unittest.TestCase):
         self.assertEqual(result['pool_capacity'], -1)
         bad = bytearray(raw)
         struct.pack_into('<I', bad, 4, 1)
-        with self.assertRaisesRegex(RuntimeError, 'protocol mismatch'):
+        with self.assertRaisesRegex(RuntimeError, 'не совпадает'):
             stream_snapshot(Reader(bytes(bad)), 0)
         odd = bytearray(raw)
         struct.pack_into('<Q', odd, 16, 7)
@@ -443,7 +443,7 @@ class ProtocolTests(unittest.TestCase):
         self.assertIsNone(result['wait_mean_ms'])
         bad = bytearray(raw)
         struct.pack_into('<I', bad, 4, 2)
-        with self.assertRaisesRegex(RuntimeError, 'protocol mismatch'):
+        with self.assertRaisesRegex(RuntimeError, 'не совпадает'):
             pace_snapshot(Reader(bytes(bad)), 0)
         odd = bytearray(raw)
         struct.pack_into('<Q', odd, 16, 5)
@@ -463,7 +463,7 @@ class ProtocolTests(unittest.TestCase):
         self.assertEqual((result['game_views'], result['eyes_kept']), (200, 400))
         bad = bytearray(raw)
         struct.pack_into('<I', bad, 8, 40)
-        with self.assertRaisesRegex(RuntimeError, 'protocol mismatch'):
+        with self.assertRaisesRegex(RuntimeError, 'не совпадает'):
             blur_snapshot(Reader(bytes(bad)), 0)
         self.assertIsNone(blur_snapshot(Reader(bytes(raw[:40])), 0))
 
@@ -898,7 +898,7 @@ class ProtocolTests(unittest.TestCase):
         self.assertEqual(rope_snapshot(Reader(before, struct.pack('<q', 8)), 0)['passed'], 0)
         old = bytearray(raw)
         struct.pack_into('<2I', old, 4, 1, 80)
-        with self.assertRaisesRegex(RuntimeError, 'Rope protocol mismatch'):
+        with self.assertRaisesRegex(RuntimeError, 'Протокол верёвки не совпадает'):
             rope_snapshot(Reader(old, struct.pack('<q', 8)), 0)
         torn = bytearray(raw)
         struct.pack_into('<q', torn, 16, 9)
@@ -1417,7 +1417,7 @@ class ProtocolTests(unittest.TestCase):
             log.write_text('[Startup] Distribution platform: Steam\n')
             with patch('run_game_vr.documents_folder', return_value=pathlib.Path(folder)/'none'), \
                  patch('run_game_vr.keep_game_log', side_effect=lambda r: keep_game_log(r, log)):
-                startup.ended(RuntimeError('No game graphics queue within 180 seconds: 2 direct queues.'),
+                startup.ended(RuntimeError('Графическая очередь игры не найдена за 180 с: 2 direct queues.'),
                               lambda pid: [dict(name='Spider-Man.exe'), dict(name='RTSSHooks64.dll')])
             written = json.loads(report.read_text())
             self.assertEqual((written['stage'], written['vr_started'], written['xr_runtime']['name']),
@@ -1720,7 +1720,7 @@ class ProtocolTests(unittest.TestCase):
                                      (hud_capture_snapshot,0x53484350,184)):
             raw = bytearray(size)
             struct.pack_into('<4IQ', raw, 0, magic, 99, size, 2, 4)
-            with self.assertRaisesRegex(RuntimeError, 'protocol mismatch'):
+            with self.assertRaisesRegex(RuntimeError, r'protocol mismatch|не совпадает'):
                 reader(Reader(raw, struct.pack('<Q', 4)), 0)
 
     def test_collision_hit_and_caller_boundaries(self):

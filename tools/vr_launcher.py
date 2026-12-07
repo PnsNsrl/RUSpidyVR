@@ -196,7 +196,7 @@ class LauncherLock:
         try: msvcrt.locking(self.file.fileno(),msvcrt.LK_NBLCK,1)
         except OSError:
             self.file.close()
-            raise RuntimeError('Spidy VR is already running. Use its existing launcher window.')
+            raise RuntimeError('Spidy VR уже запущен. Используйте её открытое окно лаунчера.')
         return self
 
     def __exit__(self,*_):
@@ -386,12 +386,12 @@ def wait_for_game(timeout=180,prepare=None,early=None,ready=None,game_exe=None):
                 if ready is ready_player: print('Игрок найден. Запускаю VR.',flush=True)
                 return game
             time.sleep(.5)
-        if game: raise RuntimeError('No loaded player within three minutes. Load a save, then run the launcher again.')
+        if game: raise RuntimeError('За три минуты не найден загруженный игрок. Загрузите сохранение и запустите лаунчер снова.')
         if prepared is None:
-            raise RuntimeError('Spider-Man did not start within three minutes. Look at Steam: it may be updating '
-                               'the game or asking something. Then press START VR again.')
-        raise RuntimeError(f'Spidy could not open the game within three minutes ({unopened}). Close the game, '
-                           'then press START VR again.')
+            raise RuntimeError('Spider-Man не запустился за три минуты. Посмотрите в Steam: возможно, она '
+                               'обновляет игру или о чём-то спрашивает. Затем нажмите ЗАПУСТИТЬ VR снова.')
+        raise RuntimeError(f'Spidy не смог открыть игру за три минуты ({unopened}). Закройте игру, '
+                           'затем нажмите ЗАПУСТИТЬ VR снова.')
     except BaseException:
         if game: game.close()
         raise

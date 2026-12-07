@@ -554,7 +554,7 @@ def runtime_path(manifest):
     """The runtime manifest as the game XR worker's config carries it: UTF-16, 260 characters."""
     encoded = str(manifest).encode('utf-16-le')
     if len(encoded) > 518:
-        raise RuntimeError(f'The OpenXR runtime path is too long: {manifest}')
+        raise RuntimeError(f'Путь к среде OpenXR слишком длинный: {manifest}')
     return encoded.ljust(520, b'\0')
 
 
@@ -861,7 +861,7 @@ def snapshot(game, address):
         if len(raw) != 1312:
             return None
         if struct.unpack_from('<3I', raw) != (0x53585244, 43, 1312):
-            raise RuntimeError('Game XR protocol mismatch')
+            raise RuntimeError('Протокол Game XR не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         result = dict(zip(('frames', 'tracked', 'submitted', 'dropped', 'left_hands', 'right_hands', 'serial', 'generation'),
@@ -1135,7 +1135,7 @@ def body_snapshot(game, address):
         if len(raw) != 144:
             return None
         if struct.unpack_from('<3I', raw) != (0x53424453, 2, 144):
-            raise RuntimeError('Body protocol mismatch')
+            raise RuntimeError('Протокол тела не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         v = struct.unpack('<4Iq3Q2I2Q3fI2ff2fIQ2IdfI', raw)
@@ -1165,7 +1165,7 @@ def rope_snapshot(game, address):
             return None
         magic, version, size = struct.unpack_from('<3I', raw)
         if (magic, size) != (0x53575250, 96) or version not in (2, 3):
-            raise RuntimeError('Rope protocol mismatch')
+            raise RuntimeError('Протокол верёвки не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         wraps, unwraps, cut, paid_out = struct.unpack_from('<4Q', raw, 24)
@@ -1191,7 +1191,7 @@ def strike_snapshot(game, address):
         if len(raw) != 328:
             return None
         if struct.unpack_from('<3I', raw) != (0x53535452, 3, 328):
-            raise RuntimeError('Strike protocol mismatch')
+            raise RuntimeError('Протокол паутинного удара не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         opened, landed, missed, held = struct.unpack_from('<4Q', raw, 24)
@@ -1243,7 +1243,7 @@ def focus_snapshot(game, address):
         if len(raw) != 56:
             return None
         if struct.unpack_from('<3I', raw) != (0x53464344, 1, 56):
-            raise RuntimeError('Focus protocol mismatch')
+            raise RuntimeError('Протокол фокуса не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         status, = struct.unpack_from('<I', raw, 12)
@@ -1268,7 +1268,7 @@ def sound_snapshot(game, address):
         if len(raw) != 72:
             return None
         if struct.unpack_from('<3I', raw) != (0x53534e44, 1, 72):
-            raise RuntimeError('Sound protocol mismatch')
+            raise RuntimeError('Протокол звука не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         status, = struct.unpack_from('<I', raw, 12)
@@ -1294,7 +1294,7 @@ def dodge_snapshot(game, address):
         if len(raw) != 128:
             return None
         if struct.unpack_from('<3I', raw) != (0x53444744, 1, 128):
-            raise RuntimeError('Dodge protocol mismatch')
+            raise RuntimeError('Протокол уклонения не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         status, = struct.unpack_from('<I', raw, 12)
@@ -1390,7 +1390,7 @@ def punch_snapshot(game, address):
         if len(raw) != 168:
             return None
         if struct.unpack_from('<3I', raw) != (0x53505544, 1, 168):
-            raise RuntimeError('Punch protocol mismatch')
+            raise RuntimeError('Протокол удара кулаком не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         status = struct.unpack_from('<I', raw, 12)[0]
@@ -1440,7 +1440,7 @@ def shooter_snapshot(game, address):
         if len(raw) != 296:
             return None
         if struct.unpack_from('<3I', raw) != (0x53484f44, 4, 296):
-            raise RuntimeError('Shooter protocol mismatch')
+            raise RuntimeError('Протокол веб-шутера не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         status = struct.unpack_from('<I', raw, 12)[0]
@@ -1465,7 +1465,7 @@ def appearance_snapshot(game, address):
         if len(raw) != 360:
             return None
         if struct.unpack_from('<3I', raw) != (0x53415044, 6, 360):
-            raise RuntimeError('Native appearance protocol mismatch')
+            raise RuntimeError('Протокол внешнего вида не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         state = struct.unpack_from('<I', raw, 12)[0]
@@ -1536,7 +1536,7 @@ def stream_snapshot(game, address):
         if len(raw) != 128:
             return None
         if struct.unpack_from('<3I', raw) != (0x53545244, 2, 128):
-            raise RuntimeError('Native stream protocol mismatch')
+            raise RuntimeError('Протокол стриминга не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         features = struct.unpack_from('<I', raw, 12)[0]
@@ -1573,7 +1573,7 @@ def pace_snapshot(game, address):
         if len(raw) != 64:
             return None
         if struct.unpack_from('<3I', raw) != (0x50414345, 1, 64):
-            raise RuntimeError('Native pace protocol mismatch')
+            raise RuntimeError('Протокол темпа кадров не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         on = struct.unpack_from('<I', raw, 12)[0]
@@ -1593,7 +1593,7 @@ def blur_snapshot(game, address):
     if len(raw) != 48:
         return None
     if struct.unpack_from('<3I', raw) != (0x424c5552, 1, 48):
-        raise RuntimeError('Speed blur protocol mismatch')
+        raise RuntimeError('Протокол размытия скорости не совпадает')
     on, keep = struct.unpack_from('<2I', raw, 12)
     game_views, left_out, kept = struct.unpack_from('<3Q', raw, 24)
     # How often the game asked its blur, a frame and a view at a time: of its own views, and of an eye, which
@@ -1610,7 +1610,7 @@ def reproject_snapshot(game, address):
         if len(raw) != 72:
             return None
         if struct.unpack_from('<3I', raw) != (0x53525052, 1, 72):
-            raise RuntimeError('Flip reprojection protocol mismatch')
+            raise RuntimeError('Протокол репроекции переворотов не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         features = struct.unpack_from('<I', raw, 12)[0]
@@ -1632,7 +1632,7 @@ def eye_snapshot(game, address):
         if len(raw) != 112:
             return None
         if struct.unpack_from('<3I', raw) != (0x53455353, 1, 112):
-            raise RuntimeError('Eye snapshot protocol mismatch')
+            raise RuntimeError('Протокол снимков глаз не совпадает')
         sequence = struct.unpack_from('<Q', raw, 16)[0]
         if sequence & 1 or raw[16:24] != game.read(address+16, 8):
             continue
@@ -1727,7 +1727,7 @@ def hud_capture_snapshot(game, address):
         if len(raw) != 184:
             return None
         if struct.unpack_from('<3I', raw) != (0x53484350, 2, 184):
-            raise RuntimeError('HUD capture protocol mismatch')
+            raise RuntimeError('Протокол записи HUD не совпадает')
         sequence = struct.unpack_from('<Q', raw, 16)[0]
         if sequence & 1 or raw[16:24] != game.read(address+16, 8):
             continue
@@ -1787,7 +1787,7 @@ def timing_snapshot(game, address):
         if len(raw)!=344:
             return None
         if struct.unpack_from('<3I',raw)!=(0x5358544d,1,344):
-            raise RuntimeError('XR timing protocol mismatch')
+            raise RuntimeError('Протокол таймингов XR не совпадает')
         if struct.unpack_from('<Q',raw,16)[0]&1 or raw[16:24]!=game.read(address+16,8):
             continue
         result={}
@@ -1824,7 +1824,7 @@ def slow_motion_snapshot(game, address):
         if len(raw) != 120:
             return None
         if struct.unpack_from('<3I', raw) != (0x574f4c53, 2, 120):
-            raise RuntimeError('Slow motion protocol mismatch')
+            raise RuntimeError('Протокол замедления не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         result = dict(status=struct.unpack_from('<I', raw, 12)[0])
@@ -1874,7 +1874,7 @@ def haptics_snapshot(game, address):
         if len(raw) != HAPTICS_BYTES:
             return None
         if struct.unpack_from('<3I', raw) != (0x53485044, 2, HAPTICS_BYTES):
-            raise RuntimeError('Body haptics protocol mismatch')
+            raise RuntimeError('Протокол тактильной отдачи тела не совпадает')
         sequence = struct.unpack_from('<Q', raw, 16)[0]
         if sequence & 1 or raw[16:24] != game.read(address+16, 8):
             continue
@@ -2092,7 +2092,7 @@ def hud_snapshot(game, address):
         if len(raw) != 192:
             return None
         if struct.unpack_from('<3I', raw) != (0x53485544, 3, 192):
-            raise RuntimeError('HUD protocol mismatch')
+            raise RuntimeError('Протокол HUD не совпадает')
         if struct.unpack_from('<Q', raw, 16)[0] & 1 or raw[16:24] != game.read(address+16, 8):
             continue
         result = dict(zip(('game_frames', 'placed_frames', 'rejected_frames'), struct.unpack_from('<3Q', raw, 40)))
@@ -2164,7 +2164,7 @@ def wait_for_renderer(game, process, render_data, timeout=180, problems=None, te
             time.sleep(.5)
     if not alive(game):
         raise RuntimeError('Игра закрылась во время запуска.')
-    raise RuntimeError(f'No game graphics queue within {timeout:.0f} seconds: {problem.rstrip(".")}.')
+    raise RuntimeError(f'Графическая очередь игры не найдена за {timeout:.0f} с: {problem.rstrip(".")}.')
 
 
 def game_running():
@@ -2525,7 +2525,7 @@ def session(a, startup):
         except GameNeedsRestart:
             raise
         except (OSError, RuntimeError) as error:
-            print(f"ПРЕДУПРЕЖДЕНИЕ: модуль посимвольной... модуль графической памяти игры недоступен ({error}).",
+            print(f"ПРЕДУПРЕЖДЕНИЕ: модуль Spidy для памяти кадров игры недоступен ({error}).",
                   flush=True)
 
     # VR starts with the game: its intro, menus and loading show on a screen in the headset until
@@ -2563,7 +2563,7 @@ def session(a, startup):
         pe = PE(game.path.read_bytes())
         original_entries = {rva:pe.bytes(rva,16) for rva in (*GAME_HOOKS, *RENDER_MEMORY_HOOKS)}
         if any(game.read(game.base+rva,16) != original_entries[rva] for rva in GAME_HOOKS):
-            raise RuntimeError('A required game entry is already patched. Start a fresh game process.')
+            raise RuntimeError('Нужная точка в игре уже пропатчена. Запустите игру заново.')
         process = open_process(0x0400 | 0x0010 | 0x0020 | 0x0008 | 0x0002, False, game.pid)
         if not process:
             raise c.WinError(c.get_last_error())
@@ -2580,7 +2580,7 @@ def session(a, startup):
         config = struct.pack('<4I3Q', 0x53424346, 1, 40, game.pid, game.base, 0, 0)
         code = call_with_payload(process, bridge['SpidyStart'], config)
         if code:
-            raise RuntimeError(f'Input bridge start: {code}')
+            raise RuntimeError(f'Запуск моста ввода: {code}')
         bridge_active = True
         bridge_module = next(m['base'] for m in modules(game.pid) if m['name'].lower() == 'spidy_bridge.dll')
         rays, ray_hash = prepare(game.pid, process, ROOT/'build/windows-ninja/spidy_ray_bridge.dll',
@@ -2636,7 +2636,7 @@ def session(a, startup):
         startup.stage = 'starting VR'
         code = call_with_payload(process, xr['SpidyXrStart'], config)
         if code:
-            raise GameNeedsRestart(VR_RAN) if code == 1000 else RuntimeError(f'Game XR start: {code}')
+            raise GameNeedsRestart(VR_RAN) if code == 1000 else RuntimeError(f'Запуск Game XR: {code}')
         xr_active = True
         # The far buildings' full models, while the left eye chooses them for the game's resting view.
         if call_remote(process, xr['SpidyImpostorReach'], a.building_reach):

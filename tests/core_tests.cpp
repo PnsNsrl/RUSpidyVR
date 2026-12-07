@@ -22796,13 +22796,32 @@ int main() {
         check(!out.empty()&&out.size()!=waiting,"the result did not show");
     });
     test("overlay text: capitals, digits and punctuation in strokes on the text's plane", [] {
-        for(const char* text:{"BODY CALIBRATION","STAND TALL, LOOK AHEAD","ARMS STRAIGHT OUT TO THE SIDES",
-                              "PRESS B TO SKIP","HEIGHT 1.88 M","SPIDER-MAN NOW HAS YOUR SIZE",
-                              "REDO IT IN SETTINGS, SPIDY VR","0123456789%:()!?+=/<>'"})
-            for(const char* c=text;*c;++c)check(*c==' '||drawable(*c),"a character the panel uses has no glyph");
+        for(const char* text:{"КАЛИБРОВКА ТЕЛА","ВСТАНЬТЕ РОВНО, СМОТРИТЕ ВПЕРЁД","РУКИ ПРЯМО В СТОРОНЫ",
+                              "УДЕРЖИВАЙТЕ ОБА КУРКА","НАЖМИТЕ B, ЧТОБЫ ПРОПУСТИТЬ","ОТКАЛИБРОВАНО",
+                              "РОСТ 1.88 М","ДЛИНА РУК 0.59 М","SPIDER-MAN ТЕПЕРЬ ВАШЕГО РОСТА",
+                              "ПОВТОРИТЕ В НАСТРОЙКАХ, SPIDY VR","0123456789%:()!?+=/<>'"})
+            for(const unsigned char* c=reinterpret_cast<const unsigned char*>(text);*c;){
+                char32_t letter=*c;
+                size_t take=1;
+                if((*c&0xe0)==0xc0&&c[1]){
+                    letter=(*c&0x1f)<<6|(c[1]&0x3f);
+                    take=2;
+                }
+                check(letter==U' '||drawable(letter),"a character the panel uses has no glyph");
+                c+=take;
+            }
         for(int h=0;h<=static_cast<int>(body_calibration::Hint::floor);++h)
-            for(const char* c=body_calibration::hintText(static_cast<body_calibration::Hint>(h));*c;++c)
-                check(*c==' '||drawable(*c),"a hint uses a character without a glyph");
+            for(const unsigned char* c=reinterpret_cast<const unsigned char*>(
+                    body_calibration::hintText(static_cast<body_calibration::Hint>(h)));*c;){
+                char32_t letter=*c;
+                size_t take=1;
+                if((*c&0xe0)==0xc0&&c[1]){
+                    letter=(*c&0x1f)<<6|(c[1]&0x3f);
+                    take=2;
+                }
+                check(letter==U' '||drawable(letter),"a hint uses a character without a glyph");
+                c+=take;
+            }
         check(drawable('a')&&!drawable('#')&&!drawable('~'),"lower case or unknown characters");
         near(textWidth("calibrate",.04f),textWidth("CALIBRATE",.04f));
         // A glyph 4 units wide in a cell 6 tall; a space 2; 1.5 between glyphs.

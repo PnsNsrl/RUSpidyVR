@@ -1272,7 +1272,7 @@ void appendCalibration(std::vector<Vertex>& out, const body_calibration::View& v
             say(line1, 0, .05f, .04f, line);
             say(line2, 0, -.03f, .04f, line);
             say("SPIDER-MAN ТЕПЕРЬ ВАШЕГО РОСТА", 0, -.12f, .032f, text);
-            say("ПОВТОРИТЕ В ПАРАМЕТРАХ, SPIDY VR", 0, -.22f, .026f, text);
+            say("ПОВТОРИТЕ В НАСТРОЙКАХ, SPIDY VR", 0, -.22f, .026f, text);
             pointer(.15f + .0275f);
         });
     } else {

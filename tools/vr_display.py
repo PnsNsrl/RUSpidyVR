@@ -194,7 +194,7 @@ def restore(registry=None, backup=BACKUP):
         isinstance(entry, dict) and entry.get('key') in allowed and
         _saved(entry.get('values'), *allowed[entry['key']]) for entry in session)
     if not _saved(values, NAMES) or not known:
-        raise RuntimeError(f'Unrecognized display backup: {backup}')
+        raise RuntimeError(f'Неизвестная резервная копия параметров дисплея: {backup}')
     registry = registry or Registry()
     # Only what differs now: where Windows refused the launch's changes, the user's values are still there,
     # and writing them again would be refused too.

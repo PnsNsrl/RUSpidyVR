@@ -116,7 +116,7 @@ def choose(requested=None, listing=registered, virtual_desktop=VIRTUAL_DESKTOP):
     """The manifest asked for, else the one detect asks first: Virtual Desktop, else Windows' active one."""
     if requested:
         if not pathlib.Path(requested).is_file():
-            raise RuntimeError(f'The OpenXR runtime {requested} is not installed.')
+            raise RuntimeError(f'Среда OpenXR {requested} не установлена.')
         return pathlib.Path(requested)
     installed = runtimes(listing, virtual_desktop)
     if not installed:
@@ -132,7 +132,7 @@ def probe(manifest, timeout=60, program=PROBE):
     (SteamVR takes up to half a minute), hence the long timeout.
     """
     if not program.is_file():
-        raise RuntimeError('Build the headset probe first')
+        raise RuntimeError('Сначала соберите пробу шлема')
     # OpenXR's names are UTF-8; a runtime's own lines in between may be in any code page, and a byte that
     # is not UTF-8 must not cost the answer (read strictly, it leaves no output at all).
     try:
@@ -235,10 +235,10 @@ def detect(listing=registered, virtual_desktop=VIRTUAL_DESKTOP, ask=probe, runni
                 break
         if found:
             return pathlib.Path(runtime['manifest']), said
-        answers.append(f"{runtime['name']}: {said.splitlines()[-1] if said else 'no headset'}")
+        answers.append(f"{runtime['name']}: {said.splitlines()[-1] if said else 'шлема нет'}")
     others = [r['name'] for r in installed if r not in candidates(installed, running)]
-    asked = '; '.join(answers) or 'ни одну среду не спросить, не запуская её'
-    raise RuntimeError(f'No headset found ({asked}).' + (f" Not asked, since they are not running: "
+    asked = '; '.join(answers) or 'ни одной среды не спросила, не запуская их'
+    raise RuntimeError(f'Шлем не найден ({asked}).' + (f" Не спрашивала, поскольку они не запущены: "
                                                        f"{', '.join(others)}." if others else '') +
                        ' Подключите шлем в его VR-приложении (Virtual Desktop, SteamVR, Meta Quest Link) и запустите '
                        'снова, или выберите среду в лаунчере.')

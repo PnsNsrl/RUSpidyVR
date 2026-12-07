@@ -242,7 +242,7 @@ constexpr Named vrControls[] = {
     {"ГЕЙМПАД + ПРАВЫЙ ГРИПС", held(padRightShoulder)},
     {"ГЕЙМПАД + ЛЕВЫЙ КУРОК", pulled(true, false)},
     {"ГЕЙМПАД + ПРАВЫЙ КУРОК", pulled(false, true)},
-    {"ГЕЙМПАД + КЛИК ЛЕВОГО СТИКА", held(padLeftThumb)},
+    {"ГЕЙМПАД + НАЖАТИЕ ЛЕВОГО СТИКА", held(padLeftThumb)},
     {"ГЕЙМПАД + ПРАВЫЙ СТИК ВВЕРХ", held(padDpadUp)},
     {"ГЕЙМПАД + ПРАВЫЙ СТИК ВЛЕВО", held(padDpadLeft)},
     {"ГЕЙМПАД + ПРАВЫЙ СТИК ВПРАВО", held(padDpadRight)},

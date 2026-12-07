@@ -92,7 +92,7 @@ class RuntimeTests(unittest.TestCase):
 
     def test_a_requested_runtime_must_exist_and_none_installed_is_explained(self):
         self.assertEqual(xr_runtime.choose(str(self.oculus)),self.oculus)
-        with self.assertRaisesRegex(RuntimeError,'not installed'):
+        with self.assertRaisesRegex(RuntimeError,'не установлена'):
             xr_runtime.choose(r'Z:\nope\runtime.json')
         with self.assertRaisesRegex(RuntimeError,'Virtual Desktop'):
             xr_runtime.choose(None,lambda: (None,[]),pathlib.Path(self.folder.name)/'none.json')
@@ -148,9 +148,9 @@ class RuntimeTests(unittest.TestCase):
         # SteamVR not running and not active: asking it would start it, so it is named instead.
         listing=lambda: (str(self.oculus),[str(self.steamvr)])
         asked=[]
-        with self.assertRaisesRegex(RuntimeError,r'No headset found \(Virtual Desktop: Headset unavailable.*; Meta Quest '
-                                                 r'Link: Headset unavailable.*\)\. Not asked, since they are not '
-                                                 r'running: SteamVR\.'):
+        with self.assertRaisesRegex(RuntimeError,r'Шлем не найден \(Virtual Desktop: Headset unavailable.*; Meta Quest '
+                                                 r'Link: Headset unavailable.*\)\. Не спрашивала, поскольку они не '
+                                                 r'запущены: SteamVR\.'):
             xr_runtime.detect(listing,self.vd,self.asker(None,asked),{'ovrserver_x64.exe'})
         self.assertEqual(asked,['Virtual Desktop','Meta Quest Link'])
         # Windows' active runtime is asked last whether it runs or not (the PSVR2 player who has not
@@ -169,7 +169,7 @@ class RuntimeTests(unittest.TestCase):
         self.assertEqual((manifest,asked,sleep.call_count),(self.steamvr,['Virtual Desktop','SteamVR'],2))
         with self.assertRaisesRegex(RuntimeError,'Virtual Desktop'):
             xr_runtime.detect(lambda: (None,[]),pathlib.Path(self.folder.name)/'none.json',self.asker(None,[]),set())
-        with self.assertRaisesRegex(RuntimeError,'Build the headset probe first'):
+        with self.assertRaisesRegex(RuntimeError,'Сначала соберите пробу шлема'):
             xr_runtime.probe(self.vd,program=pathlib.Path(self.folder.name)/'missing.exe')
 
     def test_a_probe_answer_with_a_byte_that_is_not_utf8_is_still_read(self):
@@ -223,11 +223,11 @@ class RuntimeTests(unittest.TestCase):
         # The session says it first, and again with the error when no headset is found.
         said='Среда выполнения Microsoft Visual C++ здесь отсутствует; модулям Spidy нужна 14.40 или новее.'
         with unittest.mock.patch.object(xr_runtime,'cpp_runtime_problem',return_value=said), \
-             unittest.mock.patch.object(xr_runtime,'detect',side_effect=RuntimeError('No headset found (WiVRn: x).')), \
+             unittest.mock.patch.object(xr_runtime,'detect',side_effect=RuntimeError('Шлем не найден (WiVRn: x).')), \
              unittest.mock.patch('builtins.print') as shown:
             with self.assertRaises(RuntimeError) as raised:
                 run_game_vr.preflight('auto')
-        self.assertEqual(str(raised.exception),f'No headset found (WiVRn: x). {said}')
+        self.assertEqual(str(raised.exception),f'Шлем не найден (WiVRn: x). {said}')
         shown.assert_any_call(f'ПРЕДУПРЕЖДЕНИЕ: {said}',flush=True)
 
     def test_xr_config_v7_carries_the_manifest_null_terminated(self):
@@ -239,7 +239,7 @@ class RuntimeTests(unittest.TestCase):
         # Its v15 tail: the render scale, the weight and the T-pose calibration's eye height and arm length.
         self.assertEqual(608+struct.calcsize('<8I'),640)
         self.assertEqual(run_game_vr.runtime_path('x'*259)[-2:],b'\0\0')
-        with self.assertRaisesRegex(RuntimeError,'too long'):
+        with self.assertRaisesRegex(RuntimeError,'слишком длинный'):
             run_game_vr.runtime_path('x'*260)
 
 

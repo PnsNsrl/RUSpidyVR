@@ -70,7 +70,7 @@ constexpr uintptr_t pageRefresh = 0x7dd7c0;
 constexpr uint32_t pageSelectHash = 0xd0dbcfa5;
 constexpr unsigned char pageRefreshBytes[] = {0x48, 0x89, 0x5c, 0x24, 0x08, 0x48, 0x89, 0x74,
                                               0x24, 0x10, 0x48, 0x89, 0x7c, 0x24, 0x18, 0x55};
-const char* const pageTitles[] = {"SWITCH TO GAME SCREEN", "SWITCH TO VR"};
+const char* const pageTitles[] = {"ПЕРЕКЛЮЧИТЬСЯ НА ЭКРАН ИГРЫ", "ПЕРЕКЛЮЧИТЬСЯ НА VR"};
 // The first-time setup's pause flow (beginSetup; unused since the worker's pad presses were dropped, November
 // 23). In the pause menu, A on SETTINGS (Select 5, 7de150) builds and opens its Settings (7dd9f0) once Flash
 // has moved to them, and the Settings get the setup's tab alone. Building them from native code alone (the screen's +0x174 countdown,
@@ -82,8 +82,8 @@ constexpr uintptr_t closeMenu = 0x7dd270;
 constexpr unsigned char closeMenuBytes[] = {0x48, 0x83, 0xec, 0x48, 0x33, 0xc0, 0x48, 0x8d, 0x15};
 constexpr uintptr_t closeOptionsHash = 0x6d8ed7c, closeHash = 0x6d8ed40;
 // The setup's Settings: one tab, its heading row saying how to leave it.
-const char* const setupTitle = "SET UP SPIDY VR";
-const char* const setupNote = "PRESS B TWICE TO START PLAYING";
+const char* const setupTitle = "СЕТАП SPIDY VR";
+const char* const setupNote = "НАЖМИТЕ B ДВАЖДЫ, ЧТОБЫ НАЧАТЬ ИГРУ";
 // The title screen's Settings (the main menu's SETTINGS): one screen whose pages are built by 7aa9d0 (and
 // listed again by 7ad940), page 1 its root (the root menus at the config's +0x88/+0xc0/+0xf8, by platform,
 // then +0x110: language rows, then an entry per page, GAME and the rest), any other page the config's tab of
@@ -129,11 +129,12 @@ constexpr uintptr_t lobbyConfig = 0x5d96dd0, itemShown = 0x80cdc0, createObject 
 constexpr unsigned char itemShownBytes[] = {0x8b, 0x49, 0x08, 0xe9};
 constexpr unsigned char createObjectBytes[] = {0x48, 0x8b, 0x49, 0x18, 0x4c, 0x8b, 0x11, 0x49, 0xff, 0xa2, 0x70, 0x01};
 constexpr uint32_t optionsId = 58, lobbyMode = 1, optionsMode = 6;
-const char* const titleEntryTitle = "SPIDY VR SETUP";
+const char* const titleEntryTitle = "СЕТАП SPIDY VR";
 // The entry's setting number: one of its own, as the title's page switch (in 7a8980) takes the last item of
 // the page with the number Flash sends. The settings system's getters answer for it as for the page entry it
 // was copied from (titleEntryAs; GAME's 0x33).
-const char* const titleEntryHelp = "Spidy's VR choices: play style, web button, comfort, turning and your body.";
+const char* const titleEntryHelp =
+    "Настройки VR от Spidy: стиль игры, кнопка паутины, комфорт, повороты и ваше тело.";
 // The UI movie Flash objects are made in.
 constexpr uintptr_t uiMovie = 0x1d29690;
 // "OpenOptions", the literal openOptions passes; the hash Flash's

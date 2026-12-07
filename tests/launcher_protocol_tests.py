@@ -302,7 +302,7 @@ class DesktopViewTests(unittest.TestCase):
                       session(display.KEY,dict(DLSSG=None)),session(display.INPUT_KEY,dict(EnableWindowsGamingInput=-1)),
                       dict(key=display.KEY,values={},session={})):
             self.backup.write_text(json.dumps(saved))
-            with self.assertRaisesRegex(RuntimeError,'Unrecognized'): display.restore(registry,self.backup)
+            with self.assertRaisesRegex(RuntimeError,'Неизвестная резервная копия'): display.restore(registry,self.backup)
         self.assertEqual(registry.writes,[])
         self.assertTrue(self.backup.exists())
 
@@ -455,7 +455,7 @@ class LauncherTests(unittest.TestCase):
 
     def test_an_administrators_game_ends_the_launch_at_once(self):
         # A player's Quest Link launch reported on October 10: "render memory module unavailable ([WinError 5])",
-        # three minutes of asking, then "No loaded player within three minutes. Load a save".
+        # three minutes of asking, then "За три минуты не найден загруженный игрок".
         self.elevated.side_effect=lambda pid=None: pid==42
         early=Mock()
         with patch.object(launcher,'find_game',return_value=42),patch.object(launcher,'Game') as opened, \
@@ -537,15 +537,15 @@ class LauncherTests(unittest.TestCase):
         missing=RuntimeError('Spider-Man is not running.')
         with patch.object(launcher,'find_game',side_effect=missing), \
              patch.object(launcher.pathlib.Path,'is_file',return_value=True),patch.object(launcher.subprocess,'Popen'):
-            with self.assertRaisesRegex(RuntimeError,'did not start within three minutes'):
+            with self.assertRaisesRegex(RuntimeError,'не запустился за три минуты'):
                 launcher.wait_for_game(ready=lambda game: True)
         with patch.object(launcher,'find_game',return_value=42), \
              patch.object(launcher,'Game',side_effect=OSError(None,'Only part of the request was completed',None,299)):
-            with self.assertRaisesRegex(RuntimeError,'could not open the game.*Only part'):
+            with self.assertRaisesRegex(RuntimeError,'не смог открыть игру.*Only part'):
                 launcher.wait_for_game(ready=lambda game: True)
         with patch.object(launcher,'find_game',return_value=42),patch.object(launcher,'Game',return_value=Mock(pid=42)), \
              patch.object(launcher,'ready_player',return_value=False):
-            with self.assertRaisesRegex(RuntimeError,'No loaded player'): launcher.wait_for_game()
+            with self.assertRaisesRegex(RuntimeError,'не найден загруженный игрок'): launcher.wait_for_game()
 
     def test_windows_says_whether_this_process_runs_as_administrator(self):
         self.assertIn(ELEVATED(),(True,False))
