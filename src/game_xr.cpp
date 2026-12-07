@@ -1734,7 +1734,7 @@ DWORD WINAPI run(void*) {
             applySettings();
             if (auto text = vr_settings::tabOnlyText(values); text != tabOnlySaved) {
                 if (!writeTabOnly(text))
-                    message(3, 0, "VR settings: the SPIDY VR tab's own settings were not saved");
+                    message(3, 0, "Настройки VR: настройки раздела «Настройка VR» не сохранены");
                 tabOnlySaved = std::move(text);
             }
         };
@@ -2649,7 +2649,7 @@ DWORD WINAPI run(void*) {
                             game_menu::publish(values);
                         }
                         game_menu::beginSetup(SetupFlow::title);
-                        message(3, 0, "Первичная настройка: Настройки титула сами откроются на СЕТАП SPIDY VR, "
+                        message(3, 0, "Первичная настройка: Настройки титула сами откроют страницу «Настройка VR», "
                                       "когда появится главное меню");
                     }
                     mainMenusSeen = menuNow.mainMenus;
@@ -2658,12 +2658,12 @@ DWORD WINAPI run(void*) {
                     if (titleSetupTried && menuNow.titleOpen != titleOpenSeen) {
                         titleOpenSeen = menuNow.titleOpen;
                         if (titleOpenSeen == 3)
-                            message(3, 0, "Первичная настройка: Настройки титула открылись на СЕТАП SPIDY VR");
+                            message(3, 0, "Первичная настройка: Настройки титула открыли страницу «Настройка VR»");
                         else if (titleOpenSeen == 4) {
                             char text[200];
                             std::snprintf(text, sizeof(text),
                                           "Первичная настройка: Настройки титула не открылись сами (%u, %u нажатий); "
-                                          "НАСТРОЙКИ в главном меню откроют их на СЕТАП SPIDY VR",
+                                          "НАСТРОЙКИ в главном меню откроют страницу «Настройка VR»",
                                           menuNow.setupStatus, menuNow.titleClicks);
                             message(3, 0, text);
                         }
@@ -2676,7 +2676,7 @@ DWORD WINAPI run(void*) {
                                 calibrationPrompt = false;
                                 ++calibrationSkips;
                             }
-                            message(3, 0, "Первичная настройка на титуле завершена: в Настройки > СЕТАП SPIDY VR "
+                            message(3, 0, "Первичная настройка на титуле завершена: Настройки > Настройка VR — "
                                           "те же параметры");
                         } else if (player.hero) {
                             game_menu::cancelSetup(); // a game loaded first: the next session's title has it
@@ -2700,7 +2700,7 @@ DWORD WINAPI run(void*) {
                         // Nor at the next sessions' first gameplay (the launcher keeps it).
                         calibrationWanted = calibrationPrompt = false;
                         runtime.haptic(1, .25f);
-                        message(3, 0, "Калибровка тела пропущена — Настройки > SPIDY VR > КАЛИБРОВАТЬ ТЕЛО сделает её позже");
+                        message(3, 0, "Калибровка тела пропущена — Настройки > Настройка VR > КАЛИБРОВАТЬ ТЕЛО сделает её позже");
                     } else if (calibration.phase() != CalibrationPhase::idle && immersive) {
                         body_calibration::Sample sample;
                         // Seated, the player as the game's world has them: raised
@@ -6412,10 +6412,10 @@ DWORD WINAPI run(void*) {
                                   "правый стик для её D-pad — пауза, ПЕРЕКЛЮЧИТЬСЯ НА VR возвращает VR"
                             : drawn == Presentation::gameScreen
                                 ? "Экран игры (меню, загрузка, кат-сцены): контроллеры работают как геймпад "
-                                  "Xbox, настройки VR в Настройки > СЕТАП SPIDY VR — VR вернётся с геймплеем"
+                                  "Xbox, настройки VR в Настройки > Настройка VR — VR вернётся с геймплеем"
                             : drawn == Presentation::stereoScreen
                                 ? "Экран игры в 3D (кат-сцена или другая сцена игры): контроллеры работают "
-                                  "как геймпад Xbox — Настройки > СЕТАП SPIDY VR > ЭКРАН ИГРЫ 3D "
+                                  "как геймпад Xbox — Настройки > Настройка VR > ЭКРАН ИГРЫ 3D "
                                   "задаёт его глубину"
                             : drawn == Presentation::flat
                                 ? "Плоский экран — пауза, ПЕРЕКЛЮЧИТЬСЯ НА VR возвращает VR"
