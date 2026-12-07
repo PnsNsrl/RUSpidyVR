@@ -175,7 +175,7 @@ const char* hintText(Hint hint) {
     case Hint::armsOut:
         return "ВЫТЯНИТЕ РУКИ В СТОРОНЫ";
     case Hint::straight:
-        return "ВЫПРЯММИТЕ ОБЕ РУКИ";
+        return "ВЫПРЯМИТЕ ОБЕ РУКИ";
     case Hint::lookAhead:
         return "СМОТРИТЕ ПРЯМО ПЕРЕД СОБОЙ";
     case Hint::triggers:
