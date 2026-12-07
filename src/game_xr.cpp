@@ -814,7 +814,7 @@ DWORD WINAPI run(void*) {
         EyeSnapshotSchedule snapshots;
         EyeSnapshot pendingSnapshot{};
         uint64_t snapshotTicket{}, gapGeneration{};
-        message(2, 0, "Waiting for the headset");
+        message(2, 0, "Жду шлем");
         players.start(config.base);
         game_player::Player player{};
         uint64_t playerChanges{}, playersFound{};
@@ -831,8 +831,8 @@ DWORD WINAPI run(void*) {
         // The VR settings are a tab of the game's own Settings (game_menu).
         const uint32_t menuCode = game_menu::install(config.base);
         if (menuCode) {
-            const auto text = "No SPIDY VR tab in the game's Settings (" + std::to_string(menuCode) +
-                              "); the launcher's settings apply";
+            const auto text = "В настройках игры нет вкладки SPIDY VR (" + std::to_string(menuCode) +
+                              "); применяются настройки лаунчера";
             message(3, 0, text.c_str());
         }
         // The game's request for a Steam ticket, on its way back to the main
@@ -844,7 +844,7 @@ DWORD WINAPI run(void*) {
         const uint32_t timeCode = game_time::install(config.base);
         if (timeCode) {
             const auto text =
-                "No slow motion: the game's time could not be hooked (" + std::to_string(timeCode) + ")";
+                "Нет замедления: время игры не удалось подхватить (" + std::to_string(timeCode) + ")";
             message(3, 0, text.c_str());
         }
         {
@@ -1602,7 +1602,7 @@ DWORD WINAPI run(void*) {
             fistsBlows = namedFists;
             s.noBlows = phoneBlows || fistsBlows ? 3u : 0u;
             if (const auto code = swingSettings(&s)) {
-                const auto text = "VR settings: the swing did not take them (" + std::to_string(code) + ")";
+                const auto text = "Настройки VR: раскачка их не приняла (" + std::to_string(code) + ")";
                 message(3, 0, text.c_str());
             }
         };
@@ -1796,8 +1796,8 @@ DWORD WINAPI run(void*) {
                 steamRetryMs = GetTickCount64() + 2000;
                 if (code && code != 9801 && !steamWarned) {
                     steamWarned = true;
-                    const auto text = "Quitting to the game's main menu may close the game: its Steam ticket "
-                                      "call could not be guarded (" + std::to_string(code) + ")";
+                    const auto text = "Выход в главное меню игры может закрыть игру: её Steam-тикет "
+                                      "не удалось подстраховать (" + std::to_string(code) + ")";
                     message(3, 0, text.c_str());
                 }
             }
@@ -1812,9 +1812,9 @@ DWORD WINAPI run(void*) {
             // ended VR (pull request #36). Only nothing shown at all does.
             const bool eyesWanted = motion.active && !flatScreen;
             if (eyesWanted && firstImageDeadline && !lastPresentedMs && GetTickCount64() >= firstImageDeadline)
-                throw std::runtime_error("No native eye images reached OpenXR within 3 seconds");
+                throw std::runtime_error("Нативные картинки глаз не дошли до OpenXR за 3 секунды");
             if (eyesWanted && lastPresentedMs && GetTickCount64() - lastPresentedMs >= 3000)
-                throw std::runtime_error("Native eye presentation stalled for 3 seconds");
+                throw std::runtime_error("Показ нативных картинок глаз застрял на 3 секунды");
             // The tracking space's turn in the world for this frame's display
             // time, once the frame placed it (FLIP REPROJECTION).
             flip_reprojection::Turn turnNow{};
@@ -1880,12 +1880,12 @@ DWORD WINAPI run(void*) {
                             runtime.haptic(1, .2f);
                         if (use.action == PhoneAction::close) {
                             runtime.haptic(1, .15f);
-                            message(3, 0, "Phone away - each control is the game's again once let go of");
+                            message(3, 0, "Телефон убран — после отпускания каждый контроллер снова игровой");
                         } else if (use.action == PhoneAction::camera) {
-                            message(3, 0, "The game's camera - left trigger aims, right trigger takes the photo, "
-                                          "right stick up puts it away");
+                            message(3, 0, "Камера игры — левый курок прицеливается, правый снимает, "
+                                          "правый стик вверх убирает");
                         } else if (use.action == PhoneAction::menu) {
-                            message(3, 0, "The game's menu (map, suits, skills) - B closes it");
+                            message(3, 0, "Меню игры (карта, костюмы, навыки) — B закрывает");
                         }
                     }
                     uint64_t changes{};
@@ -1908,9 +1908,9 @@ DWORD WINAPI run(void*) {
                             spiderMan = !game_fp::otherCharacter(asset);
                             char line[160];
                             std::snprintf(line, sizeof(line),
-                                          "Player character: body %016llX (%u joints), %s",
+                                          "Персонаж игрока: тело %016llX (%u суставов), %s",
                                           static_cast<unsigned long long>(asset), joints,
-                                          spiderMan ? "Spider-Man" : "not Spider-Man: the game's controls");
+                                          spiderMan ? "Человек-паук" : "не Человек-паук: контроллеры игры");
                             message(3, 0, line);
                         }
                     }
@@ -1978,10 +1978,10 @@ DWORD WINAPI run(void*) {
                     if (seatLift.measures() != seatMeasuresBefore) {
                         seatMeasuresBefore = seatLift.measures();
                         char line[128];
-                        sprintf_s(line, "Seated: your eyes are %.2f m up; raised %.2f m to %.2f m (HEIGHT %s)",
+                        sprintf_s(line, "СИДЯ: ваши глаза на %.2f м; подняты на %.2f м до %.2f м (РОСТ %s)",
                                   seatLift.seatedEye(),
                                   std::clamp(seatStanding - seatLift.seatedEye(), 0.f, seated::Lift::maxLift),
-                                  seatStanding, values.heightCm ? "set" : "AUTO");
+                                  seatStanding, values.heightCm ? "задан" : "АВТО");
                         message(3, 0, line);
                     }
                     // Each hand's grip pose, and whether the headset has it; and
@@ -2363,9 +2363,9 @@ DWORD WINAPI run(void*) {
                             runtime.eyeTracking() == XrRuntime::EyeTracking::tracker) {
                             toldNoGaze = true;
                             message(3, 0,
-                                    "EYE AIM: the headset has an eye tracker but sends no gaze. Quest Pro: turn on "
-                                    "eye tracking for PC apps (Quest Link: Settings > Beta; Virtual Desktop: its "
-                                    "eye tracking forwarding). Until then hands and head aim as before.");
+                                    "ПРИЦЕЛ ГЛАЗАМИ: у шлема есть трекер глаз, но он не передаёт взгляд. Quest Pro: включите "
+                                    "трекинг глаз для ПК-приложений (Quest Link: Настройки > Бета; Virtual Desktop: его "
+                                    "пересылка отслеживания глаз). Пока руки и голова целят как раньше.");
                         }
                     }
                     if (motion.headDrop > .02f)
@@ -2441,9 +2441,9 @@ DWORD WINAPI run(void*) {
                         message(3, 0,
                                 fpTheatre
                                     ? (noTheater
-                                           ? "First-person cutscene: the scene's own camera (right stick)"
-                                           : "First-person cutscene: theatre screen (right stick)")
-                                    : "First-person cutscene: first-person view (right stick)");
+                                           ? "Кат-сцена от первого лица: камера сцены (правый стик)"
+                                           : "Кат-сцена от первого лица: экран-театр (правый стик)")
+                                    : "Кат-сцена от первого лица: вид от первого лица (правый стик)");
                     }
                     wasFpRightClick = fpClick;
                     // X on the left controller (the equivalent on the others: buttonX) swaps whose eyes the
@@ -2505,14 +2505,14 @@ DWORD WINAPI run(void*) {
                     }
                     if (const bool onCamera = fpScene && game_fp::onCamera(); onCamera != wasCameraView) {
                         message(3, 0,
-                                onCamera ? "First-person cutscene: the scene's own camera is the view"
-                                         : "First-person cutscene: a head is the view");
+                                onCamera ? "Кат-сцена от первого лица: вид — камера сцены"
+                                         : "Кат-сцена от первого лица: вид — голова");
                         wasCameraView = onCamera;
                     }
                     if (fpScene != wasFpScene) {
                         char text[96];
-                        std::snprintf(text, sizeof(text), "First-person cutscene: %s (at %llu ms)",
-                                      fpScene ? "started" : "ended",
+                        std::snprintf(text, sizeof(text), "Кат-сцена от первого лица: %s (%llu мс)",
+                                      fpScene ? "началась" : "закончилась",
                                       static_cast<unsigned long long>(fpNow % 100000000ull));
                         message(3, 0, text);
                         wasFpScene = fpScene;
@@ -2649,8 +2649,8 @@ DWORD WINAPI run(void*) {
                             game_menu::publish(values);
                         }
                         game_menu::beginSetup(SetupFlow::title);
-                        message(3, 0, "First-time setup: the title's SETTINGS open on SPIDY VR SETUP by themselves "
-                                      "once the main menu is up");
+                        message(3, 0, "Первичная настройка: Настройки титула сами откроются на СЕТАП SPIDY VR, "
+                                      "когда появится главное меню");
                     }
                     mainMenusSeen = menuNow.mainMenus;
                     // The title's Settings opened by the setup (3), or not (4: the player's SETTINGS still opens
@@ -2658,12 +2658,12 @@ DWORD WINAPI run(void*) {
                     if (titleSetupTried && menuNow.titleOpen != titleOpenSeen) {
                         titleOpenSeen = menuNow.titleOpen;
                         if (titleOpenSeen == 3)
-                            message(3, 0, "First-time setup: the title's Settings opened on SPIDY VR SETUP");
+                            message(3, 0, "Первичная настройка: Настройки титула открылись на СЕТАП SPIDY VR");
                         else if (titleOpenSeen == 4) {
                             char text[200];
                             std::snprintf(text, sizeof(text),
-                                          "First-time setup: the title's Settings did not open by themselves (%u, %u "
-                                          "clicks); SETTINGS in the main menu opens them on SPIDY VR SETUP",
+                                          "Первичная настройка: Настройки титула не открылись сами (%u, %u нажатий); "
+                                          "НАСТРОЙКИ в главном меню откроют их на СЕТАП SPIDY VR",
                                           menuNow.setupStatus, menuNow.titleClicks);
                             message(3, 0, text);
                         }
@@ -2676,8 +2676,8 @@ DWORD WINAPI run(void*) {
                                 calibrationPrompt = false;
                                 ++calibrationSkips;
                             }
-                            message(3, 0, "First-time setup done at the title: Settings > SPIDY VR SETUP has the "
-                                          "same choices");
+                            message(3, 0, "Первичная настройка на титуле завершена: в Настройки > СЕТАП SPIDY VR "
+                                          "те же параметры");
                         } else if (player.hero) {
                             game_menu::cancelSetup(); // a game loaded first: the next session's title has it
                         }
@@ -2690,7 +2690,7 @@ DWORD WINAPI run(void*) {
                         values.calibrate = false; // the tab shows NO again
                         runtime.haptic(0, .3f);
                         runtime.haptic(1, .3f);
-                        message(3, 0, "Body calibration: stand in a T-pose and hold both triggers (B skips)");
+                        message(3, 0, "Калибровка тела: встаньте в T-позу и удерживайте оба курка (B - пропустить)");
                     } else if (calibration.phase() == CalibrationPhase::done) {
                         if (nowMs - calibrationShownAt >= 3500)
                             calibration.stop();
@@ -2700,7 +2700,7 @@ DWORD WINAPI run(void*) {
                         // Nor at the next sessions' first gameplay (the launcher keeps it).
                         calibrationWanted = calibrationPrompt = false;
                         runtime.haptic(1, .25f);
-                        message(3, 0, "Body calibration skipped - Settings > SPIDY VR > CALIBRATE BODY does it later");
+                        message(3, 0, "Калибровка тела пропущена — Настройки > SPIDY VR > КАЛИБРОВАТЬ ТЕЛО сделает её позже");
                     } else if (calibration.phase() != CalibrationPhase::idle && immersive) {
                         body_calibration::Sample sample;
                         // Seated, the player as the game's world has them: raised
@@ -2734,8 +2734,8 @@ DWORD WINAPI run(void*) {
                             runtime.haptic(1, .7f);
                             feel(body_haptics::Kind::calibrated);
                             char text[160];
-                            sprintf_s(text, "Body calibrated: height %.2f m (eyes %.2f m), arm length %.2f m (left %.2f, "
-                                      "right %.2f)",
+                            sprintf_s(text, "Тело откалибровано: рост %.2f м (глаза %.2f м), длина рук %.2f м (левая %.2f, "
+                                      "правая %.2f)",
                                       body_calibration::height(calibratedEye), calibratedEye, calibratedArm,
                                       lastCalibration.reach[0], lastCalibration.reach[1]);
                             message(3, 0, text);
@@ -2761,8 +2761,7 @@ DWORD WINAPI run(void*) {
                             runtime.haptic(0, .2f);
                             runtime.haptic(1, .2f);
                             feel(body_haptics::Kind::phone, pocketDraw.drewWith());
-                            message(3, 0, "Phone out - the stick, A, B and the triggers are the phone's "
-                                          "until B puts it away");
+                            message(3, 0, "Телефон — стик, A, B и курки управляют телефоном, B на рабочем столе - убирает его.");
                         }
                     }
                     // While it is out its hands land no blow (Settings::noBlows),
@@ -4129,13 +4128,13 @@ DWORD WINAPI run(void*) {
                             padEntriesBefore = padLayer.entries();
                             runtime.haptic(0, .5f);
                             runtime.haptic(1, .5f);
-                            message(3, 0, "Pad layer on - your grips are the game's LB and RB, your triggers its "
-                                          "LT and RT, X its X, the right stick its D-pad; click both sticks "
-                                          "again to leave it");
+                            message(3, 0, "Слой геймпада включён: ваши хваты — игровые LB и RB, курки — его LT и RT, "
+                                          "X — его X, правый стик — его D-pad; нажмите оба стика "
+                                          "снова, чтобы выйти");
                         } else if (padLayerWas && !layerOn) {
                             runtime.haptic(0, .25f);
                             runtime.haptic(1, .25f);
-                            message(3, 0, "Pad layer off - the webs are back on your grips and triggers");
+                            message(3, 0, "Слой геймпада выключен — паутина снова на хватах и курках");
                         }
                         padLayerWas = layerOn;
                         if (playing) {
@@ -4160,8 +4159,8 @@ DWORD WINAPI run(void*) {
                             if (motion.ventCrawl != ventCrawlBefore) {
                                 ventCrawlBefore = motion.ventCrawl;
                                 message(1, 0, ventCrawlBefore ?
-                                                  "Vent hand crawling active (native crawl, close view)" :
-                                                  "Vent hand crawling ended");
+                                                  "Ползание руками в вентиляции включено (нативное, близкий вид)" :
+                                                  "Ползание руками в вентиляции закончилось");
                             }
                             // On the game's own crawl, with the view turned
                             // onto the wall, what the game makes of that stick
@@ -4264,8 +4263,7 @@ DWORD WINAPI run(void*) {
                         }
                         if (offerUse.failures() != offerFailuresBefore) {
                             offerFailuresBefore = offerUse.failures();
-                            message(3, 0, "The game would not take that from here - come closer to it and press "
-                                          "again");
+                            message(3, 0, "Игра не берёт это отсюда — подойдите ближе и нажмите снова");
                         }
                         // A press of Y turns the hero to where the player looks; held
                         // on, he walks there, until the game takes the press. The
@@ -4431,7 +4429,7 @@ DWORD WINAPI run(void*) {
                             runtime.haptic(0, 1);
                             runtime.haptic(1, 1);
                             feel(body_haptics::Kind::webPull);
-                            message(3, 0, "Web pull - the game's LB + RB, for as long as you hold both web buttons");
+                            message(3, 0, "Подматывание паутины — игровые LB + RB, пока держите обе кнопки паутины");
                         }
                         const bool pulled = yanked && playing;
                         // A yank at a thing the game is prompting both triggers for
@@ -4826,8 +4824,8 @@ DWORD WINAPI run(void*) {
                                 realHeldTold = true;
                                 char line[200];
                                 std::snprintf(line, sizeof(line),
-                                              "Another controller in the game's first slot holds buttons 0x%04X: "
-                                              "the VR controllers cannot press those while it does",
+                                              "Другой контроллер в первом слоте игры держит кнопки 0x%04X: "
+                                              "контроллеры VR не могут нажимать их, пока он это делает",
                                               static_cast<unsigned>(held));
                                 message(3, 0, line);
                             }
@@ -4983,22 +4981,22 @@ DWORD WINAPI run(void*) {
                             std::string text;
                             switch (told.status) {
                             case bhaptics::Status::playing:
-                                text = "Body haptics on: " + bhaptics::deviceNames(told.devices);
+                                text = "Тактильная отдача тела включена: " + bhaptics::deviceNames(told.devices);
                                 break;
                             case bhaptics::Status::connected:
-                                text = "Body haptics: the bHaptics Player has no device on - pair them in it";
+                                text = "Тактильная отдача тела: в bHaptics Player нет включённых устройств — спарьте их в нём";
                                 break;
                             case bhaptics::Status::noLibrary:
                                 text = "Body haptics: bhaptics_library.dll is missing beside Spidy's modules";
                                 break;
                             case bhaptics::Status::noApp:
-                                text = "Body haptics: this build of Spidy has no bHaptics app";
+                                text = "Тактильная отдача тела: в этой сборке Spidy нет приложения bHaptics";
                                 break;
                             case bhaptics::Status::failed:
-                                text = "Body haptics: the bHaptics SDK would not start";
+                                text = "Тактильная отдача тела: SDK bHaptics не запустился";
                                 break;
                             case bhaptics::Status::rejected:
-                                text = "Body haptics: the bHaptics Player did not take this build's bHaptics app";
+                                text = "Тактильная отдача тела: bHaptics Player не принял приложение bHaptics этой сборки";
                                 break;
                             default:
                                 break;
@@ -5012,8 +5010,8 @@ DWORD WINAPI run(void*) {
                         if (told.status == bhaptics::Status::waiting && hapticsSince &&
                             GetTickCount64() - hapticsSince > 10000) {
                             hapticsSince = 0;
-                            message(3, 0, "Body haptics: start the bHaptics Player to feel webs, blows and "
-                                          "Spider-Sense on your vest - it connects by itself");
+                            message(3, 0, "Тактильная отдача тела: запустите bHaptics Player, чтобы чувствовать паутину, удары и "
+                                          "Паучье чутьё на жилете — он подключится сам");
                         }
                     }
                     {
@@ -5283,7 +5281,7 @@ DWORD WINAPI run(void*) {
                         gpuStarted = true;
                         nativeDeadline =
                             config.durationMs ? GetTickCount64() + config.durationMs : UINT64_MAX;
-                        message(3, 0, "Headset active");
+                        message(3, 0, "Шлем активен");
                         if (startupStages.mark(diag_log::Stages::headset, GetTickCount64()))
                             stageLine(diag_log::Stages::headset);
                         return false; // initialization can exceed one predicted display interval
@@ -5338,8 +5336,8 @@ DWORD WINAPI run(void*) {
                         // hidden and the overlay draws gloves, as before.
                         bodyStarted = values.body && !native_body::start(config.base);
                         firstImageDeadline = GetTickCount64() + 3000;
-                        message(3, 0, vrPlay ? "Gameplay found; waiting for the first eye images"
-                                             : "A scene found; waiting for its first eye images");
+                        message(3, 0, vrPlay ? "Геймплей найден; жду первые картинки глаз"
+                                             : "Сцена найдена; жду её первые картинки глаз");
                         if (startupStages.mark(diag_log::Stages::views, GetTickCount64()))
                             stageLine(diag_log::Stages::views, vrPlay ? "gameplay" : "a scene");
                         // Initialization can exceed one predicted display
@@ -6409,23 +6407,23 @@ DWORD WINAPI run(void*) {
                         flatScreen && (drawn == Presentation::gameScreen || drawn == Presentation::stereoScreen);
                     message(3, 0,
                             screenPlay
-                                ? "The game on its screen: the controllers work as an Xbox controller; hold the "
-                                  "menu button for its Back (the map), hold the left stick's click and push the "
-                                  "right stick for its D-pad - pause, SWITCH TO VR goes back to VR"
+                                ? "Игра на её экране: контроллеры работают как геймпад Xbox; держите "
+                                  "кнопку меню для её Back (карта), держите нажатие левого стика и отклоняйте "
+                                  "правый стик для её D-pad — пауза, ПЕРЕКЛЮЧИТЬСЯ НА VR возвращает VR"
                             : drawn == Presentation::gameScreen
-                                ? "Game screen (menus, loading, cutscenes): the controllers work as an Xbox "
-                                  "controller, VR settings are in Settings > SPIDY VR - VR resumes with gameplay"
+                                ? "Экран игры (меню, загрузка, кат-сцены): контроллеры работают как геймпад "
+                                  "Xbox, настройки VR в Настройки > СЕТАП SPIDY VR — VR вернётся с геймплеем"
                             : drawn == Presentation::stereoScreen
-                                ? "Game screen in 3D (a cutscene or another scene the game plays): the "
-                                  "controllers work as an Xbox controller - Settings > SPIDY VR > GAME SCREEN 3D "
-                                  "sets its depth"
+                                ? "Экран игры в 3D (кат-сцена или другая сцена игры): контроллеры работают "
+                                  "как геймпад Xbox — Настройки > СЕТАП SPIDY VR > ЭКРАН ИГРЫ 3D "
+                                  "задаёт его глубину"
                             : drawn == Presentation::flat
-                                ? "Flat screen - pause, SWITCH TO VR goes back to VR"
+                                ? "Плоский экран — пауза, ПЕРЕКЛЮЧИТЬСЯ НА VR возвращает VR"
                                 // 255 characters, all the message holds.
-                                : "VR active - A jumps (hold: Charge Jump), B dodges, Y interacts, X: LB + RB "
-                                  "where shown (hold: gadget wheel), menu or both sticks held: pause, left "
-                                  "stick click: slow time, trigger at temple: scan; right stick down: heal, up: "
-                                  "zip (hold to aim, let go)");
+                                : "VR активен — A прыжок (удержание: заряженный прыжок), B уклонение, Y взаимодействие, X: LB + RB "
+                                  "где показано (удержание: колесо гаджетов), меню или оба стика зажаты: пауза, нажатие "
+                                  "левого стика: замедление времени, курок у виска: сканирование; правый стик вниз: лечение, вверх: "
+                                  "подтягивание (держите для прицела, отпустите)");
                 }
             }
             {
@@ -6452,7 +6450,7 @@ DWORD WINAPI run(void*) {
             if (!active)
                 break;
         }
-        message(6, 0, "Stopping VR and restoring game hooks");
+        message(6, 0, "Останавливаю VR и возвращаю хуки игры");
     } catch (const std::exception& e) {
         error = 1;
         failure = e.what();
@@ -6476,52 +6474,52 @@ DWORD WINAPI run(void*) {
         const auto code = stopSwing(nullptr);
         if (code) {
             error = code;
-            failure = "Native swinging did not stop cleanly";
+            failure = "Нативная раскачка не остановилась чисто";
         }
     }
     if (websStarted) {
         const auto code = native_webs::stop();
         if (code) {
             error = code;
-            failure = "Game web lines did not stop cleanly";
+            failure = "Паутинные линии игры не остановились чисто";
         }
     }
     if (bodyStarted) {
         const auto code = native_body::stop();
         if (code) {
             error = code;
-            failure = "The player's body did not stop cleanly";
+            failure = "Тело игрока не остановилось чисто";
         }
     }
     if (nativeStarted) {
         const auto code = SpidyStop(nullptr);
         if (code) {
             error = code;
-            failure = "Native views did not retire cleanly";
+            failure = "Нативные виды не завершились чисто";
         }
     }
     if (gpuStarted) {
         const auto code = native_gpu::stop();
         if (code) {
             error = code;
-            failure = "Native GPU bridge did not stop cleanly";
+            failure = "Нативный GPU-мост не остановился чисто";
         }
     }
     if (raysStarted) {
         const auto code = stopRays(nullptr);
         if (code) {
             error = code;
-            failure = "Controller world rays did not stop cleanly";
+            failure = "Мировые лучи контроллеров не остановились чисто";
         }
     }
     if (stopBridge) {
         const auto code = stopBridge(nullptr);
         if (code) {
             error = code;
-            failure = "Input bridge did not stop cleanly";
+            failure = "Мост ввода не остановился чисто";
         }
     }
-    message(error ? 5 : 4, error, error ? failure.c_str() : "VR session finished");
+    message(error ? 5 : 4, error, error ? failure.c_str() : "Сессия VR завершена");
     return error;
 }
 } // namespace
