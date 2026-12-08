@@ -12,7 +12,7 @@
 - Документацию (`README.md`, `README.txt`, `LINUX.md`).
 
 Не переводятся: текст самой игры, служебные сообщения для разработчиков, имена
-файлов/параметров, бренды и аббревиатуры.
+файлов/параметров, спрайты, фотографии, бренды и аббревиатуры.
 
 <p align="center">
   <a href="https://github.com/PnsNsrl/RUSpidyVR/releases/latest"><img src="docs/images/readme/hero.jpg" alt="Человек-паук в полном VR. Spidy — бесплатный PC VR-мод для Marvel's Spider-Man Remastered, запись из шлема на Quest 3." width="100%"></a>
